@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Peppers RV Park · Shaded RV sites in Elgin, Texas</title>
+<meta name="description" content="Extra-large, tree-covered RV sites with 20/30/50 amp, water, sewer and garbage. Nightly, weekly and monthly stays near Austin, Bastrop and Elgin. Call (512) 285-6490.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1d3424">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2324432e'/%3E%3Ccircle cx='16' cy='12' r='8' fill='%237fa05a'/%3E%3Crect x='14.5' y='16' width='3' height='11' fill='%235a4332'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/rokkitt-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="hd">
+  <a class="hd-sign" href="#top"><span>Peppers</span><small>RV Park · Elgin, TX</small></a>
+  <a class="hd-call" href="tel:+15122856490">Call the office</a>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="hero-photo">
+    <img src="assets/img/drive.webp" width="640" height="480" alt="RVs and pickups parked along the gravel drive under big shade oaks at Peppers RV Park" fetchpriority="high">
+    <div class="dapple" aria-hidden="true"></div>
+  </div>
+  <div class="hero-board">
+    <p class="post" aria-hidden="true"></p>
+    <div class="routed">
+      <p class="r-small">Welcome to Peppers RV Park</p>
+      <h1>Pull in under<br>the oaks.</h1>
+    </div>
+    <p class="hero-lede">A country setting with 100 extra-large, tree-covered sites. Room for a big rig and two vehicles, with 20/30/50 amp, water, sewer and garbage at every site.</p>
+    <div class="paths">
+      <a class="path" href="#stay" data-go="night"><b>Passing through</b><span>Nightly &amp; weekly</span></a>
+      <a class="path" href="#stay" data-go="month"><b>Staying a while</b><span>Monthly sites</span></a>
+    </div>
+    <a class="call-big" href="tel:+15122856490">Call (512) 285-6490</a>
+  </div>
+</section>
+
+<ul class="hookups" aria-label="At every site">
+  <li><b>20/30/50</b>amp</li><li><b>Water</b>&amp; sewer</li><li><b>Garbage</b>included</li><li><b>2</b>vehicles fit</li>
+</ul>
+
+<!-- STAY CALCULATOR -->
+<section class="stay" id="stay">
+  <p class="eyebrow">Two ways to stay</p>
+  <h2>What will it cost?</h2>
+  <div class="switch" role="tablist" aria-label="Type of stay">
+    <button type="button" role="tab" id="tabN" aria-selected="true" aria-controls="panelN">Nightly / weekly</button>
+    <button type="button" role="tab" id="tabM" aria-selected="false" aria-controls="panelM">Monthly</button>
+  </div>
+
+  <div class="calc">
+    <div id="panelN" role="tabpanel" aria-labelledby="tabN">
+      <div class="row"><span>Nights</span><button type="button" class="st" data-k="n" data-d="-1" aria-label="One fewer night">−</button><output id="nOut">3</output><button type="button" class="st" data-k="n" data-d="1" aria-label="One more night">+</button></div>
+      <div class="row"><span>People</span><button type="button" class="st" data-k="p" data-d="-1" aria-label="One fewer person">−</button><output id="pOut">2</output><button type="button" class="st" data-k="p" data-d="1" aria-label="One more person">+</button></div>
+    </div>
+    <div id="panelM" role="tabpanel" aria-labelledby="tabM" hidden>
+      <div class="pick" role="radiogroup" aria-label="Monthly site">
+        <button type="button" role="radio" aria-checked="true" data-m="580"><b>$580</b> Most sites<small>Spectrum internet (up to ~200 Mbps) &amp; ~120 cable channels included</small></button>
+        <button type="button" role="radio" aria-checked="false" data-m="520"><b>$520</b> Sites 1D–10D<small>No internet or cable</small></button>
+      </div>
+      <div class="row"><span>People</span><button type="button" class="st" data-k="p" data-d="-1" aria-label="One fewer person">−</button><output class="pOut2">2</output><button type="button" class="st" data-k="p" data-d="1" aria-label="One more person">+</button></div>
+    </div>
+
+    <div class="receipt" aria-live="polite">
+      <ul id="lines"></ul>
+      <p class="total"><span id="totLbl">Estimated total</span><b id="tot">$180</b></p>
+      <p class="rnote" id="rnote"></p>
+    </div>
+  </div>
+  <p class="pay">Cash, checks and money orders gladly accepted. A 3% service charge applies to credit card payments. Rates are based on 2 people; kids 8 and up count as an extra person.</p>
+</section>
+
+<!-- MAP -->
+<section class="mapsec" id="map">
+  <div class="map-copy">
+    <p class="eyebrow eyebrow-g">The lay of the land</p>
+    <h2>One drive in, one big loop, oaks everywhere.</h2>
+    <p>Tap any site on the map. The office, showers and laundry sit in the middle of the loop, next to the pavilion.</p>
+    <details class="orig">
+      <summary>See the park’s original hand-drawn map</summary>
+      <img src="assets/img/layout-drawing.webp" width="495" height="636" loading="lazy" alt="The park's hand-drawn site layout showing Jordan Lane, the entry drive, cable site rows and the office, showers and laundry building">
+    </details>
+  </div>
+  <div class="map-wrap shade-on" id="mapWrap"><svg class="map" viewBox="0 0 370 550" role="img" aria-labelledby="mapT">
+<title id="mapT">Schematic map of Peppers RV Park, based on the park's posted layout drawing</title>
+<rect class="m-field" x="0" y="0" width="370" height="550" rx="14"/>
+<path class="m-lane" d="M0 14 H370"/><text class="m-lbl" x="12" y="10">JORDAN LANE</text>
+<path class="m-road" d="M312 14 C300 90 262 170 250 250"/>
+<rect class="m-loop" x="48" y="250" width="270" height="250" rx="40"/>
+<rect class="m-isle" x="92" y="318" width="182" height="160" rx="22"/>
+<g class="m-bldg"><rect x="120" y="266" width="108" height="34" rx="3"/><text x="174" y="281" text-anchor="middle">OFFICE</text><text x="174" y="292" text-anchor="middle">SHOWERS · LAUNDRY</text></g>
+<g class="m-pav"><rect x="244" y="270" width="44" height="26" rx="3"/><text x="266" y="287" text-anchor="middle">PAVILION</text></g>
+
+<g class="m-gate"><circle cx="312" cy="22" r="9"/><text x="312" y="26" text-anchor="middle">IN</text></g>
+<g class="oaks"><circle cx="350.0" cy="52.0" r="15"/><circle cx="234.0" cy="58.0" r="14"/><circle cx="340.22222222222223" cy="90.88888888888889" r="15"/><circle cx="224.22222222222223" cy="96.88888888888889" r="14"/><circle cx="330.44444444444446" cy="129.77777777777777" r="15"/><circle cx="214.44444444444446" cy="135.77777777777777" r="14"/><circle cx="320.6666666666667" cy="168.66666666666666" r="15"/><circle cx="204.66666666666669" cy="174.66666666666666" r="14"/><circle cx="310.8888888888889" cy="207.55555555555554" r="15"/><circle cx="194.88888888888889" cy="213.55555555555554" r="14"/><circle cx="70" cy="270" r="16"/><circle cx="330" cy="265" r="15"/><circle cx="190" cy="505" r="14"/><circle cx="60" cy="470" r="17"/><circle cx="320" cy="480" r="16"/><circle cx="195" cy="330" r="12"/><circle cx="110" cy="520" r="12"/></g>
+<g class="pads"><g class="pad" data-row="drive" data-n="1" transform="translate(322.0,48.0) rotate(-35)" tabindex="0" role="button" aria-label="RV site, drive area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="drive" data-n="1" transform="translate(262.0,54.0) rotate(-35)" tabindex="0" role="button" aria-label="RV site, drive area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="drive" data-n="2" transform="translate(317.1,67.4) rotate(-35)" tabindex="0" role="button" aria-label="RV site, drive area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="drive" data-n="2" transform="translate(257.1,73.4) rotate(-35)" tabindex="0" role="button" aria-label="RV site, drive area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="drive" data-n="3" transform="translate(312.2,86.9) rotate(-35)" tabindex="0" role="button" aria-label="RV site, drive area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="drive" data-n="3" transform="translate(252.2,92.9) rotate(-35)" tabindex="0" role="button" aria-label="RV site, drive area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="drive" data-n="4" transform="translate(307.3,106.3) rotate(-35)" tabindex="0" role="button" aria-label="RV site, drive area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="drive" data-n="4" transform="translate(247.3,112.3) rotate(-35)" tabindex="0" role="button" aria-label="RV site, drive area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="drive" data-n="5" transform="translate(302.4,125.8) rotate(-35)" tabindex="0" role="button" aria-label="RV site, drive area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="drive" data-n="5" transform="translate(242.4,131.8) rotate(-35)" tabindex="0" role="button" aria-label="RV site, drive area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="drive" data-n="6" transform="translate(297.6,145.2) rotate(-35)" tabindex="0" role="button" aria-label="RV site, drive area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="drive" data-n="6" transform="translate(237.6,151.2) rotate(-35)" tabindex="0" role="button" aria-label="RV site, drive area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="drive" data-n="7" transform="translate(292.7,164.7) rotate(-35)" tabindex="0" role="button" aria-label="RV site, drive area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="drive" data-n="7" transform="translate(232.7,170.7) rotate(-35)" tabindex="0" role="button" aria-label="RV site, drive area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="drive" data-n="8" transform="translate(287.8,184.1) rotate(-35)" tabindex="0" role="button" aria-label="RV site, drive area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="drive" data-n="8" transform="translate(227.8,190.1) rotate(-35)" tabindex="0" role="button" aria-label="RV site, drive area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="drive" data-n="9" transform="translate(282.9,203.6) rotate(-35)" tabindex="0" role="button" aria-label="RV site, drive area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="drive" data-n="9" transform="translate(222.9,209.6) rotate(-35)" tabindex="0" role="button" aria-label="RV site, drive area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="drive" data-n="10" transform="translate(278.0,223.0) rotate(-35)" tabindex="0" role="button" aria-label="RV site, drive area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="drive" data-n="10" transform="translate(218.0,229.0) rotate(-35)" tabindex="0" role="button" aria-label="RV site, drive area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="loop" data-n="1" transform="translate(22.0,290.0) rotate(-55)" tabindex="0" role="button" aria-label="RV site, loop area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="loop" data-n="2" transform="translate(22.0,317.0) rotate(-55)" tabindex="0" role="button" aria-label="RV site, loop area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="loop" data-n="3" transform="translate(22.0,344.0) rotate(-55)" tabindex="0" role="button" aria-label="RV site, loop area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="loop" data-n="4" transform="translate(22.0,371.0) rotate(-55)" tabindex="0" role="button" aria-label="RV site, loop area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="loop" data-n="5" transform="translate(22.0,398.0) rotate(-55)" tabindex="0" role="button" aria-label="RV site, loop area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="loop" data-n="6" transform="translate(22.0,425.0) rotate(-55)" tabindex="0" role="button" aria-label="RV site, loop area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="loop" data-n="7" transform="translate(22.0,452.0) rotate(-55)" tabindex="0" role="button" aria-label="RV site, loop area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="loop" data-n="8" transform="translate(22.0,479.0) rotate(-55)" tabindex="0" role="button" aria-label="RV site, loop area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="loop" data-n="1" transform="translate(345.0,285.0) rotate(55)" tabindex="0" role="button" aria-label="RV site, loop area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="loop" data-n="2" transform="translate(345.0,312.0) rotate(55)" tabindex="0" role="button" aria-label="RV site, loop area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="loop" data-n="3" transform="translate(345.0,339.0) rotate(55)" tabindex="0" role="button" aria-label="RV site, loop area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="loop" data-n="4" transform="translate(345.0,366.0) rotate(55)" tabindex="0" role="button" aria-label="RV site, loop area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="loop" data-n="5" transform="translate(345.0,393.0) rotate(55)" tabindex="0" role="button" aria-label="RV site, loop area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="loop" data-n="6" transform="translate(345.0,420.0) rotate(55)" tabindex="0" role="button" aria-label="RV site, loop area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="loop" data-n="7" transform="translate(345.0,447.0) rotate(55)" tabindex="0" role="button" aria-label="RV site, loop area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="loop" data-n="8" transform="translate(345.0,474.0) rotate(55)" tabindex="0" role="button" aria-label="RV site, loop area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="loop" data-n="1" transform="translate(110.0,522.0) rotate(0)" tabindex="0" role="button" aria-label="RV site, loop area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="loop" data-n="2" transform="translate(148.0,522.0) rotate(0)" tabindex="0" role="button" aria-label="RV site, loop area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="loop" data-n="3" transform="translate(186.0,522.0) rotate(0)" tabindex="0" role="button" aria-label="RV site, loop area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="loop" data-n="4" transform="translate(224.0,522.0) rotate(0)" tabindex="0" role="button" aria-label="RV site, loop area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="loop" data-n="5" transform="translate(262.0,522.0) rotate(0)" tabindex="0" role="button" aria-label="RV site, loop area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="inner" data-n="1" transform="translate(130.0,350.0) rotate(-55)" tabindex="0" role="button" aria-label="RV site, inner area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="inner" data-n="1" transform="translate(165.0,350.0) rotate(55)" tabindex="0" role="button" aria-label="RV site, inner area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="inner" data-n="1" transform="translate(215.0,350.0) rotate(-55)" tabindex="0" role="button" aria-label="RV site, inner area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="inner" data-n="7" transform="translate(250.0,350.0) rotate(55)" tabindex="0" role="button" aria-label="RV site, inner area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="inner" data-n="2" transform="translate(130.0,374.0) rotate(-55)" tabindex="0" role="button" aria-label="RV site, inner area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="inner" data-n="2" transform="translate(165.0,374.0) rotate(55)" tabindex="0" role="button" aria-label="RV site, inner area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="inner" data-n="2" transform="translate(215.0,374.0) rotate(-55)" tabindex="0" role="button" aria-label="RV site, inner area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="inner" data-n="8" transform="translate(250.0,374.0) rotate(55)" tabindex="0" role="button" aria-label="RV site, inner area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="inner" data-n="3" transform="translate(130.0,398.0) rotate(-55)" tabindex="0" role="button" aria-label="RV site, inner area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="inner" data-n="3" transform="translate(165.0,398.0) rotate(55)" tabindex="0" role="button" aria-label="RV site, inner area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="inner" data-n="3" transform="translate(215.0,398.0) rotate(-55)" tabindex="0" role="button" aria-label="RV site, inner area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="inner" data-n="9" transform="translate(250.0,398.0) rotate(55)" tabindex="0" role="button" aria-label="RV site, inner area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="inner" data-n="4" transform="translate(130.0,422.0) rotate(-55)" tabindex="0" role="button" aria-label="RV site, inner area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="inner" data-n="4" transform="translate(165.0,422.0) rotate(55)" tabindex="0" role="button" aria-label="RV site, inner area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="inner" data-n="4" transform="translate(215.0,422.0) rotate(-55)" tabindex="0" role="button" aria-label="RV site, inner area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="inner" data-n="10" transform="translate(250.0,422.0) rotate(55)" tabindex="0" role="button" aria-label="RV site, inner area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="inner" data-n="5" transform="translate(130.0,446.0) rotate(-55)" tabindex="0" role="button" aria-label="RV site, inner area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="inner" data-n="5" transform="translate(165.0,446.0) rotate(55)" tabindex="0" role="button" aria-label="RV site, inner area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="inner" data-n="5" transform="translate(215.0,446.0) rotate(-55)" tabindex="0" role="button" aria-label="RV site, inner area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="inner" data-n="11" transform="translate(250.0,446.0) rotate(55)" tabindex="0" role="button" aria-label="RV site, inner area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="inner" data-n="6" transform="translate(130.0,470.0) rotate(-55)" tabindex="0" role="button" aria-label="RV site, inner area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="inner" data-n="6" transform="translate(165.0,470.0) rotate(55)" tabindex="0" role="button" aria-label="RV site, inner area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="inner" data-n="6" transform="translate(215.0,470.0) rotate(-55)" tabindex="0" role="button" aria-label="RV site, inner area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g><g class="pad" data-row="inner" data-n="12" transform="translate(250.0,470.0) rotate(55)" tabindex="0" role="button" aria-label="RV site, inner area"><rect x="-6" y="-17" width="12" height="34" rx="2"/></g></g>
+</svg>
+  <div class="site-card" id="siteCard" aria-live="polite">
+    <p class="sc-t" id="scT">Tap a site</p>
+    <p class="sc-b" id="scB">Every site has 20/30/50 amp service plus water, sewer and garbage. Most fit a large RV and two vehicles.</p>
+  </div>
+  <label class="shade"><input type="checkbox" id="shadeT" checked> Show the shade trees</label>
+
+    <p class="map-note">Simplified from the park’s posted layout drawing. Not to scale. Site count and layout to be confirmed by the office.</p>
+  </div>
+</section>
+
+<!-- AROUND THE PARK -->
+<section class="around">
+  <p class="eyebrow">Around the park</p>
+  <h2>Nothing fancy. Just nice and quiet.</h2>
+  <div class="cards">
+    <figure class="pc"><img src="assets/img/pavilion-oaks.webp" width="640" height="480" loading="lazy" alt="The pavilion and park building under large oak trees"><figcaption><b>The pavilion</b>A big covered pavilion with two TVs to gather and watch your shows.</figcaption></figure>
+    <figure class="pc"><img src="assets/img/laundry.webp" width="640" height="384" loading="lazy" alt="Washers and dryers in the park's laundry room"><figcaption><b>Laundry &amp; showers</b>Climate controlled, right by the office.</figcaption></figure>
+    <figure class="pc"><img src="assets/img/fifth-wheel-oaks.webp" width="1400" height="1050" loading="lazy" alt="A fifth-wheel trailer and pickup parked on a shaded site"><figcaption><b>Monthly sites</b>Spectrum internet and cable on most monthly sites. Send a photo of your RV before you book.</figcaption></figure>
+    <figure class="pc"><img src="assets/img/row-of-rigs.webp" width="640" height="480" loading="lazy" alt="A fifth wheel and pickup on a grassy site along the park drive"><figcaption><b>Extra-large sites</b>Most sites fit a large RV and two vehicles. Guests mention a BBQ pit and tables by the office.</figcaption></figure>
+  </div>
+</section>
+
+<!-- RULES -->
+<section class="rules" id="rules">
+  <div class="board">
+    <p class="board-t">Park rules, the short version</p>
+    <dl>
+      <div><dt>Check in</dt><dd>3 PM</dd></div>
+      <div><dt>Check out</dt><dd>Noon</dd></div>
+      <div><dt>Quiet time</dt><dd>8 PM – 8 AM</dd></div>
+      <div><dt>Speed limit</dt><dd>10 MPH</dd></div>
+      <div><dt>Pets</dt><dd>Up to 2 cats or friendly dogs under 30 lb, on a leash</dd></div>
+      <div><dt>Fireworks</dt><dd>Not in the park</dd></div>
+    </dl>
+    <p class="tip"><b>Pro tip:</b> our water pressure is very high. Bring a pressure regulator if your plumbing needs one.</p>
+  </div>
+</section>
+
+<!-- DIRECTIONS -->
+<section class="route" id="directions">
+  <p class="eyebrow eyebrow-g">Getting here</p>
+  <h2>Less than 30 miles east of downtown Austin.</h2>
+  <ol class="road">
+    <li><b>Hwy 290 in Elgin</b>Head south on Hwy 95 toward Bastrop.</li>
+    <li><b>Go 2.7 miles</b>Watch for the blue TxDOT sign with an RV on it.</li>
+    <li><b>Turn left on Jordan Lane</b>We’re the second driveway on the right.</li>
+  </ol>
+  <p class="near">Close to Austin, Manor, Bastrop, Giddings, Rockdale, Round Rock and Pflugerville.</p>
+  <a class="call-big call-dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=Peppers+RV+Park%2C+113+Jordan+Ln%2C+Elgin%2C+TX+78621" target="_blank" rel="noopener">Open in Maps</a>
+</section>
+
+<!-- REVIEWS -->
+<section class="words">
+  <blockquote><p>“Amazing park. Nothing fancy just nice and quiet… Trees!! Lots of awesome shady trees.”</p><cite>Tattoo Timmy · Google review</cite></blockquote>
+  <blockquote><p>“If you’re looking for a peaceful place to call home, this is it. The manager lives onsite and keeps this place in great shape.”</p><cite>Lissa C. · Google review</cite></blockquote>
+  <blockquote><p>“Nice, homey place to stay. They have tables by the office if you just want to hang out while doing laundry or use the BBQ pit.”</p><cite>Beverly P. · Google review</cite></blockquote>
+</section>
+
+<section class="contact">
+  <div class="ct-sign">
+    <p class="ct-name">Peppers RV Park, Inc.</p>
+    <p>113 Jordan Lane<br>Elgin, Texas 78621</p>
+    <a class="call-big" href="tel:+15122856490">Call (512) 285-6490</a>
+    <a class="ct-mail" href="mailto:peppersrvpark@gmail.com">peppersrvpark@gmail.com</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="demo"><p><b>Demo site by Julian Campos.</b> A sample design, not the official website of Peppers RV Park. Rates, rules and details are from the park’s public website and Google listing and must be confirmed with the park. Photos are from the park’s website and a guest’s Google review.</p></footer>
+
+<nav class="dock" aria-label="Quick actions">
+  <a href="tel:+15122856490">Call</a><a href="#stay">Rates</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Peppers+RV+Park%2C+113+Jordan+Ln%2C+Elgin%2C+TX+78621" target="_blank" rel="noopener">Directions</a>
+</nav>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
