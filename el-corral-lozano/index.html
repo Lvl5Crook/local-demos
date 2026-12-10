@@ -1,111 +1,188 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<title>El Corral Lozano | Mexican Breakfast & Lunch in Bastrop, TX (Demo)</title>
-<meta name="description" content="Homestyle Mexican breakfast and lunch at 902 College St, Bastrop TX. Open Mon–Sat 7 AM–3 PM.">
-<style>
-:root{--bg:#fffaf3;--ink:#2a1a12;--muted:#6f5a4d;--line:#ecdccb;--card:#fff;--accent:#c2410c;--on-accent:#fff;--chip:#fde7d4;--chip-ink:#9a3412}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-.demo-bar{background:#111;color:#fff;font-size:12.5px;text-align:center;padding:7px 12px;letter-spacing:.02em}
-.demo-bar b{color:#ffd54a}
-header.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
-.brand{font-weight:800;font-size:19px;letter-spacing:-.01em;text-decoration:none}
-.brand small{display:block;font-weight:600;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-nav a{font-size:14px;font-weight:600;text-decoration:none;margin-left:18px;color:var(--muted)}
-@media(max-width:640px){nav a.hide-m{display:none}}
-.btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:16px;padding:14px 22px;border-radius:12px;text-decoration:none;border:2px solid transparent;transition:transform .15s}
-.btn:active{transform:scale(.98)}
-.btn.primary{background:var(--accent);color:var(--on-accent)}
-.btn.ghost{border-color:currentColor}
-.hero{padding:56px 0 48px}
-.hero h1{font-size:clamp(34px,7vw,58px);line-height:1.04;letter-spacing:-.025em;font-weight:850;margin:12px 0 16px}
-.hero p.lead{font-size:clamp(17px,2.4vw,20px);max-width:36em;opacity:.92}
-.eyebrow{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;padding:6px 10px;border-radius:999px;background:var(--chip);color:var(--chip-ink)}
-.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-section{padding:56px 0}
-section h2{font-size:clamp(26px,4.5vw,36px);letter-spacing:-.02em;line-height:1.1;margin-bottom:10px}
-section .sub{color:var(--muted);max-width:40em;margin-bottom:28px}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
-.card h3{font-size:18px;margin:10px 0 6px}
-.card p{color:var(--muted);font-size:15px}
-.icon{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--chip);color:var(--chip-ink)}
-.icon svg{width:24px;height:24px}
-.hours{width:100%;border-collapse:collapse;font-size:16px}
-.hours td{padding:10px 0;border-bottom:1px dashed var(--line)}
-.hours td:last-child{text-align:right;font-weight:700}
-.ph{background:#fff3b0;color:#5a4500;border:1px dashed #c9a400;border-radius:6px;padding:1px 6px;font-size:.92em;font-weight:600}
-.ph-block{background:#fff8d6;border:2px dashed #c9a400;color:#5a4500;border-radius:16px;display:grid;place-items:center;text-align:center;font-weight:700;padding:28px;min-height:160px}
-.split{display:grid;gap:28px;grid-template-columns:1fr}
-@media(min-width:820px){.split{grid-template-columns:1.1fr .9fr}}
-.callbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid #ddd;backdrop-filter:blur(8px)}
-.callbar .btn{flex:1;justify-content:center;padding:13px 10px;font-size:15px}
-@media(min-width:820px){.callbar{display:none}}
-footer{padding:36px 0 110px;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}
-footer .disclaimer{margin-top:14px;font-size:12.5px;padding:10px 12px;border-radius:10px;background:var(--card);border:1px solid var(--line)}
-@media(min-width:820px){footer{padding-bottom:40px}}
-
-</style></head>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>El Corral Lozano · Mexican y American Food · Bastrop, TX (demo)</title>
+<meta name="description" content="Sample website design for El Corral Lozano, 902 College St, Bastrop TX. Mexican breakfast and lunch, drive-through window.">
+<meta name="theme-color" content="#8ac731">
+<link rel="preload" href="assets/fonts/dmserifdisplay-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2032%2032%27%3E%3Crect%20width%3D%2732%27%20height%3D%2732%27%20rx%3D%276%27%20fill%3D%27%238ac731%27/%3E%3Ccircle%20cx%3D%2716%27%20cy%3D%2716%27%20r%3D%2711%27%20fill%3D%27%23fff6df%27%20stroke%3D%27%23c8312b%27%20stroke-width%3D%272%27/%3E%3Ctext%20x%3D%2716%27%20y%3D%2721%27%20font-size%3D%2713%27%20text-anchor%3D%27middle%27%20fill%3D%27%231e7a3c%27%20font-family%3D%27Georgia%27%3EEL%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
 <body>
-<div class="demo-bar"><b>DEMO CONCEPT</b> · built from public info · yellow boxes are placeholders to confirm with the owner</div>
-
-<header class="top"><div class="wrap">
- <a class="brand" href="#">El Corral Lozano<small>Bastrop, Texas</small></a>
- <nav><a href="#menu" class="hide-m">Favorites</a><a href="#hours" class="hide-m">Hours</a><a href="#visit">Visit</a></nav>
-</div></header>
-<section class="hero" style="background:radial-gradient(1200px 400px at 80% -10%,#fed7aa 0,transparent 60%),linear-gradient(180deg,#fff7ed,#fffaf3)">
- <div class="wrap">
-  <span class="eyebrow">Breakfast &amp; lunch · 7 AM – 3 PM</span>
-  <h1>Homestyle Mexican breakfast on College Street.</h1>
-  <p class="lead">Migas, chorizo con huevo, carne guisada and big plates at small-town prices. Open early Monday through Saturday, right here in Bastrop.</p>
-  <div class="cta-row">
-   <a class="btn primary" href="tel:+15123089276"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> Call (512) 308-9276</a>
-   <a class="btn ghost" href="https://maps.google.com/?q=902+College+St+Bastrop+TX+78602"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Get directions</a>
+<a class="skip" href="#menu"><span lang="en">Skip to the menu</span><span lang="es">Ir al menú</span></a>
+<header class="top">
+  <a class="sign" href="#top" aria-label="El Corral Lozano number 2, home">
+    <span class="sign-in"><span class="sign-name">El Corral<br>Lozano<sup>#2</sup></span><span class="sign-sub">Mexican y American Food</span></span>
+  </a>
+  <div class="top-r">
+    <div class="lang" role="group" aria-label="Language / Idioma">
+      <button type="button" data-set="en" aria-pressed="true">EN</button><button type="button" data-set="es" aria-pressed="false">ES</button>
+    </div>
+    <a class="top-call" href="tel:+15123089276"><span lang="en">Call</span><span lang="es">Llamar</span></a>
   </div>
-  <p style="margin-top:18px;font-size:14px;color:var(--muted)"><svg width="14" height="14" style="color:#ea580c;vertical-align:-2px" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg> Rated 4.5 by 166 diners on Restaurantji <span class="ph">confirm before using ratings</span></p>
- </div>
-</section>
-<section id="menu"><div class="wrap">
- <h2>Customer favorites</h2>
- <p class="sub">Dishes regulars mention most in public reviews. <span class="ph">Prices and full menu: add from the owner</span></p>
- <div class="grid">
-  <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div><h3>Migas Mexicana</h3><p>Scrambled eggs with tortilla strips, salsa and cheese. A regular "must-try."</p></div>
-  <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/></svg></div><h3>Chorizo con Huevos</h3><p>Classic chorizo and eggs, plated or in a taco.</p></div>
-  <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/></svg></div><h3>Carne Guisada</h3><p>Slow-simmered beef in gravy. Great with fresh tortillas.</p></div>
-  <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div><h3>Biscuits &amp; Gravy</h3><p>With chorizo and egg, for a Texas-meets-Mexico breakfast.</p></div>
-  <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/></svg></div><h3>Enchilada lunch special</h3><p>Cheese enchilada plates for the lunch crowd.</p></div>
-  <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/></svg></div><h3>Beef fajita nachos</h3><p>Loaded and shareable.</p></div>
- </div>
- <div class="ph-block" style="margin-top:20px">Photo gallery placeholder<br><span style="font-weight:500">Add 4–6 real food photos from the owner</span></div>
-</div></section>
-<section id="hours" style="background:#fff"><div class="wrap split">
- <div>
-  <h2>Hours</h2>
-  <p class="sub">Open early for the breakfast crowd. Closed Sundays.</p>
-  <table class="hours">
-   <tr><td>Monday – Saturday</td><td>7:00 AM – 3:00 PM</td></tr>
-   <tr><td>Sunday</td><td>Closed</td></tr>
-  </table>
-  <p style="margin-top:12px;font-size:13px;color:var(--muted)">Hours from public listings. <span class="ph">confirm with owner</span></p>
- </div>
- <div class="card" id="visit">
-  <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-  <h3>Find us</h3>
-  <p style="color:var(--ink);font-size:17px;font-weight:600">902 College St<br>Bastrop, TX 78602</p>
-  <p style="margin-top:8px">Dine in or take out. <span class="ph">online ordering link?</span></p>
-  <div class="cta-row"><a class="btn primary" href="tel:+15123089276">Call to order</a></div>
- </div>
-</div></section>
-<footer><div class="wrap">
- <b>El Corral Lozano</b> · 902 College St, Bastrop, TX 78602
- <div class="disclaimer">Demo concept — not affiliated with or endorsed by El Corral Lozano. Built only from public listings for a website pitch.</div>
-</div></footer>
-<div class="callbar"><a class="btn primary" href="tel:+15123089276">Call</a><a class="btn ghost" href="https://maps.google.com/?q=902+College+St+Bastrop+TX+78602">Directions</a></div>
+</header>
 
-</body></html>
+<main id="top">
+<section class="hero">
+  <div class="picado" aria-hidden="true"><div class="string"></div><svg class="flag f0" viewBox="0 0 60 66" aria-hidden="true"><path fill="#e8578a" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f1" viewBox="0 0 60 66" aria-hidden="true"><path fill="#c8312b" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f2" viewBox="0 0 60 66" aria-hidden="true"><path fill="#2c4f9e" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f3" viewBox="0 0 60 66" aria-hidden="true"><path fill="#c4552d" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f4" viewBox="0 0 60 66" aria-hidden="true"><path fill="#f2b632" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f5" viewBox="0 0 60 66" aria-hidden="true"><path fill="#ffffff" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f0" viewBox="0 0 60 66" aria-hidden="true"><path fill="#1f5b3a" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f1" viewBox="0 0 60 66" aria-hidden="true"><path fill="#e8578a" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f2" viewBox="0 0 60 66" aria-hidden="true"><path fill="#c8312b" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f3" viewBox="0 0 60 66" aria-hidden="true"><path fill="#2c4f9e" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f4" viewBox="0 0 60 66" aria-hidden="true"><path fill="#c4552d" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f5" viewBox="0 0 60 66" aria-hidden="true"><path fill="#f2b632" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f0" viewBox="0 0 60 66" aria-hidden="true"><path fill="#ffffff" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f1" viewBox="0 0 60 66" aria-hidden="true"><path fill="#1f5b3a" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f2" viewBox="0 0 60 66" aria-hidden="true"><path fill="#e8578a" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f3" viewBox="0 0 60 66" aria-hidden="true"><path fill="#c8312b" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f4" viewBox="0 0 60 66" aria-hidden="true"><path fill="#2c4f9e" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f5" viewBox="0 0 60 66" aria-hidden="true"><path fill="#c4552d" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f0" viewBox="0 0 60 66" aria-hidden="true"><path fill="#f2b632" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f1" viewBox="0 0 60 66" aria-hidden="true"><path fill="#ffffff" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f2" viewBox="0 0 60 66" aria-hidden="true"><path fill="#1f5b3a" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f3" viewBox="0 0 60 66" aria-hidden="true"><path fill="#e8578a" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f4" viewBox="0 0 60 66" aria-hidden="true"><path fill="#c8312b" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f5" viewBox="0 0 60 66" aria-hidden="true"><path fill="#2c4f9e" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f0" viewBox="0 0 60 66" aria-hidden="true"><path fill="#c4552d" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f1" viewBox="0 0 60 66" aria-hidden="true"><path fill="#f2b632" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f2" viewBox="0 0 60 66" aria-hidden="true"><path fill="#ffffff" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f3" viewBox="0 0 60 66" aria-hidden="true"><path fill="#1f5b3a" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f4" viewBox="0 0 60 66" aria-hidden="true"><path fill="#e8578a" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg><svg class="flag f5" viewBox="0 0 60 66" aria-hidden="true"><path fill="#c8312b" fill-rule="evenodd" d="M0,0 H60 V60 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 l-5,6 l-5,-6 Z M24,22 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M18,40 l6,-6 l6,6 l-6,6z M36,40 l6,-6 l6,6 l-6,6z M27,52 l3,-5 l3,5 l-3,5z M14,26 l3,-3 l3,3 l-3,3z M40,26 l3,-3 l3,3 l-3,3z"/></svg></div>
+  <div class="hero-in">
+    <div class="hero-copy">
+      <p class="status" id="status"><i></i><span id="statusTxt">902 College St · Bastrop</span></p>
+      <h1><span class="h1-es">Buenos días,</span><span class="h1-b">Bastrop.</span><span class="h1-script" lang="en">Good morning!</span><span class="h1-script" lang="es">¡Buen provecho!</span></h1>
+      <p class="lede"><span lang="en">Migas, breakfast tacos and lunch plates in the bright green building on College Street. Eat in, take it to go, or roll up to the drive-through window.</span><span lang="es">Migas, taquitos de desayuno y platos de comida en el edificio verde de la College Street. Come aquí, pídelo para llevar o pasa por la ventanilla.</span></p>
+      <div class="cta">
+        <a class="btn b-red" href="tel:+15123089276"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg><span lang="en">Call (512) 308-9276</span><span lang="es">Llamar (512) 308-9276</span></a>
+        <a class="btn b-cream" href="https://www.google.com/maps/search/?api=1&query=El+Corral+Lozano+902+College+St+Bastrop+TX+78602" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span lang="en">Directions</span><span lang="es">Cómo llegar</span></a>
+      </div>
+      <p class="ribbon"><b><span lang="en">Mon – Sat</span><span lang="es">Lun – Sáb</span></b> 7 AM – 3 PM <span class="sep">·</span> <span lang="en">Closed Sunday</span><span lang="es">Domingo cerrado</span></p>
+    </div>
+    <div class="hero-art">
+      <figure class="plate"><img src="assets/img/plate-enchilada.jpg" alt="A plate of enchiladas with rice, beans and guacamole at El Corral Lozano" fetchpriority="high"></figure>
+      <span class="stamp"><span lang="en">Breakfast<br>& lunch</span><span lang="es">Desayuno<br>y comida</span></span>
+    </div>
+  </div>
+</section>
+<div class="checker" aria-hidden="true"></div>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <header class="sec-h">
+      <p class="kicker"><span lang="en">The menu</span><span lang="es">El menú</span></p>
+      <h2><span lang="en">Mexican <em>y</em> American, like the sign says.</span><span lang="es">Mexicano <em>y</em> americano, como dice el letrero.</span></h2>
+      <p class="sec-sub"><span lang="en">Tap <b>ES</b> up top to read it all in Spanish. Customer favorites are marked.</span><span lang="es">Toca <b>EN</b> arriba para leerlo en inglés. Los favoritos de la clientela están marcados.</span></p>
+    </header>
+    <nav class="mnav" aria-label="Menu sections">
+      <a href="#m-desayunos"><span lang="en">Mexican breakfast</span><span lang="es">Desayunos</span></a><a href="#m-americano"><span lang="en">American breakfast</span><span lang="es">Americano</span></a><a href="#m-comida"><span lang="en">Lunch</span><span lang="es">Comida</span></a><a href="#m-botanas"><span lang="en">Starters</span><span lang="es">Botanas</span></a>
+    </nav>
+    <div class="mgrid">
+<section class="mcat" id="m-desayunos"><div class="mcat-in">
+<header class="mcat-h"><span class="tile-ico" aria-hidden="true"></span><h3><span lang="en">Mexican breakfasts</span><span lang="es">Desayunos mexicanos</span></h3></header>
+<p class="mnote"><span lang="en">Served with beans, potatoes and tortillas.</span><span lang="es">Con frijoles, papas y tortillas.</span></p>
+<ul class="mlist">
+<li><div class="iline"><span class="iname"><span lang="es">Migas Rancheras</span><span lang="en">Ranchero Migas</span><span class="fav"><span lang="en">Favorite</span><span lang="es">Favorito</span></span></span><span class="dots" aria-hidden="true"></span><span class="price">$6.25<sup>*</sup></span></div><p class="ialt"><span lang="es">Ranchero Migas</span><span lang="en">Migas Rancheras</span></p><p class="idesc"><span lang="en">Scrambled eggs with tomato, onion, jalapeño, tortilla chips and cheese.</span><span lang="es">Huevo revuelto con tomate, cebolla, jalapeño, totopos y queso.</span></p></li>
+<li><div class="iline"><span class="iname"><span lang="es">Migas Verdes</span><span lang="en">Green Migas</span><span class="fav"><span lang="en">Favorite</span><span lang="es">Favorito</span></span></span><span class="dots" aria-hidden="true"></span><span class="price ask"><span lang="en">ask</span><span lang="es">pregunta</span></span></div><p class="ialt"><span lang="es">Green Migas</span><span lang="en">Migas Verdes</span></p><p class="idesc"><span lang="en">With green salsa.</span><span lang="es">Con salsa verde.</span></p></li>
+<li><div class="iline"><span class="iname"><span lang="es">Huevos a la Mexicana</span><span lang="en">Mexican-Style Eggs</span><span class="fav"><span lang="en">Favorite</span><span lang="es">Favorito</span></span></span><span class="dots" aria-hidden="true"></span><span class="price">$5.99<sup>*</sup></span></div><p class="ialt"><span lang="es">Mexican-Style Eggs</span><span lang="en">Huevos a la Mexicana</span></p><p class="idesc"><span lang="en">With tomato, onion and jalapeño.</span><span lang="es">Con tomate, cebolla y jalapeño.</span></p></li>
+<li><div class="iline"><span class="iname"><span lang="es">Chorizo con Huevo</span><span lang="en">Chorizo &amp; Eggs</span><span class="fav"><span lang="en">Favorite</span><span lang="es">Favorito</span></span></span><span class="dots" aria-hidden="true"></span><span class="price ask"><span lang="en">ask</span><span lang="es">pregunta</span></span></div><p class="ialt"><span lang="es">Chorizo &amp; Eggs</span><span lang="en">Chorizo con Huevo</span></p><p class="idesc"><span lang="en">A house classic.</span><span lang="es">El clásico de la casa.</span></p></li>
+<li><div class="iline"><span class="iname"><span lang="es">Carne Guisada</span><span lang="en">Carne Guisada</span></span><span class="dots" aria-hidden="true"></span><span class="price ask"><span lang="en">ask</span><span lang="es">pregunta</span></span></div><p class="ialt"><span lang="es">Carne Guisada</span><span lang="en">Carne Guisada</span></p><p class="idesc"><span lang="en">Slow-stewed beef in its gravy.</span><span lang="es">Res guisada en su salsa.</span></p></li>
+</ul></div></section>
+<section class="mcat" id="m-americano"><div class="mcat-in">
+<header class="mcat-h"><span class="tile-ico" aria-hidden="true"></span><h3><span lang="en">American breakfast</span><span lang="es">Desayuno americano</span></h3></header>
+<p class="mnote"><span lang="en">Grits or hash browns, plus biscuits or toast.</span><span lang="es">Con grits o hash browns, y biscuits o pan tostado.</span></p>
+<ul class="mlist">
+<li><div class="iline"><span class="iname"><span lang="es">2 Huevos</span><span lang="en">2 Eggs</span></span><span class="dots" aria-hidden="true"></span><span class="price">$5.25<sup>*</sup></span></div><p class="ialt"><span lang="es">2 Eggs</span><span lang="en">2 Huevos</span></p><p class="idesc"><span lang="en">Any style.</span><span lang="es">Al gusto.</span></p></li>
+<li><div class="iline"><span class="iname"><span lang="es">Huevos con salchicha</span><span lang="en">Eggs Any Style &amp; Sausage</span><span class="fav"><span lang="en">Favorite</span><span lang="es">Favorito</span></span></span><span class="dots" aria-hidden="true"></span><span class="price ask"><span lang="en">ask</span><span lang="es">pregunta</span></span></div><p class="ialt"><span lang="es">Eggs Any Style &amp; Sausage</span><span lang="en">Huevos con salchicha</span></p></li>
+<li><div class="iline"><span class="iname"><span lang="es">Steak NY con huevos</span><span lang="en">NY Steak &amp; Eggs</span></span><span class="dots" aria-hidden="true"></span><span class="price">$7.99<sup>*</sup></span></div><p class="ialt"><span lang="es">NY Steak &amp; Eggs</span><span lang="en">Steak NY con huevos</span></p></li>
+<li><div class="iline"><span class="iname"><span lang="es">Biscuits con gravy</span><span lang="en">Biscuits &amp; Gravy</span><span class="fav"><span lang="en">Favorite</span><span lang="es">Favorito</span></span></span><span class="dots" aria-hidden="true"></span><span class="price ask"><span lang="en">ask</span><span lang="es">pregunta</span></span></div><p class="ialt"><span lang="es">Biscuits &amp; Gravy</span><span lang="en">Biscuits con gravy</span></p></li>
+<li><div class="iline"><span class="iname"><span lang="es">Omelet Mexicano</span><span lang="en">Mexican Omelet</span></span><span class="dots" aria-hidden="true"></span><span class="price">$7.99<sup>*</sup></span></div><p class="ialt"><span lang="es">Mexican Omelet</span><span lang="en">Omelet Mexicano</span></p><p class="idesc"><span lang="en">Chorizo, tomato, onion, cheese, sour cream and ranchero sauce.</span><span lang="es">Chorizo, tomate, cebolla, queso, crema y salsa ranchera.</span></p></li>
+<li><div class="iline"><span class="iname"><span lang="es">Omelet Texano</span><span lang="en">Texano Omelet</span></span><span class="dots" aria-hidden="true"></span><span class="price">$7.99<sup>*</sup></span></div><p class="ialt"><span lang="es">Texano Omelet</span><span lang="en">Omelet Texano</span></p><p class="idesc"><span lang="en">Ham, onion, avocado, cheese, tomato and jalapeño.</span><span lang="es">Jamón, cebolla, aguacate, queso, tomate y jalapeño.</span></p></li>
+</ul></div></section>
+<section class="mcat" id="m-comida"><div class="mcat-in">
+<header class="mcat-h"><span class="tile-ico" aria-hidden="true"></span><h3><span lang="en">Lunch</span><span lang="es">Para la comida</span></h3></header>
+<p class="mnote"><span lang="en">Lunch specials every day: ask at the counter.</span><span lang="es">Especiales de lunch todos los días: pregunta en el mostrador.</span></p>
+<ul class="mlist">
+<li><div class="iline"><span class="iname"><span lang="es">Especial de Enchiladas</span><span lang="en">Enchilada Lunch Special</span><span class="fav"><span lang="en">Favorite</span><span lang="es">Favorito</span></span></span><span class="dots" aria-hidden="true"></span><span class="price ask"><span lang="en">ask</span><span lang="es">pregunta</span></span></div><p class="ialt"><span lang="es">Enchilada Lunch Special</span><span lang="en">Especial de Enchiladas</span></p></li>
+<li><div class="iline"><span class="iname"><span lang="es">Plato de Enchiladas de Queso</span><span lang="en">Cheese Enchilada Plate</span><span class="fav"><span lang="en">Favorite</span><span lang="es">Favorito</span></span></span><span class="dots" aria-hidden="true"></span><span class="price ask"><span lang="en">ask</span><span lang="es">pregunta</span></span></div><p class="ialt"><span lang="es">Cheese Enchilada Plate</span><span lang="en">Plato de Enchiladas de Queso</span></p></li>
+<li><div class="iline"><span class="iname"><span lang="es">Especial de Fajita de Res</span><span lang="en">Beef Fajita Lunch Special</span></span><span class="dots" aria-hidden="true"></span><span class="price ask"><span lang="en">ask</span><span lang="es">pregunta</span></span></div><p class="ialt"><span lang="es">Beef Fajita Lunch Special</span><span lang="en">Especial de Fajita de Res</span></p><p class="idesc"><span lang="en">“You can’t beat that deal!”, says a regular on Google.</span><span lang="es">“¡No hay mejor oferta!”, dice una clienta en Google.</span></p></li>
+<li><div class="iline"><span class="iname"><span lang="es">Pollo Ranchero</span><span lang="en">Pollo Ranchero</span></span><span class="dots" aria-hidden="true"></span><span class="price ask"><span lang="en">ask</span><span lang="es">pregunta</span></span></div><p class="ialt"><span lang="es">Pollo Ranchero</span><span lang="en">Pollo Ranchero</span></p></li>
+<li><div class="iline"><span class="iname"><span lang="es">Plato de Bagre</span><span lang="en">Catfish Plate</span></span><span class="dots" aria-hidden="true"></span><span class="price ask"><span lang="en">ask</span><span lang="es">pregunta</span></span></div><p class="ialt"><span lang="es">Catfish Plate</span><span lang="en">Plato de Bagre</span></p></li>
+<li><div class="iline"><span class="iname"><span lang="es">Bistec Empanizado</span><span lang="en">Country Fried Steak</span></span><span class="dots" aria-hidden="true"></span><span class="price ask"><span lang="en">ask</span><span lang="es">pregunta</span></span></div><p class="ialt"><span lang="es">Country Fried Steak</span><span lang="en">Bistec Empanizado</span></p></li>
+<li><div class="iline"><span class="iname"><span lang="es">Ensalada de Taco con Fajita</span><span lang="en">Fajita Taco Salad</span></span><span class="dots" aria-hidden="true"></span><span class="price">$7.49<sup>*</sup></span></div><p class="ialt"><span lang="es">Fajita Taco Salad</span><span lang="en">Ensalada de Taco con Fajita</span></p><p class="idesc"><span lang="en">Beef or chicken.</span><span lang="es">Res o pollo.</span></p></li>
+</ul></div></section>
+<section class="mcat" id="m-botanas"><div class="mcat-in">
+<header class="mcat-h"><span class="tile-ico" aria-hidden="true"></span><h3><span lang="en">Starters</span><span lang="es">Botanas</span></h3></header>
+<ul class="mlist">
+<li><div class="iline"><span class="iname"><span lang="es">Nachos de Fajita de Res</span><span lang="en">Beef Fajita Nachos</span><span class="fav"><span lang="en">Favorite</span><span lang="es">Favorito</span></span></span><span class="dots" aria-hidden="true"></span><span class="price">$7.99<sup>*</sup></span></div><p class="ialt"><span lang="es">Beef Fajita Nachos</span><span lang="en">Nachos de Fajita de Res</span></p></li>
+<li><div class="iline"><span class="iname"><span lang="es">Quesadilla de Queso</span><span lang="en">Cheese Quesadilla</span></span><span class="dots" aria-hidden="true"></span><span class="price">$4.49<sup>*</sup></span></div><p class="ialt"><span lang="es">Cheese Quesadilla</span><span lang="en">Quesadilla de Queso</span></p></li>
+<li><div class="iline"><span class="iname"><span lang="es">Chile con Queso</span><span lang="en">Chile con Queso</span></span><span class="dots" aria-hidden="true"></span><span class="price">$3.99<sup>*</sup></span></div><p class="ialt"><span lang="es">Chile con Queso</span><span lang="en">Chile con Queso</span></p><p class="idesc"><span lang="en">Small or large.</span><span lang="es">Chico o grande.</span></p></li>
+<li><div class="iline"><span class="iname"><span lang="es">Totopos y Salsa</span><span lang="en">Chips &amp; Salsa</span></span><span class="dots" aria-hidden="true"></span><span class="price">$1.99<sup>*</sup></span></div><p class="ialt"><span lang="es">Chips &amp; Salsa</span><span lang="en">Totopos y Salsa</span></p></li>
+</ul></div></section>
+    </div>
+    <p class="fine">* <span lang="en">Prices from El Corral’s public menu listings and may be out of date. Ask at the counter for today’s prices and specials.</span><span lang="es">Precios de las listas públicas del menú; pueden haber cambiado. Pregunta en el mostrador por los precios y especiales de hoy.</span></p>
+  </div>
+</section>
+
+<section class="taco" id="taco">
+  <div class="wrap taco-in">
+    <div class="taco-copy">
+      <p class="kicker k-light"><span lang="en">Breakfast tacos</span><span lang="es">Taquitos de desayuno</span></p>
+      <h2><span lang="en">Build your taco.<br>Read it at the window.</span><span lang="es">Arma tu taco.<br>Pídelo en la ventanilla.</span></h2>
+      <p><span lang="en">Pick your fillings and we’ll write the order out in both languages, ready to read at the drive-through or over the phone.</span><span lang="es">Escoge tus ingredientes y te escribimos la orden en los dos idiomas, lista para la ventanilla o por teléfono.</span></p>
+      <div class="chips" id="chips"><button type="button" class="chip" data-k="papa" data-es="Papa" data-en="Potato" aria-pressed="false"><i class="dot d-papa"></i><span lang="en">Potato</span><span lang="es">Papa</span></button><button type="button" class="chip" data-k="huevo" data-es="Huevo" data-en="Egg" aria-pressed="false"><i class="dot d-huevo"></i><span lang="en">Egg</span><span lang="es">Huevo</span></button><button type="button" class="chip" data-k="tocino" data-es="Tocino" data-en="Bacon" aria-pressed="false"><i class="dot d-tocino"></i><span lang="en">Bacon</span><span lang="es">Tocino</span></button><button type="button" class="chip" data-k="frijoles" data-es="Frijoles" data-en="Bean" aria-pressed="false"><i class="dot d-frijoles"></i><span lang="en">Bean</span><span lang="es">Frijoles</span></button><button type="button" class="chip" data-k="chorizo" data-es="Chorizo" data-en="Chorizo" aria-pressed="false"><i class="dot d-chorizo"></i><span lang="en">Chorizo</span><span lang="es">Chorizo</span></button><button type="button" class="chip" data-k="queso" data-es="Queso" data-en="Cheese" aria-pressed="false"><i class="dot d-queso"></i><span lang="en">Cheese</span><span lang="es">Queso</span></button><button type="button" class="chip" data-k="guisada" data-es="Carne guisada" data-en="Carne guisada" aria-pressed="false"><i class="dot d-guisada"></i><span lang="en">Carne guisada</span><span lang="es">Carne guisada</span></button></div>
+      <div class="qty"><span><span lang="en">How many?</span><span lang="es">¿Cuántos?</span></span><button type="button" id="qMinus" aria-label="One fewer">−</button><output id="qty">1</output><button type="button" id="qPlus" aria-label="One more">+</button></div>
+    </div>
+    <div class="ticket" aria-live="polite">
+      <div class="tortilla" id="tortilla" aria-hidden="true"><div class="fill-pile" id="pile"></div></div>
+      <p class="order-es" id="orderEs">Escoge tus ingredientes…</p>
+      <p class="order-en" id="orderEn">Pick your fillings…</p>
+      <a class="btn b-red wide" href="tel:+15123089276"><span lang="en">Call it in</span><span lang="es">Llama y pide</span></a>
+      <p class="tnote"><span lang="en">Fillings shown are ones customers mention. Ask for the full list.</span><span lang="es">Ingredientes que mencionan los clientes. Pregunta por la lista completa.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="window">
+  <div class="wrap window-in">
+    <figure class="window-photo"><img src="assets/img/sign-building.jpg" alt="The lime-green El Corral Lozano building with its cream sign reading Mexican y American Food" loading="lazy"></figure>
+    <div class="window-copy">
+      <p class="kicker"><span lang="en">La ventanilla</span><span lang="es">La ventanilla</span></p>
+      <h2><span lang="en">In a hurry? Don’t even park.</span><span lang="es">¿Con prisa? Ni te estaciones.</span></h2>
+      <p><span lang="en">Roll up to the drive-through window for tacos and plates to go. Look for the bright green building at 902 College Street.</span><span lang="es">Pasa por la ventanilla para tacos y platos para llevar. Busca el edificio verde en el 902 de la College Street.</span></p>
+      <ul class="ways">
+        <li><b><span lang="en">Dine in</span><span lang="es">Para comer aquí</span></b><span lang="en">Booths, checkered floors, coffee.</span><span lang="es">Gabinetes, piso de cuadros, cafecito.</span></li>
+        <li><b><span lang="en">To go</span><span lang="es">Para llevar</span></b><span lang="en">Call ahead and it’s ready.</span><span lang="es">Llama antes y te lo tenemos listo.</span></li>
+        <li><b><span lang="en">Delivery</span><span lang="es">A domicilio</span></b><a href="https://www.doordash.com/store/el-corral-lozano-2-bastrop-608691/" target="_blank" rel="noopener"><span lang="en">Order on DoorDash →</span><span lang="es">Pide en DoorDash →</span></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="gallery">
+  <div class="wrap">
+    <header class="sec-h center"><p class="kicker"><span lang="en">Off the plate</span><span lang="es">Del plato</span></p><h2><span lang="en">Big plates. Real food.</span><span lang="es">Platos grandes. Comida de verdad.</span></h2></header>
+    <div class="ggrid"><figure class="g g0"><img src="assets/img/plate-enchilada.jpg" alt="Enchiladas, rice &amp; beans at El Corral Lozano" loading="lazy"><figcaption><span lang="en">Enchiladas, rice &amp; beans</span><span lang="es">Enchiladas, arroz y frijoles</span></figcaption></figure><figure class="g g1"><img src="assets/img/fajitas.jpg" alt="Fajitas at El Corral Lozano" loading="lazy"><figcaption><span lang="en">Fajitas</span><span lang="es">Fajitas</span></figcaption></figure><figure class="g g2"><img src="assets/img/pollo-ranchero.jpg" alt="Pollo ranchero at El Corral Lozano" loading="lazy"><figcaption><span lang="en">Pollo ranchero</span><span lang="es">Pollo ranchero</span></figcaption></figure><figure class="g g3"><img src="assets/img/flattop.jpg" alt="On the flat-top at El Corral Lozano" loading="lazy"><figcaption><span lang="en">On the flat-top</span><span lang="es">En la plancha</span></figcaption></figure><figure class="g g4"><img src="assets/img/catfish.jpg" alt="Catfish plate at El Corral Lozano" loading="lazy"><figcaption><span lang="en">Catfish plate</span><span lang="es">Plato de bagre</span></figcaption></figure><figure class="g g5"><img src="assets/img/breakfast-plate.jpg" alt="American breakfast at El Corral Lozano" loading="lazy"><figcaption><span lang="en">American breakfast</span><span lang="es">Desayuno americano</span></figcaption></figure><figure class="g g6"><img src="assets/img/caldo.jpg" alt="Soup at El Corral Lozano" loading="lazy"><figcaption><span lang="en">Soup</span><span lang="es">Caldo</span></figcaption></figure><figure class="g g7"><img src="assets/img/tacos-plate.jpg" alt="House plate at El Corral Lozano" loading="lazy"><figcaption><span lang="en">House plate</span><span lang="es">Plato de la casa</span></figcaption></figure></div>
+  </div>
+</section>
+
+<section class="regulars">
+  <div class="wrap">
+    <header class="sec-h center"><p class="kicker"><span lang="en">The regulars</span><span lang="es">Los regulares</span></p>
+      <h2><span lang="en">4.4 stars from 464 Google reviews</span><span lang="es">4.4 estrellas en 464 reseñas de Google</span></h2></header>
+    <div class="rgrid"><figure class="rtile r0"><blockquote>“This place is a great mix of America and Mexico cuisine. Love this place. Food is authentic. Old diner vibe.”</blockquote><figcaption>Jeremy D. <span>· Google, Nov 2026</span></figcaption></figure><figure class="rtile r1"><blockquote>“Wow! This place is a hidden gem. Food was great and service was fantastic.”</blockquote><figcaption>Sarah E. <span>· Google, Aug 2026</span></figcaption></figure><figure class="rtile r2"><blockquote>“My favorite breakfast taco joint.”</blockquote><figcaption>Nykki W. <span>· Google, Jun 2026</span></figcaption></figure><figure class="rtile r3"><blockquote>“Their food is so good. Been going here for years. Prices are great also.”</blockquote><figcaption>Google reviewer <span>· Jun 2026</span></figcaption></figure><figure class="rtile r4"><blockquote>“Great place to get a quick bite for breakfast and lunch.”</blockquote><figcaption>Domingo A. <span>· Google, Feb 2026</span></figcaption></figure></div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap visit-in">
+    <div class="visit-card">
+      <p class="kicker"><span lang="en">Come see us</span><span lang="es">Ven a vernos</span></p>
+      <h2>902 College St<br>Bastrop, TX 78602</h2>
+      <ul class="hours" id="hours"><li data-d="1"><span><span lang="en">Monday</span><span lang="es">Lunes</span></span><b>7 AM – 3 PM</b></li><li data-d="2"><span><span lang="en">Tuesday</span><span lang="es">Martes</span></span><b>7 AM – 3 PM</b></li><li data-d="3"><span><span lang="en">Wednesday</span><span lang="es">Miércoles</span></span><b>7 AM – 3 PM</b></li><li data-d="4"><span><span lang="en">Thursday</span><span lang="es">Jueves</span></span><b>7 AM – 3 PM</b></li><li data-d="5"><span><span lang="en">Friday</span><span lang="es">Viernes</span></span><b>7 AM – 3 PM</b></li><li data-d="6"><span><span lang="en">Saturday</span><span lang="es">Sábado</span></span><b>7 AM – 3 PM</b></li><li data-d="0"><span><span lang="en">Sunday</span><span lang="es">Domingo</span></span><b><span lang="en">Closed</span><span lang="es">Cerrado</span></b></li></ul>
+      <div class="cta">
+        <a class="btn b-red" href="tel:+15123089276"><span lang="en">Call</span><span lang="es">Llamar</span> (512) 308-9276</a>
+        <a class="btn b-green" href="https://www.google.com/maps/search/?api=1&query=El+Corral+Lozano+902+College+St+Bastrop+TX+78602" target="_blank" rel="noopener"><span lang="en">Get directions</span><span lang="es">Cómo llegar</span></a>
+      </div>
+      <p class="also"><a href="https://www.facebook.com/elcorrallozano2/" target="_blank" rel="noopener"><span lang="en">Daily specials on Facebook →</span><span lang="es">Especiales del día en Facebook →</span></a></p>
+    </div>
+    <figure class="visit-photo"><img src="assets/img/inside-picado.jpg" alt="Inside El Corral Lozano: papel picado, booths and a red and white checkered floor" loading="lazy"></figure>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-sign"><span>El Corral Lozano <sup>#2</sup></span><small>Mexican y American Food</small></div>
+  <p>902 College St, Bastrop, TX · <a href="tel:+15123089276">(512) 308-9276</a></p>
+  <p class="demo"><span lang="en">Demo site by Julian Campos. This is a sample design, not the official website of El Corral Lozano. Photos are from public listings and the restaurant’s Facebook page.</span><span lang="es">Sitio de muestra por Julian Campos. Es un diseño de ejemplo, no el sitio oficial de El Corral Lozano. Fotos de listados públicos y de la página de Facebook del restaurante.</span></p>
+</footer>
+
+<nav class="dock" aria-label="Quick actions">
+  <a href="tel:+15123089276" class="d-call"><span lang="en">Call</span><span lang="es">Llamar</span></a>
+  <a href="https://www.google.com/maps/search/?api=1&query=El+Corral+Lozano+902+College+St+Bastrop+TX+78602" target="_blank" rel="noopener"><span lang="en">Directions</span><span lang="es">Llegar</span></a>
+  <a href="#menu"><span lang="en">Menu</span><span lang="es">Menú</span></a>
+</nav>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

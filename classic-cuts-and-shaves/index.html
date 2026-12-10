@@ -1,113 +1,177 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<title>Bastrop's Classic Cuts & Shaves | Barbershop in Bastrop, TX (Demo)</title>
-<meta name="description" content="Classic barbers and hot towel shaves in Bastrop, TX. Book your barber online.">
-<style>
-:root{--bg:#faf6ef;--ink:#1a1a1a;--muted:#6a6155;--line:#e5dccb;--card:#fff;--accent:#1f1f1f;--on-accent:#f2d9a0;--chip:#efe2c4;--chip-ink:#5b4513}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-.demo-bar{background:#111;color:#fff;font-size:12.5px;text-align:center;padding:7px 12px;letter-spacing:.02em}
-.demo-bar b{color:#ffd54a}
-header.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
-.brand{font-weight:800;font-size:19px;letter-spacing:-.01em;text-decoration:none}
-.brand small{display:block;font-weight:600;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-nav a{font-size:14px;font-weight:600;text-decoration:none;margin-left:18px;color:var(--muted)}
-@media(max-width:640px){nav a.hide-m{display:none}}
-.btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:16px;padding:14px 22px;border-radius:12px;text-decoration:none;border:2px solid transparent;transition:transform .15s}
-.btn:active{transform:scale(.98)}
-.btn.primary{background:var(--accent);color:var(--on-accent)}
-.btn.ghost{border-color:currentColor}
-.hero{padding:56px 0 48px}
-.hero h1{font-size:clamp(34px,7vw,58px);line-height:1.04;letter-spacing:-.025em;font-weight:850;margin:12px 0 16px}
-.hero p.lead{font-size:clamp(17px,2.4vw,20px);max-width:36em;opacity:.92}
-.eyebrow{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;padding:6px 10px;border-radius:999px;background:var(--chip);color:var(--chip-ink)}
-.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-section{padding:56px 0}
-section h2{font-size:clamp(26px,4.5vw,36px);letter-spacing:-.02em;line-height:1.1;margin-bottom:10px}
-section .sub{color:var(--muted);max-width:40em;margin-bottom:28px}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
-.card h3{font-size:18px;margin:10px 0 6px}
-.card p{color:var(--muted);font-size:15px}
-.icon{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--chip);color:var(--chip-ink)}
-.icon svg{width:24px;height:24px}
-.hours{width:100%;border-collapse:collapse;font-size:16px}
-.hours td{padding:10px 0;border-bottom:1px dashed var(--line)}
-.hours td:last-child{text-align:right;font-weight:700}
-.ph{background:#fff3b0;color:#5a4500;border:1px dashed #c9a400;border-radius:6px;padding:1px 6px;font-size:.92em;font-weight:600}
-.ph-block{background:#fff8d6;border:2px dashed #c9a400;color:#5a4500;border-radius:16px;display:grid;place-items:center;text-align:center;font-weight:700;padding:28px;min-height:160px}
-.split{display:grid;gap:28px;grid-template-columns:1fr}
-@media(min-width:820px){.split{grid-template-columns:1.1fr .9fr}}
-.callbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid #ddd;backdrop-filter:blur(8px)}
-.callbar .btn{flex:1;justify-content:center;padding:13px 10px;font-size:15px}
-@media(min-width:820px){.callbar{display:none}}
-footer{padding:36px 0 110px;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}
-footer .disclaimer{margin-top:14px;font-size:12.5px;padding:10px 12px;border-radius:10px;background:var(--card);border:1px solid var(--line)}
-@media(min-width:820px){footer{padding-bottom:40px}}
-
-</style></head>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Bastrop’s Classic Cuts & Shaves · Pick your barber (demo)</title>
+<meta name="description" content="Sample website design for Bastrop’s Classic Cuts and Shaves, 201 Childers Dr #105, Bastrop TX. Five barbers, book your chair.">
+<meta name="theme-color" content="#1b2740">
+<link rel="preload" href="assets/fonts/bebasneue-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2032%2032%27%3E%3Crect%20width%3D%2732%27%20height%3D%2732%27%20rx%3D%276%27%20fill%3D%27%2314213d%27/%3E%3Ctext%20x%3D%2716%27%20y%3D%2723%27%20font-size%3D%2718%27%20text-anchor%3D%27middle%27%20fill%3D%27%23c9a227%27%20font-family%3D%27Georgia%27%3ECC%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
 <body>
-<div class="demo-bar"><b>DEMO CONCEPT</b> · built from public info · yellow boxes are placeholders to confirm with the owner</div>
-
-<header class="top"><div class="wrap">
- <a class="brand" href="#">Bastrop's Classic Cuts &amp; Shaves<small>Barbershop · Bastrop, Texas</small></a>
- <nav><a href="#barbers" class="hide-m">Book</a><a href="#hours" class="hide-m">Hours</a><a href="#visit">Visit</a></nav>
-</div></header>
-<section class="hero" style="background:radial-gradient(1000px 360px at 85% -10%,#e9d6a8 0,transparent 60%),linear-gradient(180deg,#f4ead6,#faf6ef)">
- <div class="wrap">
-  <span class="eyebrow">Classic barbers · Hot towel straight razor shaves</span>
-  <h1>Old-school haircuts and shaves in Bastrop.</h1>
-  <p class="lead">Classic styles and a real hot towel shave. Pick your barber and book online, or call to see if walk-ins are open right now.</p>
-  <div class="cta-row">
-   <a class="btn primary" href="#barbers">Book your barber</a>
-   <a class="btn ghost" href="tel:+15125455979"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> Call (512) 545-5979</a>
+<div class="pole" aria-hidden="true"></div>
+<header class="bar">
+  <a class="brand" href="#top"><span class="b1">Bastrop’s</span><span class="b2">Classic Cuts & Shaves</span></a>
+  <a class="bar-call" href="tel:+15125455979">Walk-in? Call</a>
+</header>
+<main id="top">
+<section class="hero">
+  <div class="hero-in">
+    <div class="hero-copy">
+      <p class="est">Est. 2023 · Childers Dr, Bastrop</p>
+      <h1>Pick your<br><span>chair.</span></h1>
+      <p class="lede">Five barbers under one roof. Every one keeps their own book, so you sit with <em>your</em> barber, every time.</p>
+      <p class="score"><b>5.0</b><span class="stars">★★★★★</span><span>572 reviews on Booksy</span></p>
+    </div>
+    <figure class="hero-photo"><img src="assets/img/shop-chairs.jpg" alt="Red leather barber chairs inside Bastrop's Classic Cuts and Shaves" fetchpriority="high"></figure>
   </div>
-  <p style="margin-top:18px;font-size:14px;color:var(--muted)"><svg width="14" height="14" style="color:#b8860b;vertical-align:-2px" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg> 4.8 from 95 Google reviews <span style="opacity:.7">(as of Dec 8, 2026)</span></p>
- </div>
+  <div class="row-wrap" id="chairs">
+    <p class="row-label"><span>Tap a chair</span><span class="who" id="who"></span></p>
+    <div class="chairs" role="group" aria-label="Choose your barber"><button type="button" class="chair" data-b="juan" aria-pressed="false">
+  <svg viewBox="0 0 80 96" aria-hidden="true"><rect x="10" y="4" width="60" height="44" rx="10" class="leather"/><rect x="16" y="10" width="48" height="32" rx="6" class="tuft"/><rect x="4" y="46" width="72" height="16" rx="7" class="leather"/><rect x="0" y="38" width="12" height="22" rx="5" class="arm"/><rect x="68" y="38" width="12" height="22" rx="5" class="arm"/><rect x="36" y="62" width="8" height="18" class="chrome"/><ellipse cx="40" cy="86" rx="26" ry="6" class="chrome"/></svg>
+  <span class="c-name">Juan</span><span class="c-state" data-state="juan">&nbsp;</span></button><button type="button" class="chair" data-b="rocky" aria-pressed="false">
+  <svg viewBox="0 0 80 96" aria-hidden="true"><rect x="10" y="4" width="60" height="44" rx="10" class="leather"/><rect x="16" y="10" width="48" height="32" rx="6" class="tuft"/><rect x="4" y="46" width="72" height="16" rx="7" class="leather"/><rect x="0" y="38" width="12" height="22" rx="5" class="arm"/><rect x="68" y="38" width="12" height="22" rx="5" class="arm"/><rect x="36" y="62" width="8" height="18" class="chrome"/><ellipse cx="40" cy="86" rx="26" ry="6" class="chrome"/></svg>
+  <span class="c-name">Rocky</span><span class="c-state" data-state="rocky">&nbsp;</span></button><button type="button" class="chair" data-b="john" aria-pressed="false">
+  <svg viewBox="0 0 80 96" aria-hidden="true"><rect x="10" y="4" width="60" height="44" rx="10" class="leather"/><rect x="16" y="10" width="48" height="32" rx="6" class="tuft"/><rect x="4" y="46" width="72" height="16" rx="7" class="leather"/><rect x="0" y="38" width="12" height="22" rx="5" class="arm"/><rect x="68" y="38" width="12" height="22" rx="5" class="arm"/><rect x="36" y="62" width="8" height="18" class="chrome"/><ellipse cx="40" cy="86" rx="26" ry="6" class="chrome"/></svg>
+  <span class="c-name">John</span><span class="c-state" data-state="john">&nbsp;</span></button><button type="button" class="chair" data-b="jessica" aria-pressed="false">
+  <svg viewBox="0 0 80 96" aria-hidden="true"><rect x="10" y="4" width="60" height="44" rx="10" class="leather"/><rect x="16" y="10" width="48" height="32" rx="6" class="tuft"/><rect x="4" y="46" width="72" height="16" rx="7" class="leather"/><rect x="0" y="38" width="12" height="22" rx="5" class="arm"/><rect x="68" y="38" width="12" height="22" rx="5" class="arm"/><rect x="36" y="62" width="8" height="18" class="chrome"/><ellipse cx="40" cy="86" rx="26" ry="6" class="chrome"/></svg>
+  <span class="c-name">Jessica</span><span class="c-state" data-state="jessica">&nbsp;</span></button><button type="button" class="chair" data-b="aj" aria-pressed="false">
+  <svg viewBox="0 0 80 96" aria-hidden="true"><rect x="10" y="4" width="60" height="44" rx="10" class="leather"/><rect x="16" y="10" width="48" height="32" rx="6" class="tuft"/><rect x="4" y="46" width="72" height="16" rx="7" class="leather"/><rect x="0" y="38" width="12" height="22" rx="5" class="arm"/><rect x="68" y="38" width="12" height="22" rx="5" class="arm"/><rect x="36" y="62" width="8" height="18" class="chrome"/><ellipse cx="40" cy="86" rx="26" ry="6" class="chrome"/></svg>
+  <span class="c-name">AJ</span><span class="c-state" data-state="aj">&nbsp;</span></button></div>
+  </div>
 </section>
-<section id="barbers"><div class="wrap">
- <h2>Pick your barber, book in a tap</h2>
- <p class="sub">One page with every barber's booking link, so new customers don't have to hunt for it. Links go to each barber's public booking page.</p>
- <div class="grid"><div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 8.1L20 20M8.1 15.9L20 4"/></svg></div><h3>Roque Avila</h3><p>Barber</p><div class="cta-row" style="margin-top:12px"><a class="btn primary" style="padding:10px 16px;font-size:15px" href="https://roquethebarber.booksy.com/" target="_blank" rel="noopener">Book online</a></div></div><div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 8.1L20 20M8.1 15.9L20 4"/></svg></div><h3>John Fleming</h3><p>Barber</p><div class="cta-row" style="margin-top:12px"><a class="btn primary" style="padding:10px 16px;font-size:15px" href="https://booksy.com/en-us/dl/show-business/1247631" target="_blank" rel="noopener">Book online</a></div></div><div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 8.1L20 20M8.1 15.9L20 4"/></svg></div><h3>Jessica Renee</h3><p>Barber</p><div class="cta-row" style="margin-top:12px"><a class="btn primary" style="padding:10px 16px;font-size:15px" href="https://booksy.com/en-us/dl/show-business/1504568" target="_blank" rel="noopener">Book online</a></div></div><div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 8.1L20 20M8.1 15.9L20 4"/></svg></div><h3>AJ Ortiz</h3><p>Barber</p><div class="cta-row" style="margin-top:12px"><a class="btn primary" style="padding:10px 16px;font-size:15px" href="https://book.thecut.co/barbercartel89" target="_blank" rel="noopener">Book online</a></div></div><div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 8.1L20 20M8.1 15.9L20 4"/></svg></div><h3>Juan Gonzalez</h3><p>Barber</p><div class="cta-row" style="margin-top:12px"><a class="btn primary" style="padding:10px 16px;font-size:15px" href="https://juansclassiccutsandshaves.booksy.com/" target="_blank" rel="noopener">Book online</a></div></div></div>
-</div></section>
-<section style="background:#fff"><div class="wrap">
- <h2>What you can get</h2>
- <div class="grid">
-  <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.1 8.1L20 20M8.1 15.9L20 4"/></svg></div><h3>Classic cuts</h3><p>Old-school styles from the shop&rsquo;s barbers.</p></div>
-  <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg></div><h3>Hot towel straight razor shave</h3><p>The classic shave, the way it used to be done.</p></div>
-  <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Walk-ins</h3><p>Call ahead to see if a chair is open right now.</p></div>
- </div>
- <p style="margin-top:14px;font-size:13px;color:var(--muted)"><span class="ph">Add real service list and prices from the owner</span></p>
- <div class="ph-block" style="margin-top:20px">Sample photo area: the shop and the work<br><span style="font-weight:500">Add real photos (or pull from the shop's Instagram with permission)</span></div>
-</div></section>
-<section id="hours"><div class="wrap split">
- <div>
-  <h2>Hours</h2>
-  <table class="hours">
-   <tr><td>Monday</td><td>11 AM – 7 PM</td></tr>
-   <tr><td>Tuesday – Friday</td><td>10 AM – 7 PM</td></tr>
-   <tr><td>Saturday</td><td>8 AM – 5 PM</td></tr>
-   <tr><td>Sunday</td><td>11 AM – 3 PM</td></tr>
-  </table>
-  <p style="margin-top:12px;font-size:13px;color:var(--muted)">Hours from the public Google listing, Dec 8, 2026. <span class="ph">confirm with owner</span></p>
- </div>
- <div class="card" id="visit">
-  <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-  <h3>Visit the shop</h3>
-  <p style="color:var(--ink);font-size:17px;font-weight:600">201 Childers Dr. #105<br>Bastrop, TX 78602</p>
-  <div class="cta-row"><a class="btn primary" href="tel:+15125455979">Call</a><a class="btn ghost" href="https://www.instagram.com/bastropsclassiccutsandshaves/" target="_blank" rel="noopener">Instagram</a></div>
- </div>
-</div></section>
-<footer><div class="wrap">
- <b>Bastrop's Classic Cuts &amp; Shaves</b> · 201 Childers Dr. #105, Bastrop, TX 78602
- <div class="disclaimer">Demo site made for Bastrop's Classic Cuts &amp; Shaves. Not affiliated. Built only from public listings for a website pitch. Yellow boxes are placeholders to fill with the owner's real photos and details.</div>
-</div></footer>
-<div class="callbar"><a class="btn primary" href="#barbers">Book</a><a class="btn ghost" href="tel:+15125455979">Call</a></div>
 
-</body></html>
+<section class="panels" aria-live="polite">
+  <div class="wrap"><article class="panel" id="p-juan" data-b="juan" hidden>
+  <figure class="p-photo"><img src="assets/img/juan.jpg" alt="Juan Gonzalez, barber at Bastrop’s Classic Cuts and Shaves" loading="lazy" style="object-position:50% 30%"></figure>
+  <div class="p-body">
+    <p class="p-handle">Juan’s Classic Cuts &amp; Shaves</p>
+    <h3>Juan Gonzalez</h3>
+    <p class="p-rate"><span class="stars">★★★★★</span> 5.0 · 279 reviews on Booksy</p>
+    <p class="p-spec">Hot towel straight-razor shaves with a facial steamer. Rockabilly classics: pompadours, slick backs, hard-part combovers and the DA.</p>
+    <p class="p-extra">Stocks Suavecito pomades, beard oil and balm.</p>
+    <a class="book" href="https://juansclassiccutsandshaves.booksy.com" target="_blank" rel="noopener">Book with Juan <span>on Booksy →</span></a>
+    <div class="p-cols">
+      <div><h4>Services</h4><ul class="p-svc"><li><div><b>Regular haircut</b><small>Adults, teens, kids. Any style, no beard.</small></div><span class="mins">30 min</span><span class="pr">$35</span></li><li><div><b>Haircut + beard (VIP)</b><small>Razor finish, hot &amp; cold towels, steamer.</small></div><span class="mins">45 min</span><span class="pr">$50</span></li><li><div><b>VIP + facial scrub</b><small>Mud scrub, exfoliation, steamer, razor finish.</small></div><span class="mins">55 min</span><span class="pr">$65</span></li><li><div><b>Beard trim &amp; line-up</b><small>Warm lather, hot towel, razor finish.</small></div><span class="mins">30 min</span><span class="pr">$30</span></li><li><div><b>Teen VIP (13–17)</b><small>Haircut plus the full facial treatment.</small></div><span class="mins">45 min</span><span class="pr">$50</span></li><li><div><b>68+ senior haircut</b></div><span class="mins">30 min</span><span class="pr">$25</span></li></ul></div>
+      <div><h4>Juan’s hours</h4><ul class="p-hours"><li data-d="1"><span>Mon</span><b>3 PM–7:30 PM</b></li><li data-d="2"><span>Tue</span><b>3 PM–7:30 PM</b></li><li data-d="3"><span>Wed</span><b>3 PM–7:30 PM</b></li><li data-d="4"><span>Thu</span><b>3 PM–7:30 PM</b></li><li data-d="5"><span>Fri</span><b>3 PM–7:30 PM</b></li><li data-d="6"><span>Sat</span><b>1 PM–5 PM</b></li><li data-d="0"><span>Sun</span><b>1 PM–5 PM</b></li></ul></div>
+    </div>
+  </div>
+</article><article class="panel" id="p-rocky" data-b="rocky" hidden>
+  <figure class="p-photo"><img src="assets/img/rocky.jpg" alt="Roque “Rocky” Avila, barber at Bastrop’s Classic Cuts and Shaves" loading="lazy" style="object-position:50% 35%"></figure>
+  <div class="p-body">
+    <p class="p-handle">RockyFadeRoom</p>
+    <h3>Roque “Rocky” Avila</h3>
+    <p class="p-rate"><span class="stars">★★★★★</span> 5.0 · 176 reviews on Booksy</p>
+    <p class="p-spec">Fades with real shear work and a VIP hot-towel service. His Booksy bio says it plainly: if you’re reading it, that’s your sign to book.</p>
+    <p class="p-extra">House calls available with a day’s notice.</p>
+    <a class="book" href="https://Roquethebarber.booksy.com" target="_blank" rel="noopener">Book with Rocky <span>on Booksy →</span></a>
+    <div class="p-cols">
+      <div><h4>Services</h4><ul class="p-svc"><li><div><b>Haircut</b><small>Shear work plus a clean fade.</small></div><span class="mins">35 min</span><span class="pr">$40</span></li><li><div><b>Haircut w/ beard</b><small>Shape-up on the beard you’ve got.</small></div><span class="mins">45 min</span><span class="pr">$45</span></li><li><div><b>VIP haircut</b><small>Hot towel, steamer, optional mud mask, face massage, cold towel.</small></div><span class="mins">60 min</span><span class="pr">$55</span></li><li><div><b>Kids cut</b></div><span class="mins">35 min</span><span class="pr">$35</span></li><li><div><b>House call haircut</b><small>At your place. One day’s notice.</small></div><span class="mins">90 min</span><span class="pr">$150</span></li></ul></div>
+      <div><h4>Rocky’s hours</h4><ul class="p-hours"><li data-d="1"><span>Mon</span><b>Off</b></li><li data-d="2"><span>Tue</span><b>9 AM–6 PM</b></li><li data-d="3"><span>Wed</span><b>9 AM–5:30 PM</b></li><li data-d="4"><span>Thu</span><b>9 AM–6:45 PM</b></li><li data-d="5"><span>Fri</span><b>9 AM–5:45 PM</b></li><li data-d="6"><span>Sat</span><b>9 AM–5 PM</b></li><li data-d="0"><span>Sun</span><b>2 PM–6 PM</b></li></ul></div>
+    </div>
+  </div>
+</article><article class="panel" id="p-john" data-b="john" hidden>
+  <figure class="p-photo"><img src="assets/img/john.jpg" alt="John Fleming, barber at Bastrop’s Classic Cuts and Shaves" loading="lazy" style="object-position:60% 50%"></figure>
+  <div class="p-body">
+    <p class="p-handle">Barber John</p>
+    <h3>John Fleming</h3>
+    <p class="p-rate"><span class="stars">★★★★★</span> 5.0 · 87 reviews on Booksy</p>
+    <p class="p-spec">Haircuts, beard shaping and kids’ cuts. The early chair: in at 8 AM, Tuesday through Saturday.</p>
+    
+    <a class="book" href="https://booksy.com/en-us/dl/show-business/1247631" target="_blank" rel="noopener">Book with John <span>on Booksy →</span></a>
+    <div class="p-cols">
+      <div><h4>Services</h4><ul class="p-svc"><li><div><b>Male haircut</b></div><span class="mins">35 min</span><span class="pr">$30</span></li><li><div><b>Haircut &amp; beard trim</b></div><span class="mins">40 min</span><span class="pr">$35</span></li><li><div><b>Beard shaping</b></div><span class="mins">15 min</span><span class="pr">$15</span></li><li><div><b>Kid’s haircut</b></div><span class="mins">35 min</span><span class="pr">$25</span></li></ul></div>
+      <div><h4>John’s hours</h4><ul class="p-hours"><li data-d="1"><span>Mon</span><b>Off</b></li><li data-d="2"><span>Tue</span><b>8 AM–5 PM</b></li><li data-d="3"><span>Wed</span><b>8 AM–5 PM</b></li><li data-d="4"><span>Thu</span><b>8 AM–5 PM</b></li><li data-d="5"><span>Fri</span><b>8 AM–5 PM</b></li><li data-d="6"><span>Sat</span><b>8 AM–2 PM</b></li><li data-d="0"><span>Sun</span><b>Off</b></li></ul></div>
+    </div>
+  </div>
+</article><article class="panel" id="p-jessica" data-b="jessica" hidden>
+  <figure class="p-photo"><img src="assets/img/cut-b1504568_inspiration_7.jpg" alt="A cut by Jessica Renee" loading="lazy" style="object-position:50% 40%"><figcaption>Jessica’s work</figcaption></figure>
+  <div class="p-body">
+    <p class="p-handle">Jesladybarber</p>
+    <h3>Jessica Renee</h3>
+    <p class="p-rate"><span class="stars">★★★★★</span> 4.9 · 30 reviews on Booksy</p>
+    <p class="p-spec">Skin fades and the full hot-towel treatment: warm lather, straight razor, cold towel. Head shaves too.</p>
+    <p class="p-extra">Open seven days.</p>
+    <a class="book" href="https://booksy.com/en-us/dl/show-business/1504568" target="_blank" rel="noopener">Book with Jessica <span>on Booksy →</span></a>
+    <div class="p-cols">
+      <div><h4>Services</h4><ul class="p-svc"><li><div><b>Men’s haircut</b><small>Any style, no beard service.</small></div><span class="mins">30 min</span><span class="pr">$35</span></li><li><div><b>Skin fade</b><small>Skin-tight foil-shaver fade.</small></div><span class="mins">45 min</span><span class="pr">$40</span></li><li><div><b>Haircut &amp; beard</b><small>Razor-finished beard trim.</small></div><span class="mins">45 min</span><span class="pr">$42.50</span></li><li><div><b>Hot towel shave</b><small>Warm lather, straight razor, cold towel.</small></div><span class="mins">30 min</span><span class="pr">$35</span></li><li><div><b>Head shave</b><small>Hot towel and straight razor.</small></div><span class="mins">45 min</span><span class="pr">$40</span></li><li><div><b>VIP haircut + hot towel beard</b><small>The works.</small></div><span class="mins">45 min</span><span class="pr">$50</span></li><li><div><b>Beard trim</b><small>Razor finish.</small></div><span class="mins">20 min</span><span class="pr">$17.50</span></li><li><div><b>Kid’s haircut</b></div><span class="mins">30 min</span><span class="pr">$30</span></li></ul></div>
+      <div><h4>Jessica’s hours</h4><ul class="p-hours"><li data-d="1"><span>Mon</span><b>9 AM–12 PM & 1 PM–7 PM</b></li><li data-d="2"><span>Tue</span><b>9 AM–12 PM & 1 PM–7 PM</b></li><li data-d="3"><span>Wed</span><b>9 AM–12 PM & 1 PM–7 PM</b></li><li data-d="4"><span>Thu</span><b>9 AM–12 PM & 1 PM–7 PM</b></li><li data-d="5"><span>Fri</span><b>9 AM–12 PM & 1 PM–7 PM</b></li><li data-d="6"><span>Sat</span><b>9 AM–12 PM & 1 PM–5 PM</b></li><li data-d="0"><span>Sun</span><b>10 AM–3 PM</b></li></ul></div>
+    </div>
+  </div>
+</article><article class="panel" id="p-aj" data-b="aj" hidden>
+  <figure class="p-photo ph"><span class="ph-mono">AJ</span></figure>
+  <div class="p-body">
+    <p class="p-handle">Barber Cartel</p>
+    <h3>AJ “Auggie” Ortiz</h3>
+    <p class="p-rate">Books on theCut</p>
+    <p class="p-spec">AJ books through theCut app. Services, prices and open times are on his page.</p>
+    
+    <a class="book" href="https://book.thecut.co/barbercartel89" target="_blank" rel="noopener">Book with AJ <span>on theCut →</span></a>
+    <div class="p-cols">
+      <div><h4>Services</h4><p class="p-note">See AJ’s services and prices on theCut.</p></div>
+      <div><h4>AJ’s hours</h4><p class="p-note">Open times live on theCut.</p></div>
+    </div>
+  </div>
+</article></div>
+</section>
+
+<section class="shave">
+  <figure class="shave-photo"><img src="assets/img/juan-shave.jpg" alt="Black and white photo of a straight razor shave at the shop" loading="lazy"></figure>
+  <div class="shave-copy">
+    <p class="kick">The shave</p>
+    <h2>Hot towel.<br>Straight razor.<br>Cold towel.</h2>
+    <ol class="ritual">
+      <li><b>01</b>Hot towel opens it up</li>
+      <li><b>02</b>Warm lather</li>
+      <li><b>03</b>Straight razor, slow</li>
+      <li><b>04</b>Cold towel to finish</li>
+    </ol>
+    <p class="small">Ask Juan or Jessica for the full hot-towel service.</p>
+  </div>
+</section>
+
+<section class="fresh">
+  <div class="wrap">
+    <div class="sec-h"><p class="kick">Fresh out the chair</p><h2>Real cuts. Real clients.</h2></div>
+    <div class="cuts"><figure class="cut"><img src="assets/img/cut-b924691_inspiration_7.jpg" alt="Haircut by Juan at Bastrop’s Classic Cuts and Shaves" loading="lazy"><figcaption>by Juan</figcaption></figure><figure class="cut"><img src="assets/img/cut-b993638_inspiration_9.jpg" alt="Haircut by Rocky at Bastrop’s Classic Cuts and Shaves" loading="lazy"><figcaption>by Rocky</figcaption></figure><figure class="cut"><img src="assets/img/cut-b1504568_inspiration_3.jpg" alt="Haircut by Jessica at Bastrop’s Classic Cuts and Shaves" loading="lazy"><figcaption>by Jessica</figcaption></figure><figure class="cut"><img src="assets/img/cut-b924691_inspiration_5.jpg" alt="Haircut by Juan at Bastrop’s Classic Cuts and Shaves" loading="lazy"><figcaption>by Juan</figcaption></figure><figure class="cut"><img src="assets/img/cut-b993638_inspiration_12.jpg" alt="Haircut by Rocky at Bastrop’s Classic Cuts and Shaves" loading="lazy"><figcaption>by Rocky</figcaption></figure><figure class="cut"><img src="assets/img/cut-b1504568_inspiration_9.jpg" alt="Haircut by Jessica at Bastrop’s Classic Cuts and Shaves" loading="lazy"><figcaption>by Jessica</figcaption></figure><figure class="cut"><img src="assets/img/cut-b924691_inspiration_10.jpg" alt="Haircut by Juan at Bastrop’s Classic Cuts and Shaves" loading="lazy"><figcaption>by Juan</figcaption></figure><figure class="cut"><img src="assets/img/cut-b993638_inspiration_14.jpg" alt="Haircut by Rocky at Bastrop’s Classic Cuts and Shaves" loading="lazy"><figcaption>by Rocky</figcaption></figure></div>
+    <p class="small c">More on <a href="https://www.instagram.com/bastropsclassiccutsandshaves" target="_blank" rel="noopener">Instagram @bastropsclassiccutsandshaves</a></p>
+  </div>
+</section>
+
+<section class="reviews">
+  <div class="wrap">
+    <div class="sec-h"><p class="kick">Word on Childers Drive</p><h2>5.0 stars. 572 reviews.</h2></div>
+    <div class="rvs"><figure class="rv rv0"><blockquote>“Hands down one of the best haircuts I’ve ever received. There’s a reason why I’ll go nowhere else other than her chair.”</blockquote><figcaption>Chad <span>in Jessica’s chair · Booksy</span></figcaption></figure><figure class="rv rv1"><blockquote>“BEST IN BASTROP”</blockquote><figcaption>Marilyn <span>in John’s chair · Booksy</span></figcaption></figure><figure class="rv rv2"><blockquote>“Good consistent cut.”</blockquote><figcaption>Orlando <span>in Rocky’s chair · Booksy</span></figcaption></figure><figure class="rv rv3"><blockquote>“Great haircut, as always!!”</blockquote><figcaption>Jake <span>in Jessica’s chair · Booksy</span></figcaption></figure><figure class="rv rv4"><blockquote>“Amazing job on the cut.”</blockquote><figcaption>David <span>in John’s chair · Booksy</span></figcaption></figure></div>
+  </div>
+</section>
+
+<section class="visit">
+  <div class="wrap visit-in">
+    <div class="ticket">
+      <p class="kick">Walk-ins</p>
+      <h2>Call to see if a chair’s open right now.</h2>
+      <a class="book big" href="tel:+15125455979">Call (512) 545-5979</a>
+      <div class="addr">
+        <p><b>201 Childers Dr #105</b><br>Bastrop, TX 78602</p>
+        <a class="dir" href="https://www.google.com/maps/search/?api=1&query=201+Childers+Dr+%23105+Bastrop+TX+78602" target="_blank" rel="noopener">Directions →</a>
+      </div>
+      <p class="social"><a href="https://www.instagram.com/bastropsclassiccutsandshaves" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/bastropsclassiccutsandshaves" target="_blank" rel="noopener">Facebook</a></p>
+    </div>
+    <figure class="logo-card"><img src="assets/img/logo.jpg" alt="Bastrop's Classic Cuts and Shaves logo, est. 2023" loading="lazy"></figure>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <p class="f-brand">Bastrop’s Classic Cuts & Shaves</p>
+  <p>201 Childers Dr #105, Bastrop, TX · <a href="tel:+15125455979">(512) 545-5979</a></p>
+  <p class="demo">Demo site by Julian Campos. This is a sample design, not the official website of Bastrop’s Classic Cuts and Shaves. Photos, services and prices are from the barbers’ public Booksy pages.</p>
+</footer>
+<nav class="dock" aria-label="Quick actions"><a href="#chairs" class="d-book">Book a chair</a><a href="tel:+15125455979">Call</a><a href="https://www.google.com/maps/search/?api=1&query=201+Childers+Dr+%23105+Bastrop+TX+78602" target="_blank" rel="noopener">Map</a></nav>
+<script>window.CC={"juan": {"name": "Juan", "hours": {"0": [["13:00", "17:00"]], "1": [["15:00", "19:30"]], "2": [["15:00", "19:30"]], "3": [["15:00", "19:30"]], "4": [["15:00", "19:30"]], "5": [["15:00", "19:30"]], "6": [["13:00", "17:00"]]}}, "rocky": {"name": "Rocky", "hours": {"0": [["14:00", "18:00"]], "2": [["09:00", "18:00"]], "3": [["09:00", "17:30"]], "4": [["09:00", "18:45"]], "5": [["09:00", "17:45"]], "6": [["09:00", "17:00"]]}}, "john": {"name": "John", "hours": {"2": [["08:00", "17:00"]], "3": [["08:00", "17:00"]], "4": [["08:00", "17:00"]], "5": [["08:00", "17:00"]], "6": [["08:00", "14:00"]]}}, "jessica": {"name": "Jessica", "hours": {"0": [["10:00", "15:00"]], "1": [["09:00", "12:00"], ["13:00", "19:00"]], "2": [["09:00", "12:00"], ["13:00", "19:00"]], "3": [["09:00", "12:00"], ["13:00", "19:00"]], "4": [["09:00", "12:00"], ["13:00", "19:00"]], "5": [["09:00", "12:00"], ["13:00", "19:00"]], "6": [["09:00", "12:00"], ["13:00", "17:00"]]}}, "aj": {"name": "AJ", "hours": null}};</script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

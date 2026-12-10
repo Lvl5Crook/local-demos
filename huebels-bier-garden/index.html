@@ -1,114 +1,151 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow">
-<title>Huebel's Bier Garden | Smithville, TX Beer Joint Since 1945 (Demo)</title>
-<meta name="description" content="Old-fashioned family owned beer joint in Smithville, TX. Free pool, Friday karaoke, Texas Hold 'em.">
-<style>
-:root{--bg:#17120e;--ink:#f6ead8;--muted:#b9a68c;--line:#3a2e22;--card:#241c15;--accent:#f59e0b;--on-accent:#1b1205;--chip:#3a2a12;--chip-ink:#fcd34d}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-.demo-bar{background:#111;color:#fff;font-size:12.5px;text-align:center;padding:7px 12px;letter-spacing:.02em}
-.demo-bar b{color:#ffd54a}
-header.top{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
-header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
-.brand{font-weight:800;font-size:19px;letter-spacing:-.01em;text-decoration:none}
-.brand small{display:block;font-weight:600;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-nav a{font-size:14px;font-weight:600;text-decoration:none;margin-left:18px;color:var(--muted)}
-@media(max-width:640px){nav a.hide-m{display:none}}
-.btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:16px;padding:14px 22px;border-radius:12px;text-decoration:none;border:2px solid transparent;transition:transform .15s}
-.btn:active{transform:scale(.98)}
-.btn.primary{background:var(--accent);color:var(--on-accent)}
-.btn.ghost{border-color:currentColor}
-.hero{padding:56px 0 48px}
-.hero h1{font-size:clamp(34px,7vw,58px);line-height:1.04;letter-spacing:-.025em;font-weight:850;margin:12px 0 16px}
-.hero p.lead{font-size:clamp(17px,2.4vw,20px);max-width:36em;opacity:.92}
-.eyebrow{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;padding:6px 10px;border-radius:999px;background:var(--chip);color:var(--chip-ink)}
-.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-section{padding:56px 0}
-section h2{font-size:clamp(26px,4.5vw,36px);letter-spacing:-.02em;line-height:1.1;margin-bottom:10px}
-section .sub{color:var(--muted);max-width:40em;margin-bottom:28px}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
-.card h3{font-size:18px;margin:10px 0 6px}
-.card p{color:var(--muted);font-size:15px}
-.icon{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--chip);color:var(--chip-ink)}
-.icon svg{width:24px;height:24px}
-.hours{width:100%;border-collapse:collapse;font-size:16px}
-.hours td{padding:10px 0;border-bottom:1px dashed var(--line)}
-.hours td:last-child{text-align:right;font-weight:700}
-.ph{background:#fff3b0;color:#5a4500;border:1px dashed #c9a400;border-radius:6px;padding:1px 6px;font-size:.92em;font-weight:600}
-.ph-block{background:#fff8d6;border:2px dashed #c9a400;color:#5a4500;border-radius:16px;display:grid;place-items:center;text-align:center;font-weight:700;padding:28px;min-height:160px}
-.split{display:grid;gap:28px;grid-template-columns:1fr}
-@media(min-width:820px){.split{grid-template-columns:1.1fr .9fr}}
-.callbar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid #ddd;backdrop-filter:blur(8px)}
-.callbar .btn{flex:1;justify-content:center;padding:13px 10px;font-size:15px}
-@media(min-width:820px){.callbar{display:none}}
-footer{padding:36px 0 110px;font-size:14px;color:var(--muted);border-top:1px solid var(--line)}
-footer .disclaimer{margin-top:14px;font-size:12.5px;padding:10px 12px;border-radius:10px;background:var(--card);border:1px solid var(--line)}
-@media(min-width:820px){footer{padding-bottom:40px}}
-
-</style></head>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Huebel’s Bier Garden · Smithville, TX · Est. 1945 (demo)</title>
+<meta name="description" content="Sample website design for Huebel’s Bier Garden, 207 NW 2nd St, Smithville TX. Cold beer, free pool, Friday karaoke and Texas Hold’em.">
+<meta name="theme-color" content="#0d1310">
+<link rel="preload" href="assets/fonts/tiltneon-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2032%2032%27%3E%3Crect%20width%3D%2732%27%20height%3D%2732%27%20rx%3D%276%27%20fill%3D%27%231f5b34%27/%3E%3Ctext%20x%3D%2716%27%20y%3D%2724%27%20font-size%3D%2722%27%20text-anchor%3D%27middle%27%20fill%3D%27%23f3e6c4%27%20font-family%3D%27Georgia%27%3EH%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
 <body>
-<div class="demo-bar"><b>DEMO CONCEPT</b> · built from public info · yellow boxes are placeholders to confirm with the owner</div>
+<header class="bar">
+  <a href="#top" class="mini-sign" aria-label="Huebel's Bier Garden, home"><span class="ms-name">Huebel’s</span><span class="ms-sub">Bier Garden</span></a>
+  <p class="open" id="open"><i></i><span id="openTxt">3 PM – midnight daily</span></p>
+  <a class="bar-call" href="tel:+15122372221">Call</a>
+</header>
 
-<header class="top"><div class="wrap">
- <a class="brand" href="#">Huebel's Bier Garden<small>Smithville, Texas</small></a>
- <nav><a href="#nights" class="hide-m">Nights</a><a href="#party" class="hide-m">Parties</a><a href="#visit">Visit</a></nav>
-</div></header>
-<section class="hero" style="background:radial-gradient(900px 360px at 85% -10%,#5b3a12 0,transparent 60%),linear-gradient(180deg,#201810,#17120e)">
- <div class="wrap">
-  <span class="eyebrow">Smithville's old-fashioned beer joint · Since 1945</span>
-  <h1>Cold beer, free pool and good people.</h1>
-  <p class="lead">A family owned and operated Smithville watering hole. Karaoke on Fridays, Texas Hold 'em most nights, and pool is free all day, every day.</p>
-  <div class="cta-row">
-   <a class="btn primary" href="tel:+15122372221"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> Call (512) 237-2221</a>
-   <a class="btn ghost" style="color:var(--ink)" href="https://maps.google.com/?q=207+NW+2nd+St+Smithville+TX+78957"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Get directions</a>
+<main id="top">
+<section class="hero">
+  <div class="tin" aria-hidden="true"></div>
+  <div class="hero-in">
+    <div class="sign" role="img" aria-label="Huebel's Bier Garden sign, established 1945">
+      <span class="sign-h">Huebel’s</span>
+      <span class="sign-bg">Bier<br>Garden</span>
+      <span class="sign-est">Est. 1945</span>
+      <span class="dart" aria-hidden="true"></span>
+    </div>
+    <h1 class="neon"><span class="n1">Cold beer</span><span class="n2">since <b>1945</b>.</span></h1>
+    <p class="lede">Smithville’s old-school beer joint on NW 2nd Street. Free pool all day, every day. Karaoke on Friday nights. Cards most nights at 7.</p>
+    <div class="cta">
+      <a class="btn neon-btn" href="#tonight">What’s on tonight</a>
+      <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Huebel%27s+Bier+Garden+207+NW+2nd+St+Smithville+TX+78957" target="_blank" rel="noopener">Directions</a>
+    </div>
   </div>
-  <p style="margin-top:18px;font-size:14px;color:var(--muted)"><svg width="14" height="14" style="color:#f59e0b;vertical-align:-2px" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg> 4.3 from 106 Google reviews <span style="opacity:.7">(as of Dec 8, 2026)</span></p>
- </div>
 </section>
-<section id="nights"><div class="wrap">
- <h2>What's going on</h2>
- <p class="sub">Weekly events from public listings. <span class="ph">confirm times with the owner</span></p>
- <div class="grid">
-  <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4"/></svg></div><h3>Karaoke Fridays</h3><p>Friday nights.</p></div>
-  <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="14" height="18" rx="2"/><path d="M8 9h4M20 7l-3 14"/></svg></div><h3>Texas Hold 'em</h3><p>Monday–Thursday and Saturday at 7 PM, Sunday at 5 PM.</p></div>
-  <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6h11v14H5zM16 9h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-3M8 10v6M12 10v6"/></svg></div><h3>Free pool all day</h3><p>Every day, no quarters.</p></div>
-  <div class="card"><div class="icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 6.9 7.5.6-5.7 4.9 1.8 7.3L12 17.8 5.4 21.7l1.8-7.3L1.5 9.5 9 8.9z"/></svg></div><h3>8-ball tournaments</h3><p>Weekly 8-ball tournaments.</p></div>
- </div>
- <div class="ph-block" style="margin-top:20px">Sample: "This week's events" calendar<br><span style="font-weight:500">The owner updates this from a phone: live music, specials, holiday hours. Example only.</span></div>
-</div></section>
-<section id="party" style="background:var(--card)"><div class="wrap split">
- <div>
-  <h2>Book your party here</h2>
-  <p class="sub">Huebel's is a good spot for a birthday party, anniversary or retirement party. Call and ask about hosting yours. <span class="ph">confirm party details / capacity</span></p>
-  <div class="cta-row"><a class="btn primary" href="tel:+15122372221">Call about a party</a></div>
- </div>
- <div class="ph-block" style="background:#2a1f12;border-color:#a37a10;color:#fde68a">Sample photo area<br><span style="font-weight:500">Add real photos of the bar, patio and pool tables</span></div>
-</div></section>
-<section id="hours"><div class="wrap split">
- <div>
-  <h2>Hours</h2>
-  <table class="hours">
-   <tr><td>Every day</td><td>3:00 PM – 12:00 AM</td></tr>
-  </table>
-  <p style="margin-top:12px;font-size:13px;color:var(--muted)">Hours from the public Google listing, Dec 8, 2026. <span class="ph">confirm weekend / late hours with owner</span></p>
- </div>
- <div class="card" id="visit">
-  <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-  <h3>Find us in downtown Smithville</h3>
-  <p style="color:var(--ink);font-size:17px;font-weight:600">207 NW 2nd St<br>Smithville, TX 78957</p>
-  <div class="cta-row"><a class="btn primary" href="tel:+15122372221">Call</a></div>
- </div>
-</div></section>
-<footer><div class="wrap">
- <b>Huebel's Bier Garden</b> · 207 NW 2nd St, Smithville, TX 78957
- <div class="disclaimer">Demo site made for Huebel's Bier Garden. Not affiliated. Built only from public listings for a website pitch. Yellow boxes are placeholders to fill with the owner's real photos and details.</div>
-</div></footer>
-<div class="callbar" style="background:rgba(23,18,14,.96);border-color:#3a2e22"><a class="btn primary" href="tel:+15122372221">Call</a><a class="btn ghost" style="color:var(--ink)" href="https://maps.google.com/?q=207+NW+2nd+St+Smithville+TX+78957">Directions</a></div>
 
-</body></html>
+<section class="photo-band">
+  <figure><img src="assets/img/front.jpg" alt="The front of Huebel's Bier Garden with its green sign and the Karaoke Friday Nights and Free Pool banners" fetchpriority="high"></figure>
+  <p class="cap"><span>207 NW 2nd St</span> Look for the green sign and the free pool banner.</p>
+</section>
+
+<section class="tonight" id="tonight">
+  <div class="wrap">
+    <div class="board-wrap">
+      <div class="board">
+        <p class="chalk-kicker">This week at</p>
+        <h2 class="chalk-h">Huebel’s</h2>
+        <ul class="week" id="week"><li class="row" data-d="1" tabindex="0" role="button" aria-pressed="false"><span class="day">Mon</span><span class="what">Texas Hold’em</span><span class="when">7 PM</span><span class="arrow" aria-hidden="true">◀</span></li><li class="row" data-d="2" tabindex="0" role="button" aria-pressed="false"><span class="day">Tue</span><span class="what">Texas Hold’em</span><span class="when">7 PM</span><span class="arrow" aria-hidden="true">◀</span></li><li class="row" data-d="3" tabindex="0" role="button" aria-pressed="false"><span class="day">Wed</span><span class="what">Texas Hold’em</span><span class="when">7 PM</span><span class="arrow" aria-hidden="true">◀</span></li><li class="row" data-d="4" tabindex="0" role="button" aria-pressed="false"><span class="day">Thu</span><span class="what">Texas Hold’em</span><span class="when">7 PM</span><span class="arrow" aria-hidden="true">◀</span></li><li class="row" data-d="5" tabindex="0" role="button" aria-pressed="false"><span class="day">Fri</span><span class="what">Karaoke Night</span><span class="when">Friday night</span><span class="arrow" aria-hidden="true">◀</span></li><li class="row" data-d="6" tabindex="0" role="button" aria-pressed="false"><span class="day">Sat</span><span class="what">Texas Hold’em</span><span class="when">7 PM</span><span class="arrow" aria-hidden="true">◀</span></li><li class="row" data-d="0" tabindex="0" role="button" aria-pressed="false"><span class="day">Sun</span><span class="what">Texas Hold’em</span><span class="when">5 PM</span><span class="arrow" aria-hidden="true">◀</span></li></ul>
+        <div class="detail" id="detail" aria-live="polite"><span class="tag" id="dTag">Tonight</span><p id="dTxt">Pool’s free all day.</p></div>
+        <p class="chalk-foot">Free pool &nbsp;·&nbsp; every day &nbsp;·&nbsp; all day</p>
+        <span class="eraser" aria-hidden="true"></span>
+      </div>
+    </div>
+    <div class="tonight-side">
+      <p class="kicker">Tonight at Huebel’s</p>
+      <h2>The board lights up on today.</h2>
+      <p>Tap any night to see what’s on. Friday karaoke goes straight into your phone’s calendar, so you don’t have to remember.</p>
+      <button class="btn neon-btn" type="button" id="ics">+ Add Friday karaoke to my calendar</button>
+      <a class="btn ghost" href="https://www.facebook.com/Huebels/" target="_blank" rel="noopener">Tournaments & live music on Facebook</a>
+    </div>
+  </div>
+</section>
+
+<section class="garage">
+  <div class="wrap garage-in">
+    <figure class="garage-photo"><img src="assets/img/pool-room.jpg" alt="Pool tables under the tin ceiling inside Huebel's" loading="lazy"></figure>
+    <div class="garage-copy">
+      <p class="kicker">The garage</p>
+      <h2>No frills. On purpose.</h2>
+      <p>Huebel’s lives in an old garage with a tin ceiling, license plates on the wall and pool tables down the middle. Rack ’em up, they’re free. Cold domestic beer and a patio out back.</p>
+      <ul class="stats">
+        <li><b>1945</b><span>Established</span></li>
+        <li><b>$0</b><span>Pool, all day</span></li>
+        <li><b>3–12</b><span>Open daily</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="history">
+  <div class="wrap">
+    <p class="kicker">Since 1945</p>
+    <h2>Eighty-plus years on Second Street.</h2>
+    <ol class="coasters"><li class="coaster c0"><span class="yr">1945</span><b>Doors open</b><p>Huebel’s starts pouring on Second Street. The sign out front still says EST. 1945.</p></li><li class="coaster c1"><span class="yr">1998</span><b>Movie star</b><p>The bar shows up in <i>Hope Floats</i>, one of the films shot around Smithville.</p></li><li class="coaster c2"><span class="yr">2013</span><b>Back on screen</b><p>Huebel’s is in another feature, <i>Doonby</i>.</p></li><li class="coaster c3"><span class="yr">2020</span><b>Fresh coat</b><p>The garage got new paint inside and out, and the regulars came back that October.</p></li><li class="coaster c4"><span class="yr">Today</span><b>Still pouring</b><p>Fires, floods and a pandemic later: cold beer, free pool, same corner.</p></li></ol>
+  </div>
+</section>
+
+<section class="patio">
+  <figure class="patio-photo"><img src="assets/img/band.jpg" alt="A band playing under the trees on the patio at night" loading="lazy"></figure>
+  <div class="patio-copy">
+    <p class="kicker">Out back</p>
+    <h2>Pickers on the patio.</h2>
+    <p>Local players set up under the trees on weekends. Check Facebook for who’s on.</p>
+  </div>
+</section>
+
+<section class="party">
+  <div class="wrap party-in">
+    <div>
+      <p class="kicker">Throw it here</p>
+      <h2>Birthdays. Anniversaries. Retirement parties.</h2>
+      <p>Huebel’s is a family-owned beer joint, and it’s made for that birthday, anniversary or retirement party. Call and set it up.</p>
+    </div>
+    <ul class="party-list">
+      <li>Birthday</li><li>Anniversary</li><li>Retirement</li><li>8-ball tournament</li>
+    </ul>
+    <a class="btn neon-btn big" href="tel:+15122372221">Call (512) 237-2221</a>
+  </div>
+</section>
+
+<section class="regulars">
+  <div class="wrap">
+    <p class="kicker">Overheard</p>
+    <h2>4.3 stars from 106 Google reviews.</h2>
+    <div class="qgrid"><figure class="q q0"><blockquote>Great place, cold beer, and great service.</blockquote><figcaption>Google review</figcaption></figure><figure class="q q1"><blockquote>Great group of staff and patrons.</blockquote><figcaption>Google review</figcaption></figure><figure class="q q2"><blockquote>Nice environment, friendly people, and cold beer. Had a blast.</blockquote><figcaption>Google review</figcaption></figure><figure class="q q3"><blockquote>We ended up visiting with nearly everyone in the place over the next couple of hours, as everyone was super friendly.</blockquote><figcaption>Tripadvisor review</figcaption></figure></div>
+  </div>
+</section>
+
+<section class="find" id="find">
+  <div class="wrap find-in">
+    <div class="find-card">
+      <p class="kicker">Find us downtown</p>
+      <h2>207 NW 2nd St<br>Smithville, TX</h2>
+      <p class="hrs"><b>Every day</b> 3 PM – 12 AM</p>
+      <ul class="know">
+        <li>Beer & wine only</li><li>No kitchen</li><li>Free pool all day</li><li>Patio out back</li>
+      </ul>
+      <div class="cta"><a class="btn neon-btn" href="tel:+15122372221">Call (512) 237-2221</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=Huebel%27s+Bier+Garden+207+NW+2nd+St+Smithville+TX+78957" target="_blank" rel="noopener">Get directions</a></div>
+    </div>
+    <figure class="find-photo"><img src="assets/img/bar.jpg" alt="The bar at Huebel's under neon light" loading="lazy"></figure>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-sign"><span>Huebel’s</span><small>Bier Garden · Est. 1945</small></div>
+  <p>207 NW 2nd St, Smithville, TX 78957 · <a href="tel:+15122372221">(512) 237-2221</a></p>
+  <p class="demo">Demo site by Julian Campos. This is a sample design, not the official website of Huebel’s Bier Garden. Photos are from public listings.</p>
+</footer>
+
+<nav class="dock" aria-label="Quick actions">
+  <a href="tel:+15122372221" class="d-call">Call</a><a href="https://www.google.com/maps/search/?api=1&query=Huebel%27s+Bier+Garden+207+NW+2nd+St+Smithville+TX+78957" target="_blank" rel="noopener">Directions</a><a href="#tonight">Tonight</a>
+</nav>
+<script>window.HB_WEEK={1: 'Cards at 7. Pool’s free all day.', 2: 'Cards at 7. Pool’s free all day.', 3: 'Cards at 7. Pool’s free all day.', 4: 'Cards at 7. Pool’s free all day.', 5: 'Grab the mic. Pool’s free all day.', 6: 'Cards at 7. Pool’s free all day.', 0: 'Early game at 5. Pool’s free all day.'};</script>
+<script src="assets/app.js" defer></script>
+</body>
+</html>
