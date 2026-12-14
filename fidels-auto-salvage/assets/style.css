@@ -169,3 +169,9 @@ section{position:relative}
   .signs,.visit-body{padding:0}
   .office-photo{aspect-ratio:4/3;border:6px solid #fff}
 }
+
+/* concept-demo notice (Chariot Web Co) */
+.cwc-bar{background:#0e2a52;color:#f7f6f1;font-family:inherit;font-size:12px;line-height:1.35;font-weight:600;letter-spacing:.01em;text-align:center;padding:7px 14px;position:relative;z-index:200}
+.cwc-bar a{color:#ffe14d;text-decoration:underline;text-underline-offset:2px}
+html[data-lang="en"] .cwc-bar [lang="es"],html[data-lang="es"] .cwc-bar [lang="en"]{display:none}
+.demo a{color:inherit;text-decoration:underline;text-underline-offset:2px}
