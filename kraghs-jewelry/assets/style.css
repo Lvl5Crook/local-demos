@@ -185,3 +185,9 @@ legend{font:500 .7rem/1 var(--sans);letter-spacing:.24em;text-transform:uppercas
   .ticket{position:absolute;left:0;top:0;width:100%;border:1px solid #000}
 }
 @media (prefers-reduced-motion:reduce){.seal svg{animation:none}html{scroll-behavior:auto}}
+
+/* concept-demo notice (Chariot Web Co) */
+.cwc-bar{background:#0c0907;color:#e9dcc3;font-family:inherit;font-size:12px;line-height:1.35;font-weight:600;letter-spacing:.01em;text-align:center;padding:7px 14px;position:relative;z-index:200}
+.cwc-bar a{color:#e7cd86;text-decoration:underline;text-underline-offset:2px}
+html[data-lang="en"] .cwc-bar [lang="es"],html[data-lang="es"] .cwc-bar [lang="en"]{display:none}
+.demo a{color:inherit;text-decoration:underline;text-underline-offset:2px}
