@@ -183,3 +183,9 @@ address{font:900 1.9rem/1 var(--disp);font-style:normal;text-transform:uppercase
   .visit-cta{grid-template-columns:1fr 1fr}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* concept-demo notice (Chariot Web Co) */
+.cwc-bar{background:#1c1a17;color:#fbfaf6;font-family:inherit;font-size:12px;line-height:1.35;font-weight:600;letter-spacing:.01em;text-align:center;padding:7px 14px;position:relative;z-index:200}
+.cwc-bar a{color:#d9b98c;text-decoration:underline;text-underline-offset:2px}
+html[data-lang="en"] .cwc-bar [lang="es"],html[data-lang="es"] .cwc-bar [lang="en"]{display:none}
+.demo a{color:inherit;text-decoration:underline;text-underline-offset:2px}
