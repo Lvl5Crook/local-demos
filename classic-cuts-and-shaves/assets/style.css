@@ -131,3 +131,9 @@ h2{font:400 clamp(44px,11vw,74px)/.9 'Bebas Neue',sans-serif;letter-spacing:.01e
 .dock a{text-align:center;text-decoration:none;color:var(--cream);font:400 21px 'Bebas Neue',sans-serif;letter-spacing:.08em;padding:10px 4px;border-radius:8px;border:1px solid rgba(217,178,106,.4)}
 .dock .d-book{background:var(--red2);border-color:var(--red2)}
 @media(min-width:900px){.dock{display:none}body{padding-bottom:0}.pole{width:14px}body{padding-left:14px}}
+
+/* concept-demo notice (Chariot Web Co) */
+.cwc-bar{background:#0f1830;color:#f5efe0;font-family:inherit;font-size:12px;line-height:1.35;font-weight:600;letter-spacing:.01em;text-align:center;padding:7px 14px;position:relative;z-index:200}
+.cwc-bar a{color:#d9b26a;text-decoration:underline;text-underline-offset:2px}
+html[data-lang="en"] .cwc-bar [lang="es"],html[data-lang="es"] .cwc-bar [lang="en"]{display:none}
+.demo a{color:inherit;text-decoration:underline;text-underline-offset:2px}
