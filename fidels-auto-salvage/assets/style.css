@@ -90,7 +90,7 @@ section{position:relative}
   background:repeating-linear-gradient(90deg,var(--steel-d) 0,var(--steel) 9px,var(--steel-l) 15px,var(--steel) 21px,var(--steel-d) 30px)}
 .pulled .sec-head h2{color:#fff;text-shadow:3px 3px 0 var(--red)}
 .pulled .sec-head .q{color:#e8efff}.pulled cite{color:#c6d4ef}
-.hooks{display:grid;grid-template-columns:1fr 1fr;gap:16px 12px;padding:6px 16px 0}
+.hooks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px;padding:6px 16px 0}
 .hooks figure{margin:0;position:relative;background:#fff;padding:6px 6px 0;border-radius:2px;box-shadow:0 10px 20px -8px rgba(0,0,0,.6)}
 .hooks figure:nth-child(odd){transform:rotate(-1.5deg)}.hooks figure:nth-child(even){transform:rotate(1.2deg)}
 .hooks img{width:100%;aspect-ratio:1/1;object-fit:cover}
