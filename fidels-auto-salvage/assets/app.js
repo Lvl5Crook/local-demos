@@ -16,9 +16,9 @@
   }
   document.getElementById('go').addEventListener('click',function(){var r=document.getElementById('result');r.hidden=false;finder();r.scrollIntoView({behavior:'smooth',block:'nearest'})});
   ['yr','mk','md','pt'].forEach(function(id){document.getElementById(id).addEventListener('input',function(){if(!document.getElementById('result').hidden)finder()})});
-  function sell(){var m=L('Hi Fidel’s, I want to sell a car: ','Hola Fidel’s, quiero vender un carro: ')+(v('sv')||L('(year make model)','(año marca modelo)'))+'. '+L('Runs: ','¿Enciende?: ')+document.getElementById('sr').selectedOptions[0].textContent+'. '+L('Photos attached.','Mando fotos.');
-    document.getElementById('sellSms').href='sms:+15123032000?&body='+encodeURIComponent(m)}
-  ['sv','sr'].forEach(function(id){document.getElementById(id).addEventListener('input',sell)});sell();
+  function sell(){var sr=document.getElementById('sr'),sb=document.getElementById('sellSms');if(!sr||!sb)return;var m=L('Hi Fidel’s, I want to sell a car: ','Hola Fidel’s, quiero vender un carro: ')+(v('sv')||L('(year make model)','(año marca modelo)'))+'. '+L('Runs: ','¿Enciende?: ')+sr.selectedOptions[0].textContent+'. '+L('Photos attached.','Mando fotos.');
+    sb.href='sms:+15123032000?&body='+encodeURIComponent(m)}
+  ['sv','sr'].forEach(function(id){var el=document.getElementById(id);if(el)el.addEventListener('input',sell)});sell();
   // language toggle
   var nodes=document.querySelectorAll('[data-es]');nodes.forEach(function(n){n.dataset.en=n.innerHTML});
   document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){
