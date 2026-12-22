@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Freedom Towing &amp; Recovery | 24/7 Bastrop TX Towing &amp; Roadside</title>
+  <meta name="description" content="Always open and ready to help in Bastrop County. 24/7 flatbed towing, lockouts, jump starts, tire changes, winch outs, and fuel delivery. Call direct: (512) 818-2155." />
+  <link rel="stylesheet" href="./assets/fonts.css" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2316181c'/%3E%3Crect y='22' width='32' height='10' fill='%239c2224'/%3E%3Ctext x='16' y='19' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='16' fill='%23f8f9fa'%3EF%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <div class="concept-bar">
+    <div class="wrap concept-inner">
+      <span>Website concept built for Freedom Towing &amp; Recovery by <a href="https://chariotsites.com" target="_blank" rel="noopener">Chariot Web Co</a></span>
+      <span class="concept-meta">Bastrop, TX</span>
+    </div>
+  </div>
+
+  <header class="dispatch-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Freedom Towing &amp; Recovery home">
+        <span class="brand-stripe" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name">FREEDOM TOWING &amp; RECOVERY</span>
+          <span class="brand-sub">BASTROP &amp; SURROUNDING COUNTIES</span>
+        </span>
+      </a>
+      <div class="header-actions">
+        <span class="live-pill"><span class="live-dot" aria-hidden="true"></span>OPEN 24 / 7 / 365</span>
+        <a class="header-call" href="tel:+15128182155">(512) 818-2155</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="dispatch-hero">
+      <div class="wrap hero-grid">
+        <div class="hero-left">
+          <p class="eyebrow">ALWAYS OPEN &amp; READY TO HELP</p>
+          <h1>24/7 Bastrop Flatbed Towing &amp; Roadside Help</h1>
+          <p class="hero-lead">Stranded on Hwy 71, Hwy 21, Hwy 95, or around town? Build your location readout below and call our local Bastrop line direct for a real ETA.</p>
+
+          <section class="dispatch-card" aria-labelledby="dispatch-card-title">
+            <div class="dispatch-card-head">
+              <div>
+                <h2 id="dispatch-card-title">Direct Roadside Dispatch Card</h2>
+                <p>Skip third-party call centers. Tap your details and reach our local dispatcher directly.</p>
+              </div>
+              <span class="unit-tag">LOCAL DISPATCH</span>
+            </div>
+
+            <div class="field-group">
+              <span class="field-label">1. What do you need?</span>
+              <div class="chip-grid" role="group" aria-label="Roadside service needed" data-group="issue">
+                <button type="button" class="chip is-active" data-value="Flatbed Tow">Flatbed Tow</button>
+                <button type="button" class="chip" data-value="Lockout">Lockout</button>
+                <button type="button" class="chip" data-value="Jump Start">Jump Start</button>
+                <button type="button" class="chip" data-value="Tire Change">Tire Change</button>
+                <button type="button" class="chip" data-value="Winch Out">Winch Out</button>
+                <button type="button" class="chip" data-value="Fuel Delivery">Fuel Delivery</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <span class="field-label">2. Highway or area</span>
+              <div class="chip-grid" role="group" aria-label="Highway or town" data-group="area">
+                <button type="button" class="chip is-active" data-value="Hwy 71">Hwy 71</button>
+                <button type="button" class="chip" data-value="Bastrop">Bastrop</button>
+                <button type="button" class="chip" data-value="Smithville">Smithville</button>
+                <button type="button" class="chip" data-value="Cedar Creek">Cedar Creek</button>
+                <button type="button" class="chip" data-value="Elgin">Elgin</button>
+                <button type="button" class="chip" data-value="Hwy 21 / 95">Hwy 21 / 95</button>
+              </div>
+            </div>
+
+            <div class="two-col-inputs">
+              <div class="field-group">
+                <label class="field-label" for="landmark-input">Nearest exit, cross street, or landmark</label>
+                <input id="landmark-input" type="text" placeholder="Example: Hwy 71 E near Harmon Rd or Buc-ee's" autocomplete="off" />
+              </div>
+              <div class="field-group">
+                <label class="field-label" for="vehicle-select">3. Vehicle type</label>
+                <select id="vehicle-select">
+                  <option value="Sedan / Coupe">Sedan / Coupe</option>
+                  <option value="SUV / Crossover">SUV / Crossover</option>
+                  <option value="Pickup Truck">Pickup Truck</option>
+                  <option value="Van / Work Truck">Van / Work Truck</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="readout-box" aria-live="polite">
+              <div class="readout-top">
+                <span class="readout-tag">DISPATCH READOUT</span>
+                <span class="readout-status">READY TO CALL OR TEXT</span>
+              </div>
+              <p id="dispatch-summary" class="readout-text"></p>
+            </div>
+
+            <div class="dispatch-cta-row">
+              <a class="btn-primary" href="tel:+15128182155">Call Direct Dispatch:&nbsp;<span class="nowrap-num">(512)&nbsp;818-2155</span></a>
+              <a id="sms-dispatch-btn" class="btn-secondary" href="sms:+15128182155">Text Details</a>
+              <button id="copy-dispatch-btn" type="button" class="btn-ghost">Copy Readout</button>
+            </div>
+            <p class="direct-note">Calling direct connects you straight to our Bastrop dispatcher with a real ETA and competitive local pricing.</p>
+          </section>
+        </div>
+
+        <aside class="hero-right" aria-label="Freedom Towing flatbed rollback truck">
+          <div class="fleet-frame">
+            <div class="fleet-stripe" aria-hidden="true"></div>
+            <img
+              src="./assets/images/freedom-flatbed-truck.jpg"
+              alt="Freedom Towing &amp; Recovery white and crimson flatbed rollback tow truck carrying a black sedan in Bastrop County"
+              width="1000"
+              height="750"
+            />
+            <div class="fleet-caption">
+              <span class="fleet-badge">FLATBED ROLLBACK</span>
+              <span>Uniformed local drivers serving Bastrop &amp; surrounding counties</span>
+            </div>
+          </div>
+
+          <div class="trust-stats">
+            <div class="stat-cell">
+              <span class="stat-num">24/7</span>
+              <span class="stat-label">365-Day Local Dispatch</span>
+            </div>
+            <div class="stat-cell">
+              <span class="stat-num">17+ YRS</span>
+              <span class="stat-label">Towing Experience</span>
+            </div>
+            <div class="stat-cell">
+              <span class="stat-num">4.5 / 5</span>
+              <span class="stat-label">79 Google Reviews</span>
+            </div>
+          </div>
+
+          <div class="yard-card">
+            <span class="yard-kicker">BASTROP DISPATCH YARD</span>
+            <p class="yard-address">106 B Harmon Rd, Bastrop, TX 78602</p>
+            <p class="yard-cross">Between Highway 71 E and 1st St</p>
+            <div class="yard-links">
+              <a href="https://maps.google.com/?q=106+B+Harmon+Rd+Bastrop+TX+78602" target="_blank" rel="noopener">Open in Maps</a>
+              <a href="mailto:freedomtowingrecovery@yahoo.com">freedomtowingrecovery@yahoo.com</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="services-band" id="services">
+      <div class="wrap">
+        <div class="band-head">
+          <span class="eyebrow">ROADSIDE &amp; RECOVERY CAPABILITIES</span>
+          <h2>Six Ways We Get You Off the Shoulder Safely</h2>
+        </div>
+
+        <div class="services-matrix">
+          <article class="service-tile">
+            <span class="tile-num">01</span>
+            <h3>24 HR Towing &amp; Recovery</h3>
+            <p>Local flatbed rollback towing for breakdowns, accident recovery, and shop transport across Bastrop County and surrounding areas.</p>
+          </article>
+          <article class="service-tile">
+            <span class="tile-num">02</span>
+            <h3>Lockouts</h3>
+            <p>Locked keys inside at HEB, Buc-ee's, home, or work? Call direct for quick, careful entry so you can get back on the road.</p>
+          </article>
+          <article class="service-tile">
+            <span class="tile-num">03</span>
+            <h3>Jump Starts</h3>
+            <p>Dead battery in a driveway, parking lot, or roadside pull-off. Our uniformed drivers bring heavy-duty jump packs 24 hours a day.</p>
+          </article>
+          <article class="service-tile">
+            <span class="tile-num">04</span>
+            <h3>Tire Changes</h3>
+            <p>Blowout on Hwy 71 or a flat in tight traffic. Let our crew swap your spare safely without you kneeling on a dark shoulder.</p>
+          </article>
+          <article class="service-tile">
+            <span class="tile-num">05</span>
+            <h3>Winch Outs</h3>
+            <p>Stuck in mud, gravel, a rural ditch, or a tight county driveway? Controlled winching to recover your car or truck cleanly.</p>
+          </article>
+          <article class="service-tile">
+            <span class="tile-num">06</span>
+            <h3>Fuel Deliveries</h3>
+            <p>Ran dry between Bastrop, Smithville, Cedar Creek, or Elgin? We bring fuel straight to your vehicle so you can make the next station.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="corridor-band" aria-labelledby="corridor-title">
+      <div class="wrap corridor-grid">
+        <div>
+          <span class="eyebrow">LOCAL COVERAGE AREA</span>
+          <h2 id="corridor-title">Stationed in Bastrop, Ready Across Surrounding Counties</h2>
+          <p class="corridor-copy">Because our yard sits right off Highway 71 E on Harmon Rd, our trucks roll locally instead of dispatching out of Austin. We cover Bastrop, Smithville, Cedar Creek, Elgin, and the county roads in between.</p>
+        </div>
+        <div class="highway-signs" aria-label="Primary highways and towns served">
+          <span class="hw-sign">HWY 71</span>
+          <span class="hw-sign">HWY 21</span>
+          <span class="hw-sign">HWY 95</span>
+          <span class="hw-sign">BASTROP</span>
+          <span class="hw-sign">SMITHVILLE</span>
+          <span class="hw-sign">CEDAR CREEK</span>
+          <span class="hw-sign">ELGIN</span>
+          <span class="hw-sign">FM ROADS</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="owners-band" id="about">
+      <div class="wrap owners-grid">
+        <div class="owner-story">
+          <span class="eyebrow">OWNED &amp; OPERATED BY TWO LIFELONG BASTROP COUNTY RESIDENTS</span>
+          <h2>Run by Crea Parsons &amp; Tammy Hiland</h2>
+          <p>Tammy ran a towing company for 10 years before opening Freedom Towing &amp; Recovery with her lifelong best friend Crea. Today the team brings 17+ years of towing experience, uniformed drivers, and straightforward local pricing to every call.</p>
+          <blockquote class="owner-quote">
+            "Most people who need a Tow truck are usually having a bad day, if my drivers can put them at ease upon arrival thats always a plus. We strive to turn a bad experience into the best possible experience. All of my drivers are in uniform and very accommodating to any customer needs."
+            <footer>Tammy Hiland &amp; Crea Parsons, Owners</footer>
+          </blockquote>
+        </div>
+
+        <div class="review-panel">
+          <span class="eyebrow">VERIFIED LOCAL FEEDBACK</span>
+          <h3>Fast Direct Response When It Counts</h3>
+          <div class="review-card">
+            <p class="review-stars" aria-label="5 out of 5 stars">5.0 STARS &middot; DIRECT DISPATCH</p>
+            <p class="review-text">"Wes, the tow truck driver assigned to my call, arrived within 30 minutes of my call."</p>
+            <p class="review-meta">Verified local customer review (May 2025)</p>
+          </div>
+          <div class="review-summary-row">
+            <div>
+              <strong>4.5 Stars on Google</strong>
+              <span>79 public reviews</span>
+            </div>
+            <div>
+              <strong>Direct Local Line</strong>
+              <a href="tel:+15128182155">(512) 818-2155</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="footer-brand">FREEDOM TOWING &amp; RECOVERY</p>
+        <p class="footer-line">ALWAYS OPEN &amp; READY TO HELP &middot; 24 Hours / 365 Days</p>
+      </div>
+      <div>
+        <p class="footer-label">DISPATCH &amp; YARD</p>
+        <p class="footer-line"><a href="tel:+15128182155">(512) 818-2155</a> &middot; <a href="mailto:freedomtowingrecovery@yahoo.com">freedomtowingrecovery@yahoo.com</a></p>
+        <p class="footer-line">Yard: 106 B Harmon Rd, Bastrop, TX 78602 &middot; Mailing: P.O. Box 2, Smithville, TX 78957</p>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <span>Demo concept created by <a href="https://chariotsites.com" target="_blank" rel="noopener">Chariot Web Co</a> using verified public business information.</span>
+    </div>
+  </footer>
+
+  <script src="./assets/app.js"></script>
+</body>
+</html>
