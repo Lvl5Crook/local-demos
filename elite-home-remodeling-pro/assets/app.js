@@ -1,41 +1,47 @@
-(function () {
-  var form = document.getElementById('intakeForm');
-  if (!form) return;
-  var photos = document.getElementById('photos');
-  var names = [];
-
-  function set(id, text) { document.getElementById(id).textContent = text; }
-
-  function render() {
-    var kind = form.querySelector('input[name="kind"]:checked');
-    var surf = Array.prototype.map.call(form.querySelectorAll('input[name="surf"]:checked'), function (c) { return c.value; });
-    var room = (document.getElementById('room').value || '').trim();
-    var town = document.getElementById('town').value;
-    set('sKind', kind ? kind.value : 'Not chosen yet');
-    set('sSurf', surf.length ? surf.join(', ') : 'None checked yet');
-    set('sRoom', room || 'Not added yet');
-    set('sTown', town || 'Not chosen yet');
-    set('sPhotos', names.length ? names.length + (names.length === 1 ? ' photo: ' : ' photos: ') + names.join(', ') : 'None added');
+(function(){
+  var form = document.getElementById('intake-form');
+  if(!form) return;
+  var o = {
+    kind: document.getElementById('o-kind'),
+    surf: document.getElementById('o-surf'),
+    room: document.getElementById('o-room'),
+    town: document.getElementById('o-town'),
+    photos: document.getElementById('o-photos'),
+    lang: document.getElementById('o-lang')
+  };
+  var thumbs = document.getElementById('thumbs');
+  var urls = [];
+  function radio(n){ var el = form.querySelector('input[name="'+n+'"]:checked'); return el ? el.value : ''; }
+  function update(){
+    var surfs = Array.prototype.slice.call(form.querySelectorAll('input[name="surf"]:checked')).map(function(i){ return i.value; });
+    o.kind.textContent = radio('kind') || 'Not chosen yet';
+    o.surf.textContent = surfs.length ? surfs.join(', ') : 'None checked yet';
+    o.room.textContent = form.room.value || 'Not chosen yet';
+    o.town.textContent = form.town.value || 'Not chosen yet';
+    o.lang.textContent = radio('lang') || 'No preference';
+    var files = Array.prototype.slice.call(form.photos.files || []);
+    o.photos.textContent = files.length ? files.length + (files.length === 1 ? ' photo added' : ' photos added') : 'None added';
   }
-
-  photos.addEventListener('change', function () {
-    names = Array.prototype.map.call(photos.files || [], function (f) { return f.name; });
-    render();
+  function renderThumbs(){
+    urls.forEach(function(u){ URL.revokeObjectURL(u); });
+    urls = [];
+    thumbs.innerHTML = '';
+    Array.prototype.slice.call(form.photos.files || []).slice(0, 6).forEach(function(f){
+      if (!/^image\//.test(f.type)) return;
+      var u = URL.createObjectURL(f); urls.push(u);
+      var img = document.createElement('img');
+      img.src = u; img.alt = 'Preview of ' + f.name; img.width = 72; img.height = 72;
+      thumbs.appendChild(img);
+    });
+  }
+  form.addEventListener('change', function(e){
+    if (e.target === form.photos) renderThumbs();
+    update();
   });
-  form.addEventListener('input', render);
-  form.addEventListener('change', render);
-  form.addEventListener('submit', function (e) {
+  form.addEventListener('submit', function(e){
     e.preventDefault();
-    render();
-    document.querySelector('.summary').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    update();
+    if (window.matchMedia('(max-width: 959px)').matches) document.getElementById('sheet').scrollIntoView({behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'start'});
   });
-
-  var bar = document.querySelector('.mobile-bar');
-  var hero = document.querySelector('.hero');
-  if (bar && hero && 'IntersectionObserver' in window) {
-    bar.classList.add('bar-hidden');
-    new IntersectionObserver(function (entries) {
-      bar.classList.toggle('bar-hidden', entries[0].isIntersecting);
-    }, { threshold: 0.05 }).observe(hero);
-  }
+  update();
 })();
