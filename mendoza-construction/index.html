@@ -1,1026 +1,649 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b2d42'/%3E%3C/svg%3E">
-  <title>Mendoza Construction | Foundation Repair &amp; House Leveling</title>
-  <meta name="description" content="Unofficial concept site for Mendoza Construction in Del Valle, TX. Foundation repair, house leveling, pier and beam, tunneling, concrete, and bilingual quotes.">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "HomeAndConstructionBusiness",
-    "name": "Mendoza Construction",
-    "email": "mendozaconstruction89@gmail.com",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "5336 Mission Circle",
-      "addressLocality": "Del Valle",
-      "addressRegion": "TX",
-      "postalCode": "78617",
-      "addressCountry": "US"
-    },
-    "areaServed": [
-      { "@type": "City", "name": "Del Valle, TX" },
-      { "@type": "City", "name": "Austin, TX" },
-      { "@type": "City", "name": "Manor, TX" },
-      { "@type": "City", "name": "Dale, TX" }
-    ]
-  }
-  </script>
-  <style>
-    @font-face { font-family: 'Space Grotesk'; src: url('./assets/fonts/spacegrotesk-500.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
-    @font-face { font-family: 'Space Grotesk'; src: url('./assets/fonts/spacegrotesk-600.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
-    @font-face { font-family: 'Space Grotesk'; src: url('./assets/fonts/spacegrotesk-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
-    @font-face { font-family: 'Source Sans 3'; src: url('./assets/fonts/source-sans-3-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
-    @font-face { font-family: 'Source Sans 3'; src: url('./assets/fonts/source-sans-3-500.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
-    @font-face { font-family: 'Source Sans 3'; src: url('./assets/fonts/source-sans-3-600.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
-    @font-face { font-family: 'Source Sans 3'; src: url('./assets/fonts/source-sans-3-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
-    @font-face { font-family: 'Space Mono'; src: url('./assets/fonts/space-mono-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
-    @font-face { font-family: 'Space Mono'; src: url('./assets/fonts/space-mono-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
-
-    :root {
-      --blueprint: #f3f6f9;
-      --white: #ffffff;
-      --navy: #121f33;
-      --navy-mid: #1d314d;
-      --earth: #7b4124;
-      --orange: #d97226;
-      --orange-dark: #b95b17;
-      --ink: #162130;
-      --muted: #4d5d70;
-      --grid-line: #d5dfe9;
-      --font-display: 'Space Grotesk', system-ui, sans-serif;
-      --font-body: 'Source Sans 3', system-ui, sans-serif;
-      --font-mono: 'Space Mono', ui-monospace, monospace;
-    }
-
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: var(--font-body);
-      background: var(--blueprint);
-      color: var(--ink);
-      line-height: 1.6;
-      overflow-x: hidden;
-    }
-
-    :focus-visible {
-      outline: 3px solid var(--orange);
-      outline-offset: 2px;
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *::before, *::after { animation: none !important; transition: none !important; }
-    }
-
-    .container {
-      width: min(1150px, 100% - 2rem);
-      margin-inline: auto;
-    }
-
-    .concept-note {
-      background: var(--navy);
-      color: #d6e1ee;
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      text-align: center;
-      padding: 0.55rem 1rem;
-    }
-
-    header.nav-shell {
-      background: var(--white);
-      border-bottom: 2px solid var(--navy);
-      position: sticky;
-      top: 0;
-      z-index: 40;
-    }
-
-    .nav-shell-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.85rem;
-      padding: 0.7rem 0;
-      flex-wrap: wrap;
-    }
-
-    .brand {
-      text-decoration: none;
-      color: var(--navy);
-      display: flex;
-      flex-direction: column;
-      min-height: 44px;
-      justify-content: center;
-    }
-
-    .brand strong {
-      font-family: var(--font-display);
-      font-size: 1.15rem;
-      letter-spacing: -0.01em;
-    }
-
-    .brand span {
-      font-family: var(--font-mono);
-      font-size: 0.7rem;
-      color: var(--earth);
-      text-transform: uppercase;
-    }
-
-    .nav-right {
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-      flex-wrap: wrap;
-    }
-
-    .nav-right a {
-      text-decoration: none;
-      color: var(--navy);
-      font-weight: 600;
-      font-size: 0.92rem;
-      padding: 0.55rem 0.8rem;
-      min-height: 44px;
-      display: inline-flex;
-      align-items: center;
-      border-radius: 4px;
-      transition: background-color 0.16s ease;
-    }
-
-    .nav-right a:hover {
-      background: var(--blueprint);
-    }
-
-    .lang-toggle {
-      display: inline-flex;
-      border: 2px solid var(--navy);
-      border-radius: 5px;
-      overflow: hidden;
-    }
-
-    .lang-btn {
-      min-height: 44px;
-      padding: 0.45rem 0.85rem;
-      border: none;
-      background: var(--white);
-      color: var(--navy);
-      font-family: var(--font-mono);
-      font-weight: 700;
-      font-size: 0.82rem;
-      cursor: pointer;
-      transition: background-color 0.16s ease, color 0.16s ease;
-    }
-
-    .lang-btn[aria-pressed="true"] {
-      background: var(--navy);
-      color: #ffffff;
-    }
-
-    /* BLUEPRINT HERO */
-    .hero {
-      padding: 3rem 0 3.5rem;
-      background-image:
-        linear-gradient(to right, rgba(18, 31, 51, 0.04) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(18, 31, 51, 0.04) 1px, transparent 1px);
-      background-size: 32px 32px;
-      border-bottom: 1px solid var(--grid-line);
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 2.25rem;
-      align-items: center;
-    }
-
-    .spec-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.55rem;
-      margin-bottom: 1.1rem;
-    }
-
-    .spec-tag {
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      font-weight: 700;
-      padding: 0.32rem 0.7rem;
-      border: 1px solid var(--navy);
-      background: var(--white);
-      color: var(--navy);
-      text-transform: uppercase;
-    }
-
-    .spec-tag.win {
-      background: var(--earth);
-      border-color: var(--earth);
-      color: #ffffff;
-    }
-
-    h1 {
-      font-family: var(--font-display);
-      font-size: clamp(2.15rem, 4.5vw, 3.4rem);
-      line-height: 1.07;
-      letter-spacing: -0.02em;
-      color: var(--navy);
-      margin: 0 0 1rem;
-    }
-
-    .hero-lead {
-      font-size: 1.08rem;
-      color: var(--muted);
-      max-width: 56ch;
-      margin: 0 0 1.65rem;
-    }
-
-    .btn-group {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.75rem;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 48px;
-      padding: 0.75rem 1.35rem;
-      border-radius: 5px;
-      font-family: var(--font-display);
-      font-weight: 700;
-      font-size: 0.95rem;
-      text-decoration: none;
-      cursor: pointer;
-      border: 2px solid transparent;
-      transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
-    }
-
-    .btn-orange {
-      background: var(--orange);
-      color: #ffffff;
-    }
-
-    .btn-orange:hover {
-      background: var(--orange-dark);
-    }
-
-    .btn-navy-outline {
-      background: var(--white);
-      color: var(--navy);
-      border-color: var(--navy);
-    }
-
-    .btn-navy-outline:hover {
-      background: var(--navy);
-      color: #ffffff;
-    }
-
-    .logo-card {
-      background: var(--white);
-      border: 2px solid var(--navy);
-      border-radius: 8px;
-      padding: 1.15rem;
-      box-shadow: 8px 8px 0 var(--navy);
-    }
-
-    .logo-card img {
-      display: block;
-      width: 100%;
-      height: auto;
-      border-radius: 4px;
-    }
-
-    .logo-meta {
-      margin-top: 0.8rem;
-      padding-top: 0.7rem;
-      border-top: 1px solid var(--grid-line);
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      color: var(--muted);
-      display: flex;
-      justify-content: space-between;
-      gap: 0.5rem;
-      flex-wrap: wrap;
-    }
-
-    /* INTERACTIVE SYMPTOM CHECKER (PLACED HIGH) */
-    .checker-section {
-      padding: 3.75rem 0;
-      background: var(--white);
-      border-bottom: 1px solid var(--grid-line);
-    }
-
-    .kicker {
-      font-family: var(--font-mono);
-      font-size: 0.76rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      color: var(--earth);
-      margin: 0 0 0.5rem;
-    }
-
-    h2 {
-      font-family: var(--font-display);
-      font-size: clamp(1.7rem, 3.2vw, 2.45rem);
-      line-height: 1.12;
-      color: var(--navy);
-      margin: 0 0 0.75rem;
-    }
-
-    .checker-grid {
-      display: grid;
-      grid-template-columns: 1.12fr 0.88fr;
-      gap: 1.85rem;
-      align-items: start;
-      margin-top: 1.65rem;
-    }
-
-    .checker-form {
-      background: var(--blueprint);
-      border: 1px solid var(--grid-line);
-      border-radius: 8px;
-      padding: 1.6rem;
-    }
-
-    .preview-pill {
-      background: #fff4eb;
-      border: 1px solid #e6b38c;
-      color: #6c330c;
-      padding: 0.75rem 1rem;
-      border-radius: 5px;
-      font-size: 0.88rem;
-      margin-bottom: 1.2rem;
-    }
-
-    .form-sec {
-      margin-bottom: 1.2rem;
-    }
-
-    .form-sec-label {
-      display: block;
-      font-family: var(--font-display);
-      font-weight: 700;
-      font-size: 0.94rem;
-      color: var(--navy);
-      margin-bottom: 0.5rem;
-    }
-
-    .symptom-list {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0.55rem;
-    }
-
-    .sym-btn {
-      min-height: 48px;
-      padding: 0.6rem 0.8rem;
-      text-align: left;
-      background: var(--white);
-      border: 1.5px solid #b9c8d8;
-      border-radius: 5px;
-      font-family: var(--font-body);
-      font-weight: 600;
-      font-size: 0.92rem;
-      color: var(--ink);
-      cursor: pointer;
-      transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
-    }
-
-    .sym-btn[aria-pressed="true"] {
-      background: var(--navy);
-      border-color: var(--navy);
-      color: #ffffff;
-    }
-
-    .type-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.55rem;
-    }
-
-    .type-btn {
-      min-height: 44px;
-      padding: 0.55rem 0.95rem;
-      border: 1.5px solid #b9c8d8;
-      background: var(--white);
-      color: var(--navy);
-      border-radius: 5px;
-      font-family: var(--font-display);
-      font-weight: 600;
-      font-size: 0.88rem;
-      cursor: pointer;
-      transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
-    }
-
-    .type-btn[aria-pressed="true"] {
-      background: var(--earth);
-      border-color: var(--earth);
-      color: #ffffff;
-    }
-
-    .field-ctrl {
-      width: 100%;
-      min-height: 44px;
-      padding: 0.65rem 0.85rem;
-      border: 1.5px solid #b9c8d8;
-      border-radius: 5px;
-      background: var(--white);
-      font-family: var(--font-body);
-      font-size: 0.96rem;
-      color: var(--ink);
-    }
-
-    .photo-slot {
-      border: 1.5px dashed #9eb2c7;
-      border-radius: 5px;
-      background: var(--white);
-      padding: 0.85rem;
-    }
-
-    .photo-slot input[type="file"] {
-      width: 100%;
-      min-height: 44px;
-      font-size: 0.9rem;
-    }
-
-    .photo-msg {
-      font-family: var(--font-mono);
-      font-size: 0.76rem;
-      color: var(--earth);
-      margin-top: 0.45rem;
-    }
-
-    .dispatch-card {
-      background: var(--navy);
-      color: #eef3f8;
-      border-radius: 8px;
-      padding: 1.6rem;
-      position: sticky;
-      top: 5.5rem;
-    }
-
-    .dispatch-card h3 {
-      font-family: var(--font-display);
-      font-size: 1.3rem;
-      margin: 0 0 0.35rem;
-      color: #f4b17b;
-    }
-
-    .dispatch-sub {
-      font-size: 0.88rem;
-      color: #c2d1e0;
-      margin: 0 0 1rem;
-    }
-
-    .dispatch-pre {
-      background: #0b1422;
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      border-radius: 6px;
-      padding: 1rem;
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      line-height: 1.62;
-      white-space: pre-wrap;
-      margin-bottom: 1rem;
-      color: #f0f5fa;
-    }
-
-    .copy-feedback {
-      min-height: 1.4rem;
-      font-size: 0.84rem;
-      color: #f4b17b;
-      font-weight: 600;
-      margin-top: 0.55rem;
-    }
-
-    /* CAPABILITIES MATRIX */
-    .matrix-section {
-      padding: 3.75rem 0;
-      border-bottom: 1px solid var(--grid-line);
-    }
-
-    .matrix-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 1rem;
-      margin-top: 1.75rem;
-    }
-
-    .matrix-cell {
-      background: var(--white);
-      border: 1px solid var(--grid-line);
-      border-left: 4px solid var(--navy);
-      border-radius: 6px;
-      padding: 1.25rem;
-    }
-
-    .matrix-cell h3 {
-      font-family: var(--font-display);
-      font-size: 1.05rem;
-      margin: 0 0 0.4rem;
-      color: var(--navy);
-    }
-
-    .matrix-cell p {
-      margin: 0;
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-
-    /* BILINGUAL REAL POSTS */
-    .posts-section {
-      padding: 3.5rem 0;
-      background: var(--white);
-      border-bottom: 1px solid var(--grid-line);
-    }
-
-    .posts-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1.5rem;
-      margin-top: 1.5rem;
-    }
-
-    .post-card {
-      background: var(--blueprint);
-      border: 1px solid var(--grid-line);
-      border-top: 4px solid var(--earth);
-      border-radius: 6px;
-      padding: 1.5rem;
-    }
-
-    .post-card blockquote {
-      margin: 0 0 0.9rem;
-      font-size: 1.02rem;
-      color: var(--ink);
-    }
-
-    .post-meta {
-      font-family: var(--font-mono);
-      font-size: 0.76rem;
-      color: var(--muted);
-    }
-
-    /* FOOTER */
-    footer {
-      background: var(--navy);
-      color: #c8d6e5;
-      padding: 2.25rem 0;
-      font-size: 0.88rem;
-    }
-
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      gap: 1.5rem;
-      align-items: center;
-    }
-
-    .footer-grid a {
-      color: #f4b17b;
-      font-weight: 700;
-      word-break: break-word;
-    }
-
-    @media (max-width: 960px) {
-      .matrix-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-
-    @media (max-width: 820px) {
-      .hero-grid, .checker-grid, .posts-grid, .footer-grid, .symptom-list {
-        grid-template-columns: 1fr;
-      }
-      .matrix-grid {
-        grid-template-columns: 1fr;
-      }
-      .dispatch-card {
-        position: static;
-      }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Mendoza's Construction | Foundation Repair and House Leveling in Del Valle, TX</title>
+<meta name="description" content="Unofficial concept site for Mendoza Construction in Del Valle, TX. Foundation repair, house leveling, piers, tunneling, concrete, fencing and engineer reports. Bilingual symptom checker in preview mode.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e1824'/%3E%3Cpath d='M4 17 16 6l12 11' stroke='%23df8139' stroke-width='3' fill='none'/%3E%3Crect x='9' y='18' width='14' height='9' fill='%23824a31'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "Mendoza Construction",
+  "email": "mendozaconstruction89@gmail.com",
+  "address": { "@type": "PostalAddress", "streetAddress": "5336 Mission Circle", "addressLocality": "Del Valle", "addressRegion": "TX", "postalCode": "78617", "addressCountry": "US" },
+  "areaServed": [ { "@type": "City", "name": "Del Valle, TX" }, { "@type": "City", "name": "Austin, TX" }, { "@type": "City", "name": "Manor, TX" }, { "@type": "City", "name": "Dale, TX" } ]
+}
+</script>
+<style>
+@font-face { font-family: 'Archivo'; src: url('./assets/fonts/archivo-400.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Archivo'; src: url('./assets/fonts/archivo-600.woff2') format('woff2'); font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Archivo'; src: url('./assets/fonts/archivo-800.woff2') format('woff2'); font-weight: 800; font-display: swap; }
+@font-face { font-family: 'Space Mono'; src: url('./assets/fonts/space-mono-400.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Space Mono'; src: url('./assets/fonts/space-mono-700.woff2') format('woff2'); font-weight: 700; font-display: swap; }
+
+:root {
+  --navy: #0e1824;
+  --navy-2: #17263a;
+  --ink: #15202e;
+  --roof: #824a31;
+  --orange: #df8139;
+  --orange-deep: #b5621f;
+  --soil: #6b4a34;
+  --soil-2: #8a6447;
+  --clay: #b98a5e;
+  --paper: #f4f0ea;
+  --paper-2: #e9e3da;
+  --line: #cfc6ba;
+  --muted: #5d6670;
+  --display: 'Archivo', 'Arial Black', sans-serif;
+  --mono: 'Space Mono', 'Courier New', monospace;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: var(--display); font-size: 1.0625rem; line-height: 1.6; color: var(--ink); background: var(--paper); overflow-x: hidden; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
+.skip { position: absolute; left: -999px; top: 0; background: var(--navy); color: #fff; padding: .6rem 1rem; z-index: 60; }
+.skip:focus { left: .5rem; top: .5rem; }
+.wrap { width: min(1180px, 100% - 2.4rem); margin-inline: auto; }
+.mono { font-family: var(--mono); }
+
+.concept { background: var(--orange); color: #1d120a; text-align: center; font-family: var(--mono); font-size: .76rem; padding: .45rem .8rem; letter-spacing: .02em; }
+
+/* header: logo left, language tabs right */
+.top { background: #fff; border-bottom: 3px solid var(--navy); }
+.top-in { display: flex; align-items: center; justify-content: space-between; gap: 1.2rem; padding: .7rem 0; }
+.brand { display: flex; align-items: center; gap: .9rem; text-decoration: none; min-width: 0; }
+.brand img.mk { width: 78px; flex: none; }
+.brand .wm { display: grid; line-height: 1.05; }
+.brand .wm b { font-weight: 800; font-size: 1.25rem; letter-spacing: .06em; text-transform: uppercase; color: var(--navy); }
+.brand .wm span { font-family: var(--mono); font-size: .7rem; color: var(--muted); letter-spacing: .04em; margin-top: .2rem; }
+.top-right { display: flex; align-items: center; gap: 1.4rem; }
+.nav { display: flex; gap: 1.3rem; }
+.nav a { text-decoration: none; font-weight: 600; font-size: .95rem; color: var(--navy); padding: .5rem 0; border-bottom: 2px solid transparent; }
+.nav a:hover { border-bottom-color: var(--orange); }
+.lang { display: flex; border: 2px solid var(--navy); }
+.lang button { min-width: 48px; min-height: 44px; border: 0; background: #fff; color: var(--navy); font: 700 .9rem var(--mono); cursor: pointer; }
+.lang button[aria-pressed="true"] { background: var(--navy); color: #fff; }
+
+/* hero: centered, house on a soil cross-section */
+.hero { background: var(--navy); color: #f4f0ea; position: relative; text-align: center; padding: 3rem 0 0; overflow: hidden; }
+.hero::before { content: ""; position: absolute; inset: 0; background-image: linear-gradient(rgba(223,129,57,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(223,129,57,.07) 1px, transparent 1px); background-size: 40px 40px; pointer-events: none; }
+.hero .wrap { position: relative; }
+.hero-tags { display: flex; justify-content: center; flex-wrap: wrap; gap: .6rem; margin-bottom: 1.2rem; }
+.tag { font-family: var(--mono); font-size: .74rem; letter-spacing: .06em; text-transform: uppercase; border: 1px solid rgba(244,240,234,.35); padding: .3rem .7rem; }
+.tag.win { background: var(--orange); color: #1d120a; border-color: var(--orange); font-weight: 700; }
+h1 { font-weight: 800; font-size: clamp(2.3rem, 5.6vw, 4.6rem); line-height: 1.02; letter-spacing: -.015em; margin: 0 auto 1.1rem; max-width: 18ch; text-transform: uppercase; }
+h1 span { color: var(--orange); }
+.hero-lead { max-width: 62ch; margin: 0 auto 1.6rem; color: #cfd5dc; font-size: 1.1rem; }
+.btns { display: flex; justify-content: center; flex-wrap: wrap; gap: .8rem; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: .7rem 1.5rem; font: 700 .98rem var(--display); text-decoration: none; border: 2px solid transparent; cursor: pointer; letter-spacing: .02em; }
+.btn-orange { background: var(--orange); color: #1d120a; border-color: var(--orange); }
+.btn-orange:hover { background: #ee9650; }
+.btn-ghost { background: transparent; color: #f4f0ea; border-color: rgba(244,240,234,.55); }
+.btn-ghost:hover { border-color: var(--orange); color: var(--orange); }
+.btn-navy { background: var(--navy); color: #fff; border-color: var(--navy); }
+.btn-line { background: transparent; color: var(--navy); border-color: var(--navy); }
+
+.section-view { position: relative; margin-top: 2.4rem; }
+.house-cut { width: min(620px, 86%); margin: 0 auto; background: #fff; padding: 14px 14px 0; border-radius: 4px 4px 0 0; position: relative; z-index: 2; }
+.house-cut img { width: 100%; }
+.grade { position: relative; z-index: 1; }
+.grade-line { height: 6px; background: #7fa05a; border-bottom: 2px solid #4d6b33; }
+.soil-zone { position: relative; background-color: var(--soil); background-image: radial-gradient(rgba(255,255,255,.08) 1.2px, transparent 1.6px), radial-gradient(rgba(0,0,0,.12) 1px, transparent 1.4px); background-size: 18px 18px, 26px 26px; background-position: 0 0, 9px 11px; padding: 0 0 1.4rem; }
+.piers { position: relative; height: 150px; width: min(620px, 86%); margin: 0 auto; }
+.pier { position: absolute; top: 0; width: 34px; background: repeating-linear-gradient(180deg, #b9b4ac 0 22px, #9d988f 22px 24px); border-left: 2px solid #d5d0c8; border-right: 2px solid #807b73; }
+.pier::after { content: ""; position: absolute; left: -10px; right: -10px; bottom: 0; height: 16px; background: #a7a29a; }
+.pier.p1 { left: 12%; height: 120px; }
+.pier.p2 { left: 46%; height: 140px; }
+.pier.p3 { right: 12%; height: 110px; }
+.pier-label { position: absolute; left: 50%; transform: translateX(-50%); bottom: 8px; font-family: var(--mono); font-size: .72rem; color: #f1e6d8; letter-spacing: .08em; text-transform: uppercase; white-space: nowrap; }
+.soil-tag { position: absolute; left: 1.2rem; top: 1rem; font-family: var(--mono); font-size: .72rem; color: #f1e6d8; letter-spacing: .08em; text-transform: uppercase; }
+.soil-2 { height: 34px; background-color: #4f3526; background-image: repeating-linear-gradient(135deg, rgba(255,255,255,.05) 0 2px, transparent 2px 14px); }
+
+/* symptom band: three signs from their post */
+.signs { background: var(--paper); padding: 3.6rem 0 3.2rem; }
+.kicker { font-family: var(--mono); font-size: .76rem; letter-spacing: .12em; text-transform: uppercase; color: var(--orange-deep); margin: 0 0 .6rem; font-weight: 700; }
+h2 { font-weight: 800; font-size: clamp(1.9rem, 3.6vw, 3rem); line-height: 1.08; letter-spacing: -.01em; margin: 0 0 1rem; text-transform: uppercase; color: var(--navy); }
+.signs-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; margin-top: 1.8rem; }
+.sign { background: #fff; border-top: 5px solid var(--roof); padding: 1.3rem 1.3rem 1.4rem; position: relative; }
+.sign svg { width: 64px; height: 64px; display: block; margin-bottom: .8rem; }
+.sign h3 { margin: 0 0 .4rem; font-size: 1.2rem; font-weight: 800; text-transform: uppercase; color: var(--navy); }
+.sign p { margin: 0; color: var(--muted); font-size: .98rem; }
+.signs-quote { margin: 2rem 0 0; padding: 1.2rem 0 0; border-top: 1px dashed var(--line); display: grid; grid-template-columns: 1fr auto; gap: 1.2rem; align-items: center; }
+.signs-quote blockquote { margin: 0; font-size: 1.12rem; font-style: italic; color: var(--ink); }
+.signs-quote cite { display: block; font-style: normal; font-family: var(--mono); font-size: .74rem; color: var(--muted); margin-top: .5rem; }
+
+/* checker: inspection report */
+.checker { background: var(--paper-2); padding: 3.6rem 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.checker-head { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: 2rem; align-items: end; margin-bottom: 1.8rem; }
+.checker-head p { margin: 0; color: var(--muted); }
+.report { background: #fff; border: 1px solid var(--line); box-shadow: 0 18px 40px rgba(14,24,36,.1); }
+.report-bar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; background: var(--navy); color: #f4f0ea; padding: .9rem 1.4rem; }
+.report-bar h3 { margin: 0; font-family: var(--mono); font-size: .95rem; letter-spacing: .1em; text-transform: uppercase; }
+.report-bar span { font-family: var(--mono); font-size: .72rem; color: var(--orange); letter-spacing: .08em; text-transform: uppercase; }
+.report form { padding: 1.4rem; display: grid; gap: 1.5rem; }
+.preview-note { margin: 0; background: #fdf1e6; border-left: 4px solid var(--orange); padding: .7rem .9rem; font-size: .92rem; color: #5a3a1f; }
+.steps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem 1.8rem; }
+.step { min-width: 0; }
+.step-label { display: block; font-family: var(--mono); font-weight: 700; font-size: .8rem; letter-spacing: .06em; text-transform: uppercase; color: var(--navy); margin-bottom: .6rem; }
+.checks { display: grid; gap: .45rem; }
+.check { display: flex; align-items: center; gap: .7rem; min-height: 46px; padding: .4rem .8rem; border: 1.5px solid var(--line); background: var(--paper); cursor: pointer; font-weight: 600; }
+.check input { width: 20px; height: 20px; accent-color: var(--roof); flex: none; }
+.check:has(input:checked) { border-color: var(--roof); background: #f6ebe3; }
+.seg { display: flex; flex-wrap: wrap; gap: .5rem; }
+.seg button { min-height: 46px; padding: .4rem 1rem; border: 1.5px solid var(--line); background: var(--paper); font: 600 .95rem var(--display); cursor: pointer; color: var(--ink); }
+.seg button[aria-pressed="true"] { background: var(--roof); border-color: var(--roof); color: #fff; }
+select, input[type="text"] { width: 100%; min-height: 48px; border: 1.5px solid var(--line); background: var(--paper); font: 400 1rem var(--display); padding: .5rem .8rem; color: var(--ink); }
+.photo-row { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; }
+.file-btn { display: inline-flex; align-items: center; min-height: 46px; padding: .4rem 1rem; border: 1.5px dashed var(--roof); color: var(--roof); font-weight: 700; cursor: pointer; background: #fff; }
+.file-btn input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.photo-msg { font-size: .9rem; color: var(--muted); }
+.thumbs { display: flex; gap: .5rem; flex-wrap: wrap; }
+.thumbs img { width: 64px; height: 64px; object-fit: cover; border: 2px solid var(--line); }
+
+.report-out { border-top: 2px dashed var(--line); background: #fbfaf7; padding: 1.4rem; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.4rem; }
+.out-title { font-family: var(--mono); font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; color: var(--navy); margin: 0 0 .8rem; font-weight: 700; }
+.fields { display: grid; gap: .5rem; margin: 0; }
+.fields div { display: grid; grid-template-columns: 130px minmax(0, 1fr); gap: .6rem; border-bottom: 1px solid var(--line); padding-bottom: .45rem; }
+.fields dt { font-family: var(--mono); font-size: .74rem; text-transform: uppercase; color: var(--muted); padding-top: .2rem; }
+.fields dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+.msg { margin: 0; white-space: pre-wrap; font: 400 .9rem/1.55 var(--mono); background: #fff; border: 1px solid var(--line); padding: .9rem; min-height: 150px; overflow-wrap: anywhere; }
+.copy-row { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; margin-top: .8rem; }
+.copy-note { font-size: .88rem; color: var(--roof); font-weight: 600; }
+
+/* services as strata */
+.services { background: var(--paper); padding: 3.6rem 0; }
+.strata { margin-top: 1.8rem; display: grid; gap: 0; border: 1px solid var(--line); }
+.layer { display: grid; grid-template-columns: 210px minmax(0, 1fr); }
+.layer-label { padding: 1.4rem 1.2rem; font-family: var(--mono); font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; display: flex; flex-direction: column; gap: .3rem; }
+.layer-label small { font-weight: 400; letter-spacing: .02em; text-transform: none; font-family: var(--display); font-size: .86rem; opacity: .85; }
+.layer-items { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.svc { padding: 1.3rem 1.2rem; border-left: 1px solid rgba(0,0,0,.08); }
+.svc h3 { margin: 0 0 .35rem; font-size: 1.05rem; font-weight: 800; text-transform: uppercase; }
+.svc p { margin: 0; font-size: .93rem; }
+.layer.above { background: #fff; }
+.layer.above .layer-label { background: #f6ebe3; color: var(--roof); }
+.layer.under { background: #efe4d6; }
+.layer.under .layer-label { background: var(--soil); color: #f6ece0; }
+.layer.docs { background: var(--navy); color: #e6eaee; }
+.layer.docs .layer-label { background: var(--navy-2); color: var(--orange); }
+.layer.docs .svc h3 { color: #fff; }
+
+/* bilingual posts */
+.posts { background: var(--roof); color: #fff; padding: 3.4rem 0; position: relative; overflow: hidden; }
+.posts .kicker { color: #ffd2ad; }
+.posts h2 { color: #fff; }
+.posts-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem; margin-top: 1.6rem; }
+.post { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.25); padding: 1.4rem; }
+.post .lang-tag { font-family: var(--mono); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: #ffd2ad; }
+.post blockquote { margin: .6rem 0 .8rem; font-size: 1.25rem; line-height: 1.4; font-weight: 600; }
+.post cite { font-style: normal; font-family: var(--mono); font-size: .74rem; color: #f3dccb; }
+
+/* contact title block */
+.contact { background: var(--paper); padding: 3.4rem 0; }
+.titleblock { border: 3px solid var(--navy); background: #fff; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, .9fr); }
+.tb { padding: 1.4rem; border-left: 2px solid var(--navy); min-width: 0; }
+.tb:first-child { border-left: 0; }
+.tb h3 { margin: 0 0 .7rem; font-family: var(--mono); font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; color: var(--orange-deep); }
+.tb p { margin: 0 0 .4rem; overflow-wrap: anywhere; }
+.tb .big { font-weight: 800; font-size: 1.4rem; text-transform: uppercase; color: var(--navy); line-height: 1.1; }
+.cities { display: flex; flex-wrap: wrap; gap: .45rem; list-style: none; padding: 0; margin: 0; }
+.cities li { border: 1.5px solid var(--navy); padding: .25rem .7rem; font-weight: 600; font-size: .92rem; }
+
+footer { background: var(--navy); color: #cfd5dc; padding: 1.6rem 0; font-size: .88rem; }
+.foot { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; align-items: center; }
+.foot img { width: 150px; background: #fff; padding: 6px; }
+
+@media (max-width: 960px) {
+  .nav { display: none; }
+  .checker-head { grid-template-columns: 1fr; gap: .6rem; }
+  .layer { grid-template-columns: 1fr; }
+  .layer-items { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .svc { border-top: 1px solid rgba(0,0,0,.08); }
+  .titleblock { grid-template-columns: 1fr; }
+  .tb { border-left: 0; border-top: 2px solid var(--navy); }
+  .tb:first-child { border-top: 0; }
+  .report-out { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .brand img.mk { width: 58px; }
+  .brand .wm b { font-size: 1rem; }
+  .brand .wm span { font-size: .64rem; }
+  .signs-grid, .posts-grid, .steps { grid-template-columns: 1fr; }
+  .layer-items { grid-template-columns: 1fr; }
+  .signs-quote { grid-template-columns: 1fr; }
+  .fields div { grid-template-columns: 1fr; gap: 0; }
+  .piers { height: 120px; }
+  .pier.p1 { height: 95px; } .pier.p2 { height: 110px; } .pier.p3 { height: 88px; }
+  .soil-tag { display: none; }
+}
+</style>
 </head>
 <body>
-  <div class="concept-note" id="mcConceptBar">
-    Unofficial concept website built for Mendoza Construction (Del Valle, TX). Preview mode only; nothing is sent.
-  </div>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept" data-i18n="concept">Unofficial concept website built for Mendoza Construction (Del Valle, TX). Preview mode only; nothing is sent.</div>
 
-  <header class="nav-shell">
-    <div class="container nav-shell-inner">
-      <a class="brand" href="#top">
-        <strong>Mendoza Construction</strong>
-        <span data-i18n="brandSub">Del Valle, TX | Foundation &amp; Leveling</span>
-      </a>
-      <div class="nav-right">
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top">
+      <img class="mk" src="./assets/mendoza-mark.jpg" alt="Mendoza's Construction house logo" width="1200" height="642">
+      <span class="wm"><b>Mendoza's<br>Construction</b><span data-i18n="brandSub">Del Valle, TX | Foundation and leveling</span></span>
+    </a>
+    <div class="top-right">
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#signs" data-i18n="navSigns">Warning Signs</a>
         <a href="#checker" data-i18n="navChecker">Symptom Checker</a>
         <a href="#services" data-i18n="navServices">Services</a>
         <a href="#contact" data-i18n="navContact">Contact</a>
-        <div class="lang-toggle" role="group" aria-label="Language toggle">
-          <button type="button" class="lang-btn" id="btnEn" aria-pressed="true">EN</button>
-          <button type="button" class="lang-btn" id="btnEs" aria-pressed="false">ES</button>
-        </div>
+      </nav>
+      <div class="lang" role="group" aria-label="Language / Idioma">
+        <button type="button" id="btnEn" aria-pressed="true" lang="en">EN</button>
+        <button type="button" id="btnEs" aria-pressed="false" lang="es">ES</button>
       </div>
     </div>
-  </header>
+  </div>
+</header>
 
-  <main id="top">
-    <section class="hero">
-      <div class="container hero-grid">
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-tags">
+      <span class="tag win" data-i18n="badgeWin">Nextdoor 2026 Winner</span>
+      <span class="tag">Se Habla Español</span>
+      <span class="tag" data-i18n="badgeArea">Del Valle and Austin area</span>
+    </div>
+    <h1><span data-i18n="h1a">Foundation repair</span> <span data-i18n="h1b">and house leveling</span></h1>
+    <p class="hero-lead" data-i18n="heroLead">Locally owned construction business serving Del Valle, Austin, Manor, Dale and surrounding Central Texas communities with foundation repair, piers, tunneling, concrete, fencing and engineer reports.</p>
+    <div class="btns">
+      <a class="btn btn-orange" href="#checker" data-i18n="cta1">Check Your Foundation Signs</a>
+      <a class="btn btn-ghost" href="#services" data-i18n="cta2">See All Services</a>
+    </div>
+  </div>
+  <div class="section-view" aria-hidden="false">
+    <div class="house-cut"><img src="./assets/mendoza-mark.jpg" alt="Mendoza's Construction logo: brown roof gables with orange windows" width="1200" height="642" fetchpriority="high"></div>
+    <div class="grade">
+      <div class="grade-line"></div>
+      <div class="soil-zone">
+        <span class="soil-tag" data-i18n="soilTag">Below the slab</span>
+        <div class="piers" aria-hidden="true">
+          <span class="pier p1"></span><span class="pier p2"></span><span class="pier p3"></span>
+          <span class="pier-label" data-i18n="pierLabel">Pier installation and repair</span>
+        </div>
+      </div>
+      <div class="soil-2"></div>
+    </div>
+  </div>
+</section>
+
+<section class="signs" id="signs">
+  <div class="wrap">
+    <p class="kicker" data-i18n="signsKicker">Signs of foundation movement</p>
+    <h2 data-i18n="signsTitle">Noticing any of these at home?</h2>
+    <div class="signs-grid">
+      <article class="sign">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="6" width="52" height="52" fill="#f4f0ea" stroke="#824a31" stroke-width="3"/><path d="M30 8 26 22l8 8-6 12 6 6-4 8" fill="none" stroke="#0e1824" stroke-width="3" stroke-linejoin="round"/><path d="M34 30l10-4" stroke="#0e1824" stroke-width="2"/></svg>
+        <h3 data-i18n="sg1">Cracks in your walls</h3>
+        <p data-i18n="sg1d">Mark where you see them and add a photo in the checker below.</p>
+      </article>
+      <article class="sign">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="6" width="52" height="52" fill="#f4f0ea" stroke="#824a31" stroke-width="3"/><path d="M10 44c10 0 12-8 22-8s12 8 22 6" fill="none" stroke="#0e1824" stroke-width="3"/><path d="M10 30h44" stroke="#df8139" stroke-width="2" stroke-dasharray="4 4"/></svg>
+        <h3 data-i18n="sg2">Uneven floors</h3>
+        <p data-i18n="sg2d">Floors that slope or dip can point to movement under the house.</p>
+      </article>
+      <article class="sign">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="6" width="52" height="52" fill="#f4f0ea" stroke="#824a31" stroke-width="3"/><path d="M18 12h22v42H18z" fill="#fff" stroke="#0e1824" stroke-width="3"/><path d="M40 14l10 6v30l-10 4" fill="#f6ebe3" stroke="#0e1824" stroke-width="2"/><circle cx="35" cy="34" r="2.5" fill="#df8139"/></svg>
+        <h3 data-i18n="sg3">Doors that won't close properly</h3>
+        <p data-i18n="sg3d">Doors that stick or leave gaps are another sign worth having looked at.</p>
+      </article>
+    </div>
+    <div class="signs-quote">
+      <div>
+        <blockquote data-i18n="signsQuote">"If you've noticed cracks in your walls, uneven floors, doors that won't close properly, or other signs of foundation movement, it may be time to have your home looked at."</blockquote>
+        <cite data-i18n="signsCite">Mendoza Construction, public Nextdoor post, Oct 9, 2026</cite>
+      </div>
+      <a class="btn btn-navy" href="#checker" data-i18n="signsCta">Start the Symptom Checker</a>
+    </div>
+  </div>
+</section>
+
+<section class="checker" id="checker">
+  <div class="wrap">
+    <div class="checker-head">
+      <div>
+        <p class="kicker" data-i18n="chkKicker">Bilingual inspection request</p>
+        <h2 data-i18n="chkTitle">Foundation Symptom Checker</h2>
+      </div>
+      <p data-i18n="chkDesc">Check the signs you are seeing, pick your foundation type and add a photo. The checker writes an inspection request you can copy into a Nextdoor message or email.</p>
+    </div>
+    <div class="report">
+      <div class="report-bar"><h3 data-i18n="repTitle">Inspection Request Form</h3><span data-i18n="repNo">Mendoza Construction | Del Valle, TX</span></div>
+      <form id="mcForm" novalidate>
+        <p class="preview-note" data-i18n="previewNote">Preview mode: this unofficial concept builds your request in your browser only. Nothing is sent, uploaded or stored.</p>
+        <div class="steps">
+          <div class="step">
+            <span class="step-label" id="lblSym" data-i18n="step1">1. What signs are you noticing?</span>
+            <div class="checks" role="group" aria-labelledby="lblSym">
+              <label class="check"><input type="checkbox" name="sym" value="cracks"><span data-i18n="sym1">Cracks in walls</span></label>
+              <label class="check"><input type="checkbox" name="sym" value="floors"><span data-i18n="sym2">Uneven floors</span></label>
+              <label class="check"><input type="checkbox" name="sym" value="doors"><span data-i18n="sym3">Doors that won't close properly</span></label>
+              <label class="check"><input type="checkbox" name="sym" value="other"><span data-i18n="sym4">Other signs of foundation movement</span></label>
+            </div>
+          </div>
+          <div class="step">
+            <span class="step-label" id="lblType" data-i18n="step2">2. Foundation type</span>
+            <div class="seg" role="group" aria-labelledby="lblType" id="mcTypes">
+              <button type="button" data-val="slab" aria-pressed="true" data-i18n="type1">Slab</button>
+              <button type="button" data-val="pb" aria-pressed="false" data-i18n="type2">Pier and beam</button>
+              <button type="button" data-val="unsure" aria-pressed="false" data-i18n="type3">Not sure</button>
+            </div>
+            <span class="step-label" style="margin-top:1.2rem" data-i18n="step3">3. Community</span>
+            <label class="skip" for="mcCity" data-i18n="step3">3. Community</label>
+            <select id="mcCity">
+              <option value="delvalle">Del Valle, TX</option>
+              <option value="austin">Austin, TX</option>
+              <option value="manor">Manor, TX</option>
+              <option value="dale">Dale, TX</option>
+              <option value="other" data-i18n="cityOther">Other Central Texas area</option>
+            </select>
+            <span class="step-label" style="margin-top:1.2rem" data-i18n="step4">4. Photo of the crack or floor (optional)</span>
+            <div class="photo-row">
+              <label class="file-btn"><span data-i18n="addPhoto">Add a photo</span><input id="mcPhoto" type="file" accept="image/*"></label>
+              <span class="photo-msg" id="mcPhotoMsg" data-i18n="noPhoto">No photo added yet. It stays on this device.</span>
+            </div>
+            <div class="thumbs" id="mcThumbs"></div>
+          </div>
+        </div>
+      </form>
+      <div class="report-out" aria-live="polite">
         <div>
-          <div class="spec-tags">
-            <span class="spec-tag win" data-i18n="badgeWin">Nextdoor 2026 Winner</span>
-            <span class="spec-tag" data-i18n="badgeBi">Se Habla Español</span>
-          </div>
-          <h1 data-i18n="heroTitle">Foundation Repair &amp; House Leveling in Del Valle &amp; Austin</h1>
-          <p class="hero-lead" data-i18n="heroLead">
-            Locally owned construction crew serving Del Valle, Austin, Manor, Dale, and surrounding Central Texas communities for slab, pier and beam, tunneling, concrete, and engineer reports.
-          </p>
-          <div class="btn-group">
-            <a class="btn btn-orange" href="#checker" data-i18n="ctaPrimary">Check Foundation Symptoms</a>
-            <a class="btn btn-navy-outline" href="#services" data-i18n="ctaSecondary">View All 8 Services</a>
-          </div>
+          <p class="out-title" data-i18n="outTitle">Live inspection summary</p>
+          <dl class="fields">
+            <div><dt data-i18n="fSigns">Signs</dt><dd id="oSigns"></dd></div>
+            <div><dt data-i18n="fType">Foundation</dt><dd id="oType"></dd></div>
+            <div><dt data-i18n="fCity">Community</dt><dd id="oCity"></dd></div>
+            <div><dt data-i18n="fPhoto">Photo</dt><dd id="oPhoto"></dd></div>
+          </dl>
         </div>
-
-        <div class="logo-card">
-          <img
-            src="./assets/mendoza-logo.jpeg"
-            alt="Mendoza's Construction logo showing brown roof gables with orange windows and text Servicing Austin and Surrounding Area"
-            width="1200"
-            height="1200"
-            fetchpriority="high"
-          >
-          <div class="logo-meta">
-            <span>5336 Mission Circle, Del Valle, TX 78617</span>
-            <span>Austin &amp; Central TX</span>
+        <div>
+          <p class="out-title" data-i18n="msgTitle">Message to copy</p>
+          <p class="msg" id="mcMsg"></p>
+          <div class="copy-row">
+            <button type="button" class="btn btn-navy" id="mcCopy" data-i18n="copy">Copy Request</button>
+            <span class="copy-note" id="mcCopyNote"></span>
           </div>
         </div>
-      </div>
-    </section>
-
-    <section class="checker-section" id="checker">
-      <div class="container">
-        <p class="kicker" data-i18n="chkKicker">Bilingual Signature Tool</p>
-        <h2 data-i18n="chkTitle">Foundation Symptom Checker &amp; Photo Intake</h2>
-        <p data-i18n="chkDesc">Check the signs of movement you are seeing around your home so Mendoza Construction can review your property faster.</p>
-
-        <div class="checker-grid">
-          <form class="checker-form" id="mcForm" novalidate>
-            <div class="preview-pill" data-i18n="previewNote">
-              Preview mode only: This unofficial concept builds a local inspection summary in your browser. No data is sent anywhere.
-            </div>
-
-            <div class="form-sec">
-              <span class="form-sec-label" data-i18n="step1">1. What signs are you noticing?</span>
-              <div class="symptom-list" id="mcSymptoms"></div>
-            </div>
-
-            <div class="form-sec">
-              <span class="form-sec-label" data-i18n="step2">2. Foundation Type</span>
-              <div class="type-row" id="mcTypes"></div>
-            </div>
-
-            <div class="form-sec">
-              <label class="form-sec-label" for="mcCity" data-i18n="step3">3. Community / City</label>
-              <select class="field-ctrl" id="mcCity">
-                <option value="Del Valle, TX">Del Valle, TX</option>
-                <option value="Austin, TX">Austin, TX</option>
-                <option value="Manor, TX">Manor, TX</option>
-                <option value="Dale, TX">Dale, TX</option>
-                <option value="Other Central Texas area">Other Central Texas area</option>
-              </select>
-            </div>
-
-            <div class="form-sec">
-              <label class="form-sec-label" for="mcPhoto" data-i18n="step4">4. Attach a Crack or Floor Photo (Local Preview Only)</label>
-              <div class="photo-slot">
-                <input id="mcPhoto" type="file" accept="image/*">
-                <div class="photo-msg" id="mcPhotoMsg">No photo selected yet (optional in preview mode).</div>
-              </div>
-            </div>
-
-            <button type="submit" class="btn btn-orange" style="width:100%;" data-i18n="btnUpdate">Update Inspection Summary</button>
-          </form>
-
-          <aside class="dispatch-card" aria-live="polite">
-            <h3 data-i18n="prevHeading">Inspection Request Preview</h3>
-            <p class="dispatch-sub" data-i18n="prevSub">Ready for Nextdoor DM or email to mendozaconstruction89@gmail.com (preview mode only).</p>
-            <div class="dispatch-pre" id="mcOutput"></div>
-            <button type="button" class="btn btn-navy-outline" id="mcCopy" style="width:100%;" data-i18n="btnCopy">Copy Request Text</button>
-            <div class="copy-feedback" id="mcFeedback"></div>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <section class="matrix-section" id="services">
-      <div class="container">
-        <p class="kicker" data-i18n="srvKicker">Verified Structural Scope</p>
-        <h2 data-i18n="srvTitle">8 Core Foundation &amp; Construction Services</h2>
-        <div class="matrix-grid">
-          <article class="matrix-cell">
-            <h3 data-i18n="s1">Foundation Repair</h3>
-            <p data-i18n="s1d">Stabilizing residential foundations showing settling, cracks, or shifting.</p>
-          </article>
-          <article class="matrix-cell">
-            <h3 data-i18n="s2">House Leveling</h3>
-            <p data-i18n="s2d">Bringing uneven floors and sticking doors back into level alignment.</p>
-          </article>
-          <article class="matrix-cell">
-            <h3 data-i18n="s3">Pier Installation &amp; Repair</h3>
-            <p data-i18n="s3d">Installing and repairing structural piers to support settled sections.</p>
-          </article>
-          <article class="matrix-cell">
-            <h3 data-i18n="s4">Pier &amp; Beam Foundations</h3>
-            <p data-i18n="s4d">Under-home structural work for Central Texas pier and beam homes.</p>
-          </article>
-          <article class="matrix-cell">
-            <h3 data-i18n="s5">Tunneling</h3>
-            <p data-i18n="s5d">Under-slab access tunneling when interior repair points require it.</p>
-          </article>
-          <article class="matrix-cell">
-            <h3 data-i18n="s6">Concrete Work</h3>
-            <p data-i18n="s6d">Residential concrete pours, flatwork, and structural repairs.</p>
-          </article>
-          <article class="matrix-cell">
-            <h3 data-i18n="s7">Fencing</h3>
-            <p data-i18n="s7d">Property fencing installation and structural wood fence work.</p>
-          </article>
-          <article class="matrix-cell">
-            <h3 data-i18n="s8">Engineer Reports</h3>
-            <p data-i18n="s8d">Engineering documentation support for foundation evaluations.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="posts-section" id="posts">
-      <div class="container">
-        <p class="kicker" data-i18n="postKicker">Verified Nextdoor Updates</p>
-        <h2 data-i18n="postTitle">Direct From Mendoza Construction (EN &amp; ES)</h2>
-        <div class="posts-grid">
-          <article class="post-card">
-            <blockquote>
-              "If you've noticed cracks in your walls, uneven floors, doors that won't close properly, or other signs of foundation movement, it may be time to have your home looked at."
-            </blockquote>
-            <div class="post-meta">Public Nextdoor Post (Oct 9, 2026 | Dale / Central TX)</div>
-          </article>
-          <article class="post-card">
-            <blockquote>
-              "Estamos en Manor dando cotizaciones para reparación de fundación. Mándanos un mensaje!"
-            </blockquote>
-            <div class="post-meta">Public Nextdoor Post (Nov 28, 2026 | Manor, TX)</div>
-          </article>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer id="contact">
-    <div class="container footer-grid">
-      <div>
-        <strong style="color:#ffffff;font-family:var(--font-display);font-size:1.05rem;">Mendoza Construction</strong><br>
-        5336 Mission Circle, Del Valle, TX 78617<br>
-        <span data-i18n="footHours">Hours: Scheduled by direct inquiry. Serving Del Valle, Austin, Manor, Dale &amp; Central TX.</span>
-      </div>
-      <div>
-        <div>Email: <a href="mailto:mendozaconstruction89@gmail.com">mendozaconstruction89@gmail.com</a></div>
-        <div>Nextdoor: <a href="https://nextdoor.com/pages/mendoza-construction-qlxm4n/" target="_blank" rel="noopener noreferrer">Mendoza Construction on Nextdoor</a></div>
-        <div style="margin-top:0.5rem;font-size:0.78rem;color:#9eb2c7;" data-i18n="footDisc">Unofficial concept site in preview mode. Zero data is transmitted.</div>
       </div>
     </div>
-  </footer>
+  </div>
+</section>
 
-  <script>
-    (function () {
-      var copy = {
-        en: {
-          conceptBar: 'Unofficial concept website built for Mendoza Construction (Del Valle, TX). Preview mode only; nothing is sent.',
-          brandSub: 'Del Valle, TX | Foundation & Leveling',
-          navChecker: 'Symptom Checker',
-          navServices: 'Services',
-          navContact: 'Contact',
-          badgeWin: 'Nextdoor 2026 Winner',
-          badgeBi: 'English & Español',
-          heroTitle: 'Foundation Repair & House Leveling in Del Valle & Austin',
-          heroLead: 'Locally owned construction crew serving Del Valle, Austin, Manor, Dale, and surrounding Central Texas communities for slab, pier and beam, tunneling, concrete, and engineer reports.',
-          ctaPrimary: 'Check Foundation Symptoms',
-          ctaSecondary: 'View All 8 Services',
-          chkKicker: 'Bilingual Signature Tool',
-          chkTitle: 'Foundation Symptom Checker & Photo Intake',
-          chkDesc: 'Check the signs of movement you are seeing around your home so Mendoza Construction can review your property faster.',
-          previewNote: 'Preview mode only: This unofficial concept builds a local inspection summary in your browser. No data is sent anywhere.',
-          step1: '1. What signs are you noticing?',
-          step2: '2. Foundation Type',
-          step3: '3. Community / City',
-          step4: '4. Attach a Crack or Floor Photo (Local Preview Only)',
-          btnUpdate: 'Update Inspection Summary',
-          prevHeading: 'Inspection Request Preview',
-          prevSub: 'Ready for Nextdoor DM or email to mendozaconstruction89@gmail.com (preview mode only).',
-          btnCopy: 'Copy Request Text',
-          srvKicker: 'Verified Structural Scope',
-          srvTitle: '8 Core Foundation & Construction Services',
-          s1: 'Foundation Repair', s1d: 'Stabilizing residential foundations showing settling, cracks, or shifting.',
-          s2: 'House Leveling', s2d: 'Bringing uneven floors and sticking doors back into level alignment.',
-          s3: 'Pier Installation & Repair', s3d: 'Installing and repairing structural piers to support settled sections.',
-          s4: 'Pier & Beam Foundations', s4d: 'Under-home structural work for Central Texas pier and beam homes.',
-          s5: 'Tunneling', s5d: 'Under-slab access tunneling when interior repair points require it.',
-          s6: 'Concrete Work', s6d: 'Residential concrete pours, flatwork, and structural repairs.',
-          s7: 'Fencing', s7d: 'Property fencing installation and structural wood fence work.',
-          s8: 'Engineer Reports', s8d: 'Engineering documentation support for foundation evaluations.',
-          postKicker: 'Verified Nextdoor Updates',
-          postTitle: 'Direct From Mendoza Construction (EN & ES)',
-          footHours: 'Hours: Scheduled by direct inquiry. Serving Del Valle, Austin, Manor, Dale & Central TX.',
-          footDisc: 'Unofficial concept site in preview mode. Zero data is transmitted.',
-          symptoms: ['Cracks in walls', 'Uneven or sloping floors', 'Doors that will not close properly', 'Other signs of foundation movement'],
-          types: ['Slab', 'Pier & Beam', 'Unsure'],
-          noPhoto: 'No photo selected yet (optional in preview mode).'
-        },
-        es: {
-          conceptBar: 'Sitio conceptual no oficial creado para Mendoza Construction (Del Valle, TX). Solo modo vista previa; no se envia nada.',
-          brandSub: 'Del Valle, TX | Fundacion y Nivelacion',
-          navChecker: 'Revisar Sintomas',
-          navServices: 'Servicios',
-          navContact: 'Contacto',
-          badgeWin: 'Ganador Nextdoor 2026',
-          badgeBi: 'Bilingue EN / ES',
-          heroTitle: 'Reparacion de Fundacion y Nivelacion en Del Valle y Austin',
-          heroLead: 'Equipo local de construccion sirviendo a Del Valle, Austin, Manor, Dale y comunidades cercanas del Centro de Texas en losa, pier and beam, tuneles, concreto y reportes de ingeniero.',
-          ctaPrimary: 'Revisar Sintomas de Fundacion',
-          ctaSecondary: 'Ver los 8 Servicios',
-          chkKicker: 'Herramienta Bilingue',
-          chkTitle: 'Selector de Sintomas y Foto de Fundacion',
-          chkDesc: 'Marca las senales de movimiento que ves en tu casa para preparar una solicitud clara de cotizacion.',
-          previewNote: 'Solo modo vista previa: Este concepto no oficial crea un resumen local en tu navegador. No se envia ningun dato.',
-          step1: '1. Que senales estas notando?',
-          step2: '2. Tipo de Fundacion',
-          step3: '3. Ciudad / Comunidad',
-          step4: '4. Adjuntar Foto de Grieta o Piso (Solo Vista Previa Local)',
-          btnUpdate: 'Actualizar Resumen de Cotizacion',
-          prevHeading: 'Vista Previa de Solicitud',
-          prevSub: 'Listo para mensaje de Nextdoor o correo a mendozaconstruction89@gmail.com (solo vista previa).',
-          btnCopy: 'Copiar Texto de Solicitud',
-          srvKicker: 'Servicios Verificados',
-          srvTitle: '8 Servicios de Fundacion y Construccion',
-          s1: 'Reparacion de Fundacion', s1d: 'Estabilizacion de fundaciones residenciales con asentamiento o grietas.',
-          s2: 'Nivelacion de Casas', s2d: 'Nivelacion de pisos desnivelados y puertas que no cierran bien.',
-          s3: 'Instalacion y Reparacion de Pilotes', s3d: 'Instalacion y reparacion de pilotes estructurales de soporte.',
-          s4: 'Fundaciones Pier & Beam', s4d: 'Trabajo estructural debajo de casas pier and beam en el Centro de Texas.',
-          s5: 'Tuneles (Tunneling)', s5d: 'Excavacion de acceso debajo de losa cuando se requiere reparacion interior.',
-          s6: 'Trabajo de Concreto', s6d: 'Colados residenciales de concreto y reparaciones estructurales.',
-          s7: 'Cercas (Fencing)', s7d: 'Instalacion y reparacion de cercas residenciales.',
-          s8: 'Reportes de Ingeniero', s8d: 'Apoyo con reportes de ingeniero para evaluaciones de fundacion.',
-          postKicker: 'Publicaciones Reales en Nextdoor',
-          postTitle: 'Directo de Mendoza Construction (EN & ES)',
-          footHours: 'Horario: Por cita directa. Sirviendo Del Valle, Austin, Manor, Dale y Centro de Texas.',
-          footDisc: 'Sitio conceptual no oficial en modo vista previa. No se transmite informacion.',
-          symptoms: ['Grietas en paredes', 'Pisos desnivelados', 'Puertas que no cierran bien', 'Otras senales de movimiento'],
-          types: ['Losa (Slab)', 'Pier & Beam', 'No estoy seguro'],
-          noPhoto: 'Ninguna foto seleccionada aun (opcional en vista previa).'
-        }
+<section class="services" id="services">
+  <div class="wrap">
+    <p class="kicker" data-i18n="srvKicker">What Mendoza Construction does</p>
+    <h2 data-i18n="srvTitle">From under the house to the fence line</h2>
+    <div class="strata">
+      <div class="layer under">
+        <div class="layer-label"><span data-i18n="layUnder">Under the house</span><small data-i18n="layUnderD">Foundation and pier work</small></div>
+        <div class="layer-items">
+          <article class="svc"><h3 data-i18n="s1">Foundation Repair</h3><p data-i18n="s1d">Repair for foundations showing movement.</p></article>
+          <article class="svc"><h3 data-i18n="s2">Pier Installation and Repair</h3><p data-i18n="s2d">Installing and repairing piers under the home.</p></article>
+          <article class="svc"><h3 data-i18n="s3">Pier and Beam Foundations</h3><p data-i18n="s3d">Work on pier and beam foundations.</p></article>
+          <article class="svc"><h3 data-i18n="s4">Tunneling</h3><p data-i18n="s4d">Tunneling to reach repair points under the slab.</p></article>
+        </div>
+      </div>
+      <div class="layer above">
+        <div class="layer-label"><span data-i18n="layAbove">The house and yard</span><small data-i18n="layAboveD">Leveling, concrete and fencing</small></div>
+        <div class="layer-items">
+          <article class="svc"><h3 data-i18n="s5">House Leveling</h3><p data-i18n="s5d">Leveling homes with uneven floors.</p></article>
+          <article class="svc"><h3 data-i18n="s6">Concrete Work</h3><p data-i18n="s6d">Concrete work for the property.</p></article>
+          <article class="svc"><h3 data-i18n="s7">Fencing</h3><p data-i18n="s7d">Fence installation for the property.</p></article>
+        </div>
+      </div>
+      <div class="layer docs">
+        <div class="layer-label"><span data-i18n="layDocs">Paperwork</span><small data-i18n="layDocsD">Engineering documentation</small></div>
+        <div class="layer-items">
+          <article class="svc"><h3 data-i18n="s9">Engineer Reports</h3><p data-i18n="s9d">Engineer reports for foundation evaluations.</p></article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="posts" id="posts">
+  <div class="wrap">
+    <p class="kicker" data-i18n="postKicker">From their Nextdoor posts</p>
+    <h2 data-i18n="postTitle">English and Español</h2>
+    <div class="posts-grid">
+      <article class="post" lang="en">
+        <span class="lang-tag">English | Oct 9, 2026</span>
+        <blockquote>"If you've noticed cracks in your walls, uneven floors, doors that won't close properly, or other signs of foundation movement, it may be time to have your home looked at."</blockquote>
+        <cite>Public Nextdoor post</cite>
+      </article>
+      <article class="post" lang="es">
+        <span class="lang-tag">Español | Nov 28, 2026</span>
+        <blockquote>"Estamos en Manor dando cotizaciones para reparación de fundación. Mándanos un mensaje!"</blockquote>
+        <cite>Public Nextdoor post</cite>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="kicker" data-i18n="conKicker">Contact</p>
+    <h2 data-i18n="conTitle">Reach Mendoza Construction</h2>
+    <div class="titleblock">
+      <div class="tb">
+        <h3 data-i18n="tbBiz">Business</h3>
+        <p class="big">Mendoza's Construction</p>
+        <p>5336 Mission Circle, Del Valle, TX 78617</p>
+        <p data-i18n="tbHours">Hours are not posted publicly. Message to ask about timing.</p>
+      </div>
+      <div class="tb">
+        <h3 data-i18n="tbArea">Service area</h3>
+        <ul class="cities"><li>Del Valle</li><li>Austin</li><li>Manor</li><li>Dale</li></ul>
+        <p style="margin-top:.6rem" data-i18n="tbAreaD">And surrounding Central Texas communities.</p>
+      </div>
+      <div class="tb">
+        <h3 data-i18n="tbContact">Get in touch</h3>
+        <p>Email: <a href="mailto:mendozaconstruction89@gmail.com">mendozaconstruction89@gmail.com</a></p>
+        <p>Nextdoor: <a href="https://nextdoor.com/pages/mendoza-construction-qlxm4n/" target="_blank" rel="noopener noreferrer">Mendoza Construction on Nextdoor</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <img src="./assets/mendoza-wordmark.jpg" alt="Mendoza's Construction wordmark, servicing Austin and surrounding area" width="1200" height="295" loading="lazy">
+    <span data-i18n="footDisc">Unofficial concept site in preview mode. No data is sent or stored.</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var T = {
+    en: {
+      concept: "Unofficial concept website built for Mendoza Construction (Del Valle, TX). Preview mode only; nothing is sent.",
+      brandSub: "Del Valle, TX | Foundation and leveling",
+      navSigns: "Warning Signs", navChecker: "Symptom Checker", navServices: "Services", navContact: "Contact",
+      badgeWin: "Nextdoor 2026 Winner", badgeArea: "Del Valle and Austin area",
+      h1a: "Foundation repair", h1b: "and house leveling",
+      heroLead: "Locally owned construction business serving Del Valle, Austin, Manor, Dale and surrounding Central Texas communities with foundation repair, piers, tunneling, concrete, fencing and engineer reports.",
+      cta1: "Check Your Foundation Signs", cta2: "See All Services",
+      soilTag: "Below the slab", pierLabel: "Pier installation and repair",
+      signsKicker: "Signs of foundation movement", signsTitle: "Noticing any of these at home?",
+      sg1: "Cracks in your walls", sg1d: "Mark where you see them and add a photo in the checker below.",
+      sg2: "Uneven floors", sg2d: "Floors that slope or dip can point to movement under the house.",
+      sg3: "Doors that won't close properly", sg3d: "Doors that stick or leave gaps are another sign worth having looked at.",
+      signsQuote: "\"If you've noticed cracks in your walls, uneven floors, doors that won't close properly, or other signs of foundation movement, it may be time to have your home looked at.\"",
+      signsCite: "Mendoza Construction, public Nextdoor post, Oct 9, 2026", signsCta: "Start the Symptom Checker",
+      chkKicker: "Bilingual inspection request", chkTitle: "Foundation Symptom Checker",
+      chkDesc: "Check the signs you are seeing, pick your foundation type and add a photo. The checker writes an inspection request you can copy into a Nextdoor message or email.",
+      repTitle: "Inspection Request Form", repNo: "Mendoza Construction | Del Valle, TX",
+      previewNote: "Preview mode: this unofficial concept builds your request in your browser only. Nothing is sent, uploaded or stored.",
+      step1: "1. What signs are you noticing?", step2: "2. Foundation type", step3: "3. Community", step4: "4. Photo of the crack or floor (optional)",
+      sym1: "Cracks in walls", sym2: "Uneven floors", sym3: "Doors that won't close properly", sym4: "Other signs of foundation movement",
+      type1: "Slab", type2: "Pier and beam", type3: "Not sure", cityOther: "Other Central Texas area",
+      addPhoto: "Add a photo", noPhoto: "No photo added yet. It stays on this device.", photoAdded: "Photo added (stays on this device).",
+      outTitle: "Live inspection summary", fSigns: "Signs", fType: "Foundation", fCity: "Community", fPhoto: "Photo",
+      msgTitle: "Message to copy", copy: "Copy Request", copied: "Copied. Preview mode, nothing was sent.", copyFail: "Select the message text to copy it.",
+      none: "None checked yet", noPhotoShort: "No photo added", photoShort: "1 photo attached",
+      srvKicker: "What Mendoza Construction does", srvTitle: "From under the house to the fence line",
+      layUnder: "Under the house", layUnderD: "Foundation and pier work", layAbove: "The house and yard", layAboveD: "Leveling, concrete and fencing", layDocs: "Paperwork", layDocsD: "Engineering documentation",
+      s1: "Foundation Repair", s1d: "Repair for foundations showing movement.",
+      s2: "Pier Installation and Repair", s2d: "Installing and repairing piers under the home.",
+      s3: "Pier and Beam Foundations", s3d: "Work on pier and beam foundations.",
+      s4: "Tunneling", s4d: "Tunneling to reach repair points under the slab.",
+      s5: "House Leveling", s5d: "Leveling homes with uneven floors.",
+      s6: "Concrete Work", s6d: "Concrete work for the property.",
+      s7: "Fencing", s7d: "Fence installation for the property.",
+      s8: "General Construction", s8d: "Locally owned construction work in Central Texas.",
+      s9: "Engineer Reports", s9d: "Engineer reports for foundation evaluations.",
+      postKicker: "From their Nextdoor posts", postTitle: "English and Español",
+      conKicker: "Contact", conTitle: "Reach Mendoza Construction", tbBiz: "Business", tbHours: "Hours are not posted publicly. Message to ask about timing.",
+      tbArea: "Service area", tbAreaD: "And surrounding Central Texas communities.", tbContact: "Get in touch",
+      footDisc: "Unofficial concept site in preview mode. No data is sent or stored.",
+      msgHello: "Hello Mendoza Construction, I would like my home looked at for foundation movement."
+    },
+    es: {
+      concept: "Sitio web conceptual no oficial creado para Mendoza Construction (Del Valle, TX). Solo modo de vista previa; no se envía nada.",
+      brandSub: "Del Valle, TX | Fundación y nivelación",
+      navSigns: "Señales de alerta", navChecker: "Revisión de señales", navServices: "Servicios", navContact: "Contacto",
+      badgeWin: "Ganador Nextdoor 2026", badgeArea: "Del Valle y área de Austin",
+      h1a: "Reparación de fundación", h1b: "y nivelación de casas",
+      heroLead: "Negocio de construcción local que sirve a Del Valle, Austin, Manor, Dale y comunidades cercanas del Centro de Texas con reparación de fundación, pilares, túneles, concreto, cercas y reportes de ingeniero.",
+      cta1: "Revisar las señales de su fundación", cta2: "Ver todos los servicios",
+      soilTag: "Debajo de la losa", pierLabel: "Instalación y reparación de pilares",
+      signsKicker: "Señales de movimiento de la fundación", signsTitle: "¿Nota alguna de estas señales en su casa?",
+      sg1: "Grietas en las paredes", sg1d: "Anote dónde las ve y agregue una foto en la revisión de abajo.",
+      sg2: "Pisos disparejos", sg2d: "Los pisos inclinados o hundidos pueden indicar movimiento debajo de la casa.",
+      sg3: "Puertas que no cierran bien", sg3d: "Las puertas que se atoran o dejan espacios son otra señal que vale la pena revisar.",
+      signsQuote: "\"If you've noticed cracks in your walls, uneven floors, doors that won't close properly, or other signs of foundation movement, it may be time to have your home looked at.\"",
+      signsCite: "Mendoza Construction, publicación pública en Nextdoor, 9 de octubre de 2026", signsCta: "Empezar la revisión de señales",
+      chkKicker: "Solicitud de inspección bilingüe", chkTitle: "Revisión de señales de la fundación",
+      chkDesc: "Marque las señales que está viendo, elija el tipo de fundación y agregue una foto. La revisión prepara una solicitud de inspección que puede copiar a un mensaje de Nextdoor o correo.",
+      repTitle: "Formulario de solicitud de inspección", repNo: "Mendoza Construction | Del Valle, TX",
+      previewNote: "Modo de vista previa: este concepto no oficial prepara su solicitud solo en su navegador. No se envía, sube ni guarda nada.",
+      step1: "1. ¿Qué señales está notando?", step2: "2. Tipo de fundación", step3: "3. Comunidad", step4: "4. Foto de la grieta o del piso (opcional)",
+      sym1: "Grietas en las paredes", sym2: "Pisos disparejos", sym3: "Puertas que no cierran bien", sym4: "Otras señales de movimiento de la fundación",
+      type1: "Losa", type2: "Pilares y vigas", type3: "No estoy seguro", cityOther: "Otra área del Centro de Texas",
+      addPhoto: "Agregar una foto", noPhoto: "Aún no hay foto. Se queda en este dispositivo.", photoAdded: "Foto agregada (se queda en este dispositivo).",
+      outTitle: "Resumen de inspección en vivo", fSigns: "Señales", fType: "Fundación", fCity: "Comunidad", fPhoto: "Foto",
+      msgTitle: "Mensaje para copiar", copy: "Copiar solicitud", copied: "Copiado. Modo de vista previa, no se envió nada.", copyFail: "Seleccione el texto del mensaje para copiarlo.",
+      none: "Ninguna marcada todavía", noPhotoShort: "Sin foto todavía", photoShort: "1 foto adjunta",
+      srvKicker: "Lo que hace Mendoza Construction", srvTitle: "Desde debajo de la casa hasta la cerca",
+      layUnder: "Debajo de la casa", layUnderD: "Trabajo de fundación y pilares", layAbove: "La casa y el patio", layAboveD: "Nivelación, concreto y cercas", layDocs: "Documentos", layDocsD: "Documentación de ingeniería",
+      s1: "Reparación de fundación", s1d: "Reparación de fundaciones con movimiento.",
+      s2: "Instalación y reparación de pilares", s2d: "Instalación y reparación de pilares debajo de la casa.",
+      s3: "Fundaciones de pilares y vigas", s3d: "Trabajo en fundaciones de pilares y vigas.",
+      s4: "Túneles", s4d: "Túneles para llegar a los puntos de reparación debajo de la losa.",
+      s5: "Nivelación de casas", s5d: "Nivelación de casas con pisos disparejos.",
+      s6: "Trabajo de concreto", s6d: "Trabajo de concreto para la propiedad.",
+      s7: "Cercas", s7d: "Instalación de cercas para la propiedad.",
+      s8: "Construcción general", s8d: "Trabajo de construcción local en el Centro de Texas.",
+      s9: "Reportes de ingeniero", s9d: "Reportes de ingeniero para evaluar la fundación.",
+      postKicker: "De sus publicaciones en Nextdoor", postTitle: "Inglés y español",
+      conKicker: "Contacto", conTitle: "Comuníquese con Mendoza Construction", tbBiz: "Negocio", tbHours: "El horario no está publicado. Envíe un mensaje para preguntar.",
+      tbArea: "Área de servicio", tbAreaD: "Y comunidades cercanas del Centro de Texas.", tbContact: "Contacto directo",
+      footDisc: "Sitio conceptual no oficial en modo de vista previa. No se envía ni guarda ningún dato.",
+      msgHello: "Hola Mendoza Construction, me gustaría que revisen mi casa por movimiento de la fundación."
+    }
+  };
+  var lang = 'en';
+  var photoOn = false;
+  var cities = { delvalle: "Del Valle, TX", austin: "Austin, TX", manor: "Manor, TX", dale: "Dale, TX" };
+
+  function t(k) { return T[lang][k]; }
+  function applyLang(l) {
+    lang = l;
+    document.documentElement.lang = l;
+    document.querySelectorAll('[data-i18n]').forEach(function (el) {
+      var k = el.getAttribute('data-i18n');
+      if (T[l][k] !== undefined) el.textContent = T[l][k];
+    });
+    document.getElementById('btnEn').setAttribute('aria-pressed', l === 'en' ? 'true' : 'false');
+    document.getElementById('btnEs').setAttribute('aria-pressed', l === 'es' ? 'true' : 'false');
+    document.getElementById('mcCopyNote').textContent = '';
+    render();
+  }
+  document.getElementById('btnEn').addEventListener('click', function () { applyLang('en'); });
+  document.getElementById('btnEs').addEventListener('click', function () { applyLang('es'); });
+
+  var form = document.getElementById('mcForm');
+  var types = document.getElementById('mcTypes');
+  var city = document.getElementById('mcCity');
+  form.addEventListener('change', render);
+  form.addEventListener('submit', function (e) { e.preventDefault(); render(); });
+  types.addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-val]');
+    if (!b) return;
+    types.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+    render();
+  });
+
+  document.getElementById('mcPhoto').addEventListener('change', function (e) {
+    var f = (e.target.files || [])[0];
+    var box = document.getElementById('mcThumbs');
+    box.innerHTML = '';
+    photoOn = !!(f && /^image\//.test(f.type));
+    if (photoOn) {
+      var rd = new FileReader();
+      rd.onload = function () {
+        var img = document.createElement('img');
+        img.src = rd.result; img.alt = 'Local preview of the selected photo'; img.width = 64; img.height = 64;
+        box.appendChild(img);
       };
+      rd.readAsDataURL(f);
+    }
+    var msg = document.getElementById('mcPhotoMsg');
+    msg.removeAttribute('data-i18n');
+    render();
+  });
 
-      var lang = 'en';
-      var selectedIdx = { 0: true, 2: true };
-      var selectedTypeIdx = 0;
-      var photoName = '';
+  function render() {
+    var syms = Array.prototype.map.call(form.querySelectorAll('input[name="sym"]:checked'), function (i) {
+      return i.parentNode.querySelector('span').textContent;
+    });
+    var tb = types.querySelector('button[aria-pressed="true"]');
+    var typeT = tb ? tb.textContent : '';
+    var cityT = city.value === 'other' ? t('cityOther') : cities[city.value];
+    var sT = syms.length ? syms.join(', ') : t('none');
+    var pT = photoOn ? t('photoShort') : t('noPhotoShort');
+    document.getElementById('oSigns').textContent = sT;
+    document.getElementById('oType').textContent = typeT;
+    document.getElementById('oCity').textContent = cityT;
+    document.getElementById('oPhoto').textContent = pT;
+    document.getElementById('mcPhotoMsg').textContent = photoOn ? t('photoAdded') : t('noPhoto');
+    document.getElementById('mcMsg').textContent = [
+      t('msgHello'),
+      t('fSigns') + ': ' + sT,
+      t('fType') + ': ' + typeT,
+      t('fCity') + ': ' + cityT,
+      t('fPhoto') + ': ' + pT
+    ].join('\n');
+  }
+  render();
 
-      var btnEn = document.getElementById('btnEn');
-      var btnEs = document.getElementById('btnEs');
-      var symWrap = document.getElementById('mcSymptoms');
-      var typeWrap = document.getElementById('mcTypes');
-      var cityEl = document.getElementById('mcCity');
-      var photoEl = document.getElementById('mcPhoto');
-      var photoMsg = document.getElementById('mcPhotoMsg');
-      var outEl = document.getElementById('mcOutput');
-      var fbEl = document.getElementById('mcFeedback');
-      var form = document.getElementById('mcForm');
-      var copyBtn = document.getElementById('mcCopy');
-
-      function applyI18n() {
-        var c = copy[lang];
-        document.documentElement.lang = lang;
-        document.getElementById('mcConceptBar').textContent = c.conceptBar;
-        Array.prototype.forEach.call(document.querySelectorAll('[data-i18n]'), function (el) {
-          var key = el.getAttribute('data-i18n');
-          if (c[key]) el.textContent = c[key];
-        });
-        if (!photoName) photoMsg.textContent = c.noPhoto;
-        renderInteractive();
-        renderOutput();
-      }
-
-      function renderInteractive() {
-        var c = copy[lang];
-        symWrap.innerHTML = '';
-        c.symptoms.forEach(function (label, idx) {
-          var b = document.createElement('button');
-          b.type = 'button';
-          b.className = 'sym-btn';
-          b.textContent = label;
-          b.setAttribute('aria-pressed', selectedIdx[idx] ? 'true' : 'false');
-          b.addEventListener('click', function () {
-            selectedIdx[idx] = !selectedIdx[idx];
-            b.setAttribute('aria-pressed', selectedIdx[idx] ? 'true' : 'false');
-            renderOutput();
-          });
-          symWrap.appendChild(b);
-        });
-
-        typeWrap.innerHTML = '';
-        c.types.forEach(function (label, idx) {
-          var b = document.createElement('button');
-          b.type = 'button';
-          b.className = 'type-btn';
-          b.textContent = label;
-          b.setAttribute('aria-pressed', selectedTypeIdx === idx ? 'true' : 'false');
-          b.addEventListener('click', function () {
-            selectedTypeIdx = idx;
-            renderInteractive();
-            renderOutput();
-          });
-          typeWrap.appendChild(b);
-        });
-      }
-
-      function renderOutput() {
-        var c = copy[lang];
-        var picked = c.symptoms.filter(function (_, i) { return selectedIdx[i]; });
-        var fType = c.types[selectedTypeIdx];
-        if (lang === 'en') {
-          outEl.textContent = [
-            'Hello Mendoza Construction, I would like a foundation inspection quote:',
-            '',
-            'Symptoms: ' + (picked.length ? picked.join(', ') : 'General foundation check'),
-            'Foundation Type: ' + fType,
-            'City: ' + cityEl.value,
-            'Photo: ' + (photoName ? photoName + ' (local preview)' : 'None attached yet'),
-            '',
-            '[Preview Mode Only - Not Sent]'
-          ].join('\n');
-        } else {
-          outEl.textContent = [
-            'Hola Mendoza Construction, quisiera una cotizacion de fundacion:',
-            '',
-            'Sintomas: ' + (picked.length ? picked.join(', ') : 'Revision general de fundacion'),
-            'Tipo de Fundacion: ' + fType,
-            'Ciudad: ' + cityEl.value,
-            'Foto: ' + (photoName ? photoName + ' (vista previa local)' : 'Sin foto adjunta'),
-            '',
-            '[Solo Modo Vista Previa - No Enviado]'
-          ].join('\n');
-        }
-      }
-
-      btnEn.addEventListener('click', function () {
-        lang = 'en';
-        btnEn.setAttribute('aria-pressed', 'true');
-        btnEs.setAttribute('aria-pressed', 'false');
-        applyI18n();
-      });
-
-      btnEs.addEventListener('click', function () {
-        lang = 'es';
-        btnEn.setAttribute('aria-pressed', 'false');
-        btnEs.setAttribute('aria-pressed', 'true');
-        applyI18n();
-      });
-
-      cityEl.addEventListener('change', renderOutput);
-      photoEl.addEventListener('change', function () {
-        if (photoEl.files && photoEl.files[0]) {
-          photoName = photoEl.files[0].name;
-          photoMsg.textContent = (lang === 'en' ? 'Selected locally: ' : 'Seleccionada localmente: ') + photoName;
-        } else {
-          photoName = '';
-          photoMsg.textContent = copy[lang].noPhoto;
-        }
-        renderOutput();
-      });
-
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        renderOutput();
-        fbEl.textContent = lang === 'en' ? 'Summary updated locally. Nothing was sent.' : 'Resumen actualizado localmente. No se envio nada.';
-      });
-
-      copyBtn.addEventListener('click', function () {
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(outEl.textContent).then(function () {
-            fbEl.textContent = lang === 'en' ? 'Request text copied to clipboard.' : 'Texto copiado al portapapeles.';
-          }, function () {
-            fbEl.textContent = lang === 'en' ? 'Request summary ready above.' : 'Resumen listo arriba.';
-          });
-        } else {
-          fbEl.textContent = lang === 'en' ? 'Request summary ready above.' : 'Resumen listo arriba.';
-        }
-      });
-
-      applyI18n();
-    })();
-  </script>
+  document.getElementById('mcCopy').addEventListener('click', function () {
+    var note = document.getElementById('mcCopyNote');
+    var text = document.getElementById('mcMsg').textContent;
+    function ok() { note.textContent = t('copied'); }
+    function fallback() {
+      var a = document.createElement('textarea'); a.value = text; document.body.appendChild(a); a.select();
+      try { document.execCommand('copy'); ok(); } catch (e) { note.textContent = t('copyFail'); }
+      document.body.removeChild(a);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(ok, fallback); } else { fallback(); }
+  });
+})();
+</script>
 </body>
 </html>
