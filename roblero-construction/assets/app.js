@@ -1,58 +1,45 @@
-(function () {
-  var form = document.getElementById('planForm');
-  if (!form) return;
-  var main = document.getElementById('ppMain');
-  var dims = document.getElementById('ppDims');
-  var photo = document.getElementById('photo');
-  var photoName = '';
-
-  function render() {
-    var type = form.querySelector('input[name="ptype"]:checked');
-    var len = parseFloat(document.getElementById('len').value);
-    var wid = parseFloat(document.getElementById('wid').value);
-    var town = document.getElementById('town').value;
-
-    if (!type && !town && !(len > 0) && !(wid > 0) && !photoName) {
-      main.textContent = 'Choose a project type to start.';
-      dims.hidden = true;
-      return;
-    }
-    var s = 'Free estimate request: ' + (type ? type.value.toLowerCase() : 'outdoor project');
-    if (town) s += ' in ' + town;
-    if (photoName) s += ', with backyard photo ' + photoName;
-    s += '.';
-    main.textContent = s;
-
-    if (len > 0 && wid > 0) {
-      var sq = Math.round(len * wid);
-      dims.textContent = 'About ' + len + ' ft x ' + wid + ' ft (' + sq.toLocaleString('en-US') + ' sq ft)';
-      dims.hidden = false;
-    } else if (len > 0 || wid > 0) {
-      dims.textContent = 'Add both length and width to show the approximate area';
-      dims.hidden = false;
+(function(){
+  var form = document.getElementById('b-form');
+  if(!form) return;
+  var oType = document.getElementById('o-type');
+  var oSize = document.getElementById('o-size');
+  var oTown = document.getElementById('o-town');
+  var oPhoto = document.getElementById('o-photo');
+  var thumb = document.getElementById('slip-thumb');
+  var url = null;
+  function update(){
+    var t = form.querySelector('input[name="ptype"]:checked');
+    oType.textContent = t ? t.value : 'Choose a project type to start';
+    var l = parseFloat(form.len.value), w = parseFloat(form.wid.value);
+    if (l > 0 && w > 0) {
+      var sq = Math.round(l * w);
+      oSize.textContent = l + ' ft x ' + w + ' ft (about ' + sq.toLocaleString('en-US') + ' sq ft)';
+    } else if (l > 0 || w > 0) {
+      oSize.textContent = (l > 0 ? l : w) + ' ft, add the other side';
     } else {
-      dims.hidden = true;
+      oSize.textContent = 'Not added yet';
+    }
+    oTown.textContent = form.town.value || 'Not chosen yet';
+    var f = form.photo.files && form.photo.files[0];
+    oPhoto.textContent = f ? f.name : 'None attached';
+  }
+  function renderThumb(){
+    if (url) { URL.revokeObjectURL(url); url = null; }
+    thumb.innerHTML = '';
+    var f = form.photo.files && form.photo.files[0];
+    if (f && /^image\//.test(f.type)) {
+      url = URL.createObjectURL(f);
+      var img = document.createElement('img');
+      img.src = url; img.alt = 'Preview of your backyard photo'; img.width = 120; img.height = 90;
+      thumb.appendChild(img);
     }
   }
-
-  photo.addEventListener('change', function () {
-    photoName = photo.files && photo.files[0] ? photo.files[0].name : '';
-    render();
-  });
-  form.addEventListener('input', render);
-  form.addEventListener('change', render);
-  form.addEventListener('submit', function (e) {
+  form.addEventListener('input', update);
+  form.addEventListener('change', function(e){ if (e.target === form.photo) renderThumb(); update(); });
+  form.addEventListener('submit', function(e){
     e.preventDefault();
-    render();
-    document.querySelector('.plan-preview').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    update();
+    if (window.matchMedia('(max-width: 959px)').matches) document.getElementById('slip').scrollIntoView({behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'start'});
   });
-
-  var bar = document.querySelector('.mobile-bar');
-  var hero = document.querySelector('.hero');
-  if (bar && hero && 'IntersectionObserver' in window) {
-    bar.classList.add('bar-hidden');
-    new IntersectionObserver(function (entries) {
-      bar.classList.toggle('bar-hidden', entries[0].isIntersecting);
-    }, { threshold: 0.05 }).observe(hero);
-  }
+  update();
 })();

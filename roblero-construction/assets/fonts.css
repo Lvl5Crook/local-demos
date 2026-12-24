@@ -1,5 +1,2 @@
-@font-face { font-family: "Instrument Serif"; font-style: normal; font-weight: 400; font-display: swap; src: url("./fonts/instrument-serif.woff2") format("woff2"); }
-@font-face { font-family: "Instrument Serif"; font-style: italic; font-weight: 400; font-display: swap; src: url("./fonts/instrument-serif-italic.woff2") format("woff2"); }
-@font-face { font-family: "Public Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("./fonts/public-sans-400.woff2") format("woff2"); }
-@font-face { font-family: "Public Sans"; font-style: normal; font-weight: 600; font-display: swap; src: url("./fonts/public-sans-600.woff2") format("woff2"); }
-@font-face { font-family: "Public Sans"; font-style: normal; font-weight: 700; font-display: swap; src: url("./fonts/public-sans-700.woff2") format("woff2"); }
+@font-face{font-family:'Alfa Slab One';src:url('./fonts/alfaslabone-400.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Work Sans';src:url('./fonts/worksans-var.woff2') format('woff2');font-weight:100 900;font-display:swap}
