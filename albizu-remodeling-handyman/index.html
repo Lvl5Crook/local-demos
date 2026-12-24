@@ -1,872 +1,495 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="robots" content="noindex, nofollow">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b2d42'/%3E%3C/svg%3E">
-  <title>Albizu Remodeling &amp; Handyman Services | Hutto, TX</title>
-  <meta name="description" content="Unofficial concept site for Albizu Remodeling & Handyman Services in Hutto, TX. Direct-contractor home remodeling, flooring, painting, and handyman work.">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "HomeAndConstructionBusiness",
-    "name": "Albizu Remodeling & Handyman Services",
-    "email": "vazquezthaliacanaldenegocio@gmail.com",
-    "openingHours": "Mo-Su 08:00-20:00",
-    "areaServed": [
-      { "@type": "City", "name": "Hutto, TX" },
-      { "@type": "City", "name": "Round Rock, TX" },
-      { "@type": "City", "name": "Pflugerville, TX" },
-      { "@type": "City", "name": "Georgetown, TX" },
-      { "@type": "City", "name": "Austin, TX" }
-    ]
-  }
-  </script>
-  <style>
-    @font-face { font-family: 'Lora'; src: url('./assets/fonts/lora-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
-    @font-face { font-family: 'Lora'; src: url('./assets/fonts/lora-400-i.woff2') format('woff2'); font-weight: 400; font-style: italic; font-display: swap; }
-    @font-face { font-family: 'Lora'; src: url('./assets/fonts/lora-600.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
-    @font-face { font-family: 'Lora'; src: url('./assets/fonts/lora-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
-    @font-face { font-family: 'Public Sans'; src: url('./assets/fonts/public-sans-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
-    @font-face { font-family: 'Public Sans'; src: url('./assets/fonts/public-sans-500.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
-    @font-face { font-family: 'Public Sans'; src: url('./assets/fonts/public-sans-600.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
-    @font-face { font-family: 'Public Sans'; src: url('./assets/fonts/public-sans-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
-
-    :root {
-      --gallery: #f7f5f2;
-      --stone: #ebe6de;
-      --white: #ffffff;
-      --espresso: #231f1d;
-      --espresso-soft: #3c3633;
-      --bronze: #996236;
-      --bronze-dark: #7d4d27;
-      --muted: #615953;
-      --rule: #d9d2c7;
-      --font-serif: 'Lora', Georgia, serif;
-      --font-sans: 'Public Sans', system-ui, sans-serif;
-    }
-
-    *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      font-family: var(--font-sans);
-      background: var(--gallery);
-      color: var(--espresso);
-      line-height: 1.62;
-      overflow-x: hidden;
-    }
-
-    :focus-visible {
-      outline: 3px solid var(--bronze);
-      outline-offset: 2px;
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      *, *::before, *::after { animation: none !important; transition: none !important; }
-    }
-
-    .wrap {
-      width: min(1160px, 100% - 2rem);
-      margin-inline: auto;
-    }
-
-    .notice-bar {
-      background: var(--espresso);
-      color: #e6dfd6;
-      text-align: center;
-      font-size: 0.78rem;
-      padding: 0.55rem 1rem;
-      letter-spacing: 0.02em;
-    }
-
-    header.studio-nav {
-      background: rgba(247, 245, 242, 0.96);
-      border-bottom: 1px solid var(--rule);
-      position: sticky;
-      top: 0;
-      z-index: 40;
-    }
-
-    .studio-nav-inner {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 1rem;
-      padding: 0.85rem 0;
-      flex-wrap: wrap;
-    }
-
-    .studio-brand {
-      text-decoration: none;
-      color: var(--espresso);
-      min-height: 44px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-    }
-
-    .studio-brand strong {
-      font-family: var(--font-serif);
-      font-size: 1.15rem;
-      font-weight: 700;
-      letter-spacing: 0.01em;
-    }
-
-    .studio-brand span {
-      font-size: 0.76rem;
-      color: var(--bronze-dark);
-      text-transform: uppercase;
-      letter-spacing: 0.09em;
-      font-weight: 600;
-    }
-
-    .nav-menu {
-      display: flex;
-      gap: 0.45rem;
-      align-items: center;
-      flex-wrap: wrap;
-    }
-
-    .nav-menu a {
-      text-decoration: none;
-      color: var(--espresso);
-      font-size: 0.9rem;
-      font-weight: 600;
-      padding: 0.6rem 0.9rem;
-      min-height: 44px;
-      display: inline-flex;
-      align-items: center;
-      border-radius: 3px;
-      transition: background-color 0.16s ease, color 0.16s ease;
-    }
-
-    .nav-menu a:hover {
-      background: var(--stone);
-    }
-
-    .nav-menu a.nav-primary {
-      background: var(--espresso);
-      color: #ffffff;
-    }
-
-    .nav-menu a.nav-primary:hover {
-      background: var(--bronze-dark);
-    }
-
-    /* ARCHITECTURAL SPLIT HERO */
-    .hero {
-      padding: 3rem 0 3.75rem;
-      border-bottom: 1px solid var(--rule);
-    }
-
-    .hero-split {
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 2.75rem;
-      align-items: center;
-    }
-
-    .meta-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.55rem;
-      margin-bottom: 1.2rem;
-    }
-
-    .pill {
-      font-size: 0.76rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      padding: 0.35rem 0.75rem;
-      border: 1px solid var(--rule);
-      background: var(--white);
-      color: var(--espresso);
-    }
-
-    .pill.accent {
-      background: var(--bronze);
-      border-color: var(--bronze);
-      color: #ffffff;
-    }
-
-    h1 {
-      font-family: var(--font-serif);
-      font-size: clamp(2.15rem, 4.4vw, 3.45rem);
-      line-height: 1.12;
-      font-weight: 600;
-      margin: 0 0 1.1rem;
-      color: var(--espresso);
-    }
-
-    .hero-text {
-      font-size: 1.04rem;
-      color: var(--muted);
-      max-width: 54ch;
-      margin: 0 0 1.75rem;
-    }
-
-    .hero-ctas {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.8rem;
-      margin-bottom: 1.85rem;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 48px;
-      padding: 0.75rem 1.4rem;
-      font-family: var(--font-sans);
-      font-size: 0.94rem;
-      font-weight: 700;
-      text-decoration: none;
-      cursor: pointer;
-      border-radius: 3px;
-      border: 1.5px solid var(--espresso);
-      transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
-    }
-
-    .btn-dark {
-      background: var(--espresso);
-      color: #ffffff;
-    }
-
-    .btn-dark:hover {
-      background: var(--bronze-dark);
-      border-color: var(--bronze-dark);
-    }
-
-    .btn-light {
-      background: transparent;
-      color: var(--espresso);
-    }
-
-    .btn-light:hover {
-      background: var(--stone);
-    }
-
-    .hours-strip {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 1rem;
-      padding-top: 1.25rem;
-      border-top: 1px solid var(--rule);
-      font-size: 0.9rem;
-    }
-
-    .hours-strip strong {
-      display: block;
-      font-size: 0.76rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--bronze-dark);
-      margin-bottom: 0.2rem;
-    }
-
-    .photo-column {
-      background: var(--white);
-      border: 1px solid var(--rule);
-      padding: 0.9rem;
-    }
-
-    .photo-frame {
-      overflow: hidden;
-      background: var(--stone);
-    }
-
-    .photo-frame img {
-      display: block;
-      width: 100%;
-      height: auto;
-      max-height: 520px;
-      object-fit: cover;
-    }
-
-    .photo-caption {
-      display: flex;
-      justify-content: space-between;
-      gap: 0.75rem;
-      flex-wrap: wrap;
-      font-size: 0.78rem;
-      color: var(--muted);
-      padding-top: 0.75rem;
-    }
-
-    /* SERVICE AREA RIBBON */
-    .area-ribbon {
-      background: var(--espresso);
-      color: #ebe6de;
-      padding: 1.25rem 0;
-    }
-
-    .area-ribbon-inner {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 1rem;
-      flex-wrap: wrap;
-      font-size: 0.9rem;
-    }
-
-    .city-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-    }
-
-    .city-tag {
-      padding: 0.25rem 0.65rem;
-      border: 1px solid rgba(235, 230, 222, 0.28);
-      font-size: 0.82rem;
-    }
-
-    /* DISCIPLINES LIST */
-    .disciplines {
-      padding: 4rem 0;
-      border-bottom: 1px solid var(--rule);
-    }
-
-    .section-kicker {
-      font-size: 0.76rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--bronze-dark);
-      margin: 0 0 0.55rem;
-    }
-
-    h2 {
-      font-family: var(--font-serif);
-      font-size: clamp(1.7rem, 3vw, 2.35rem);
-      font-weight: 600;
-      margin: 0 0 0.75rem;
-      color: var(--espresso);
-    }
-
-    .discipline-grid {
-      display: grid;
-      grid-template-columns: repeat(5, 1fr);
-      gap: 1rem;
-      margin-top: 2rem;
-    }
-
-    .discipline-card {
-      background: var(--white);
-      border: 1px solid var(--rule);
-      border-top: 3px solid var(--bronze);
-      padding: 1.35rem 1.2rem;
-    }
-
-    .discipline-card h3 {
-      font-family: var(--font-serif);
-      font-size: 1.12rem;
-      margin: 0 0 0.5rem;
-      color: var(--espresso);
-    }
-
-    .discipline-card p {
-      margin: 0;
-      font-size: 0.9rem;
-      color: var(--muted);
-    }
-
-    /* OWNER STATEMENT */
-    .statement-band {
-      padding: 3.5rem 0;
-      background: var(--stone);
-      border-bottom: 1px solid var(--rule);
-    }
-
-    .statement-box {
-      max-width: 78ch;
-      margin-inline: auto;
-      background: var(--white);
-      border: 1px solid var(--rule);
-      padding: 2rem;
-    }
-
-    .statement-box blockquote {
-      margin: 0 0 1rem;
-      font-family: var(--font-serif);
-      font-size: 1.15rem;
-      line-height: 1.65;
-      color: var(--espresso);
-    }
-
-    .statement-meta {
-      font-size: 0.84rem;
-      color: var(--muted);
-    }
-
-    /* INTERACTIVE PHOTO PROJECT ESTIMATE INTAKE */
-    .intake-section {
-      padding: 4rem 0;
-      background: var(--gallery);
-      border-bottom: 1px solid var(--rule);
-    }
-
-    .intake-grid {
-      display: grid;
-      grid-template-columns: 1.12fr 0.88fr;
-      gap: 2rem;
-      align-items: start;
-      margin-top: 1.75rem;
-    }
-
-    .intake-form {
-      background: var(--white);
-      border: 1px solid var(--rule);
-      padding: 1.75rem;
-    }
-
-    .preview-callout {
-      background: #f4ece3;
-      border-left: 4px solid var(--bronze);
-      padding: 0.8rem 1rem;
-      font-size: 0.88rem;
-      color: var(--espresso);
-      margin-bottom: 1.25rem;
-    }
-
-    .group {
-      margin-bottom: 1.2rem;
-    }
-
-    .group-label {
-      display: block;
-      font-weight: 700;
-      font-size: 0.88rem;
-      margin-bottom: 0.5rem;
-      color: var(--espresso);
-    }
-
-    .cat-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-    }
-
-    .cat-btn {
-      min-height: 44px;
-      padding: 0.55rem 0.9rem;
-      border: 1px solid #c5bbb0;
-      background: var(--gallery);
-      color: var(--espresso);
-      font-family: var(--font-sans);
-      font-weight: 600;
-      font-size: 0.88rem;
-      cursor: pointer;
-      border-radius: 3px;
-      transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
-    }
-
-    .cat-btn[aria-pressed="true"] {
-      background: var(--espresso);
-      border-color: var(--espresso);
-      color: #ffffff;
-    }
-
-    .ctrl, .ctrl-area {
-      width: 100%;
-      min-height: 44px;
-      padding: 0.65rem 0.85rem;
-      border: 1px solid #c5bbb0;
-      background: #ffffff;
-      font-family: var(--font-sans);
-      font-size: 0.95rem;
-      color: var(--espresso);
-      border-radius: 3px;
-    }
-
-    .ctrl-area {
-      min-height: 88px;
-      resize: vertical;
-    }
-
-    .upload-zone {
-      border: 1.5px dashed #b7aa9b;
-      background: var(--gallery);
-      padding: 0.95rem;
-    }
-
-    .upload-zone input[type="file"] {
-      width: 100%;
-      min-height: 44px;
-      font-size: 0.9rem;
-    }
-
-    .upload-note {
-      font-size: 0.82rem;
-      color: var(--bronze-dark);
-      margin-top: 0.45rem;
-    }
-
-    .brief-preview {
-      background: var(--espresso);
-      color: #f4efe8;
-      padding: 1.75rem;
-      position: sticky;
-      top: 5.5rem;
-    }
-
-    .brief-preview h3 {
-      font-family: var(--font-serif);
-      font-size: 1.3rem;
-      margin: 0 0 0.35rem;
-      color: #ffffff;
-    }
-
-    .brief-preview p {
-      font-size: 0.86rem;
-      color: #cfc6bc;
-      margin: 0 0 1rem;
-    }
-
-    .brief-output {
-      background: #171413;
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      padding: 1rem;
-      font-size: 0.86rem;
-      line-height: 1.62;
-      white-space: pre-wrap;
-      margin-bottom: 1rem;
-      color: #f7f4ef;
-    }
-
-    .status-line {
-      min-height: 1.4rem;
-      font-size: 0.84rem;
-      color: #e6b892;
-      font-weight: 600;
-      margin-top: 0.6rem;
-    }
-
-    /* FOOTER */
-    footer {
-      background: var(--white);
-      border-top: 1px solid var(--rule);
-      padding: 2.25rem 0;
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-
-    .footer-grid {
-      display: flex;
-      justify-content: space-between;
-      gap: 1.25rem;
-      flex-wrap: wrap;
-      align-items: center;
-    }
-
-    .footer-grid a {
-      color: var(--bronze-dark);
-      font-weight: 700;
-      word-break: break-word;
-    }
-
-    @media (max-width: 1020px) {
-      .discipline-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-
-    @media (max-width: 860px) {
-      .hero-split, .intake-grid {
-        grid-template-columns: 1fr;
-      }
-      .discipline-grid {
-        grid-template-columns: 1fr;
-      }
-      .hours-strip {
-        grid-template-columns: 1fr;
-      }
-      .brief-preview {
-        position: static;
-      }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Albizu Remodeling &amp; Handyman Services | Remodeling in Hutto, TX</title>
+<meta name="description" content="Unofficial concept site for Albizu Remodeling &amp; Handyman Services in Hutto, TX. Remodeling, painting, flooring, handyman tasks and home maintenance, with a photo estimate planner.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f6f2ec'/%3E%3Ctext x='16' y='24' font-family='Didot,Georgia' font-size='22' text-anchor='middle' fill='%23302a26'%3EA%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "Albizu Remodeling & Handyman Services",
+  "email": "vazquezthaliacanaldenegocio@gmail.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Hutto", "addressRegion": "TX", "addressCountry": "US" },
+  "areaServed": [ { "@type": "City", "name": "Hutto, TX" }, { "@type": "City", "name": "Austin, TX" }, { "@type": "City", "name": "Georgetown, TX" }, { "@type": "City", "name": "Round Rock, TX" }, { "@type": "City", "name": "Pflugerville, TX" } ]
+}
+</script>
+<style>
+@font-face { font-family: 'Bodoni Moda'; src: url('./assets/fonts/bodonimoda-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Bodoni Moda'; src: url('./assets/fonts/bodonimoda-400i.woff2') format('woff2'); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: 'Jost'; src: url('./assets/fonts/jost-300.woff2') format('woff2'); font-weight: 300; font-display: swap; }
+@font-face { font-family: 'Public Sans'; src: url('./assets/fonts/public-sans-400.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Public Sans'; src: url('./assets/fonts/public-sans-500.woff2') format('woff2'); font-weight: 500; font-display: swap; }
+@font-face { font-family: 'Public Sans'; src: url('./assets/fonts/public-sans-600.woff2') format('woff2'); font-weight: 600; font-display: swap; }
+
+:root {
+  --linen: #f6f2ec;
+  --linen-2: #ece5db;
+  --tile: #d9d2c8;
+  --grout: #fbf9f6;
+  --espresso: #2f2824;
+  --walnut: #4a3a30;
+  --clay: #a8613f;
+  --clay-deep: #854a2e;
+  --tape: #dccfae;
+  --muted: #6d625a;
+  --didone: 'Bodoni Moda', 'Didot', 'Bodoni MT', Georgia, serif;
+  --sans: 'Public Sans', system-ui, sans-serif;
+  --geo: 'Jost', 'Public Sans', sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: var(--sans); font-size: 1.0625rem; line-height: 1.65; color: var(--espresso); background: var(--linen); overflow-x: hidden; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--clay); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; transition: none !important; } }
+.skip { position: absolute; left: -999px; top: 0; background: var(--espresso); color: #fff; padding: .6rem 1rem; z-index: 60; }
+.skip:focus { left: .5rem; top: .5rem; }
+.wrap { width: min(1200px, 100% - 2.4rem); margin-inline: auto; }
+
+.concept { background: var(--espresso); color: #efe8df; text-align: center; font-size: .8rem; letter-spacing: .06em; padding: .45rem .8rem; }
+
+/* magazine masthead */
+.mast { padding: 1.4rem 0 0; }
+.mast-top { display: flex; justify-content: space-between; gap: 1rem; font-family: var(--geo); font-weight: 300; letter-spacing: .22em; text-transform: uppercase; font-size: .78rem; color: var(--muted); }
+.wordmark { display: block; text-align: center; text-decoration: none; font-family: var(--didone); font-size: clamp(3rem, 9vw, 6.6rem); line-height: .95; letter-spacing: .01em; margin: .3rem 0 .1rem; }
+.wordmark small { display: block; font-family: var(--geo); font-weight: 300; font-size: clamp(.8rem, 1.6vw, 1rem); letter-spacing: .42em; text-transform: uppercase; margin-top: .55rem; color: var(--walnut); }
+.mast-nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 0 2.2rem; border-top: 1px solid var(--espresso); border-bottom: 3px double var(--espresso); margin-top: 1rem; padding: .15rem 0; }
+.mast-nav a { text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; font-family: var(--geo); font-weight: 300; letter-spacing: .2em; text-transform: uppercase; font-size: .86rem; }
+.mast-nav a:hover { color: var(--clay-deep); }
+
+/* cover hero */
+.cover { padding: 2.8rem 0 3.4rem; }
+.cover-grid { display: grid; grid-template-columns: minmax(0, .92fr) minmax(0, .78fr) minmax(0, .62fr); gap: 2.4rem; align-items: end; }
+.cover-copy { align-self: start; padding-top: .4rem; }
+.cover-kicker { font-family: var(--geo); font-weight: 300; letter-spacing: .26em; text-transform: uppercase; font-size: .84rem; color: var(--clay-deep); margin: 0 0 1rem; }
+h1 { font-family: var(--didone); font-weight: 400; font-size: clamp(2.7rem, 5.2vw, 4.7rem); line-height: .98; margin: 0 0 1.3rem; letter-spacing: -.01em; }
+h1 em { font-style: italic; color: var(--clay-deep); }
+.cover-lead { max-width: 46ch; font-size: 1.1rem; margin: 0 0 1.6rem; color: #4a403a; }
+.cta-row { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: .7rem 1.6rem; font-family: var(--geo); font-weight: 300; letter-spacing: .18em; text-transform: uppercase; font-size: .92rem; text-decoration: none; border: 1px solid var(--espresso); cursor: pointer; transition: background-color .18s, color .18s; background: transparent; color: var(--espresso); }
+.btn-solid { background: var(--espresso); color: var(--linen); }
+.btn-solid:hover { background: var(--clay-deep); border-color: var(--clay-deep); }
+.btn-line:hover { background: var(--linen-2); }
+.cover-side { align-self: stretch; border-left: 1px solid #cfc5b8; padding: .4rem 0 .4rem 1.6rem; display: flex; flex-direction: column; justify-content: flex-end; }
+.side-label { font-family: var(--didone); font-style: italic; font-size: 1.5rem; margin: 0 0 .6rem; color: var(--walnut); }
+.trust-line { display: grid; gap: .55rem; margin: 0; padding: 0; list-style: none; font-size: .98rem; color: var(--walnut); }
+.trust-line li { display: flex; align-items: baseline; gap: .6rem; }
+.trust-line li::before { content: ""; width: 7px; height: 7px; background: var(--clay); transform: rotate(45deg); flex: none; }
+.side-cities { margin: 1.2rem 0 0; padding-top: .9rem; border-top: 1px solid #cfc5b8; font-family: var(--geo); font-weight: 300; letter-spacing: .12em; text-transform: uppercase; font-size: .8rem; color: var(--muted); }
+
+.plate { margin: 0; position: relative; }
+.plate-frame { position: relative; padding: 14px; background: var(--grout); box-shadow: 0 20px 40px rgba(47,40,36,.16); }
+.plate-frame::before { content: ""; position: absolute; inset: 7px; border: 1px solid var(--tile); pointer-events: none; }
+.plate img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 42%; }
+.tape { position: absolute; width: 92px; height: 26px; background: rgba(220,207,174,.82); box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+.tape.tl { top: -10px; left: -22px; transform: rotate(-38deg); }
+.tape.br { bottom: 34px; right: -24px; transform: rotate(-38deg); }
+.plate figcaption { display: flex; justify-content: space-between; gap: 1rem; margin-top: .8rem; font-family: var(--geo); font-weight: 300; font-size: .78rem; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+
+/* approach */
+.approach { background: var(--espresso); color: #f1ebe3; padding: 4rem 0; }
+.approach-grid { display: grid; grid-template-columns: 220px 1fr; gap: 2.5rem; align-items: start; }
+.approach .side { font-family: var(--geo); font-weight: 300; letter-spacing: .24em; text-transform: uppercase; font-size: .82rem; color: var(--tape); border-top: 1px solid rgba(220,207,174,.5); padding-top: .8rem; }
+.approach blockquote { margin: 0; font-family: var(--didone); font-size: clamp(1.6rem, 3.2vw, 2.6rem); line-height: 1.25; }
+.approach blockquote em { font-style: italic; color: #e7b79c; }
+.approach cite { display: block; margin-top: 1.2rem; font-style: normal; font-size: .9rem; letter-spacing: .08em; color: #cdbfb2; }
+
+/* services: editorial index */
+.services { padding: 4.4rem 0 3.6rem; }
+.sec-kicker { font-family: var(--geo); font-weight: 300; letter-spacing: .26em; text-transform: uppercase; font-size: .82rem; color: var(--clay-deep); margin: 0 0 .6rem; }
+h2 { font-family: var(--didone); font-weight: 400; font-size: clamp(2.1rem, 4.4vw, 3.5rem); line-height: 1.05; margin: 0 0 1rem; }
+.services-head { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: end; margin-bottom: 1.6rem; }
+.services-head p { margin: 0; color: var(--muted); max-width: 48ch; }
+.index { border-top: 1px solid var(--espresso); }
+.svc { display: grid; grid-template-columns: 80px minmax(0, 1.1fr) minmax(0, 1.4fr) 150px; gap: 1.4rem; align-items: baseline; padding: 1.5rem 0; border-bottom: 1px solid #cfc5b8; transition: background-color .18s; }
+.svc:hover { background: #f1ebe2; }
+.svc .n { display: block; width: 64px; height: 64px; border: 1px solid #bfb4a6; background-color: var(--grout); position: relative; align-self: center; }
+.svc .n::after { content: ""; position: absolute; inset: 4px; }
+.svc .n.sw-remodel::after { background: repeating-linear-gradient(45deg, #c9b8a4 0 8px, #bda98f 8px 16px); }
+.svc .n.sw-paint::after { background: linear-gradient(120deg, #e8e1d6 0 50%, #a8613f 50% 100%); }
+.svc .n.sw-floor::after { background-color: #d9d2c8; background-image: linear-gradient(#fbf9f6 2px, transparent 2px), linear-gradient(90deg, #fbf9f6 2px, transparent 2px); background-size: 18px 18px; }
+.svc .n.sw-handy::after { background: repeating-linear-gradient(90deg, #4a3a30 0 3px, #5d4a3e 3px 14px); }
+.svc .n.sw-maint::after { background: radial-gradient(circle at 30% 40%, #dccfae 0 6px, transparent 7px), radial-gradient(circle at 70% 60%, #dccfae 0 6px, transparent 7px), #8c8175; }
+.svc h3 { font-family: var(--didone); font-weight: 400; font-size: clamp(1.6rem, 2.6vw, 2.3rem); margin: 0; line-height: 1.1; }
+.svc p { margin: 0; color: #4f453e; }
+.svc .go { justify-self: end; text-decoration: none; font-family: var(--geo); font-weight: 300; letter-spacing: .16em; text-transform: uppercase; font-size: .8rem; border-bottom: 1px solid var(--espresso); min-height: 44px; display: inline-flex; align-items: center; }
+
+/* planner */
+.planner { padding: 4.2rem 0 4.6rem; background: var(--linen-2); background-image: linear-gradient(rgba(74,58,48,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(74,58,48,.07) 1px, transparent 1px); background-size: 32px 32px; }
+.planner-head { max-width: 66ch; margin-bottom: 2rem; }
+.planner-head p { color: #4f453e; }
+.sheet { background: var(--grout); border: 1px solid #cfc5b8; box-shadow: 0 18px 40px rgba(47,40,36,.12); display: grid; grid-template-columns: minmax(0, 1fr); }
+.sheet-form { padding: 2rem 2rem 2.2rem; }
+.sheet-title { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; border-bottom: 1px solid var(--espresso); padding-bottom: .8rem; margin-bottom: 1.2rem; }
+.sheet-title h3 { font-family: var(--didone); font-weight: 400; font-size: 1.8rem; margin: 0; }
+.sheet-title span { font-family: var(--geo); font-weight: 300; letter-spacing: .18em; text-transform: uppercase; font-size: .76rem; color: var(--muted); }
+.preview-note { background: #f3ecdf; border-left: 3px solid var(--clay); padding: .65rem .9rem; font-size: .94rem; margin: 0 0 1.4rem; }
+.block { border: 0; padding: 0; margin: 0 0 1.5rem; }
+.block legend, .lbl { display: block; padding: 0; margin-bottom: .55rem; font-family: var(--geo); font-weight: 300; letter-spacing: .18em; text-transform: uppercase; font-size: .82rem; color: var(--walnut); }
+.swatches { display: grid; grid-template-columns: repeat(5, 1fr); gap: .6rem; }
+.swatch { position: relative; min-height: 92px; border: 1px solid #bfb4a6; background: var(--linen); cursor: pointer; display: flex; flex-direction: column; justify-content: flex-end; padding: .55rem .5rem; text-align: left; font-family: var(--sans); font-weight: 600; font-size: .88rem; color: var(--espresso); transition: border-color .15s, box-shadow .15s; overflow: hidden; }
+.swatch .chip { position: absolute; top: 0; left: 0; right: 0; height: 40px; }
+.swatch[aria-pressed="true"] { border-color: var(--espresso); box-shadow: inset 0 0 0 2px var(--espresso); }
+.swatch[aria-pressed="true"]::after { content: "\2713"; position: absolute; top: 6px; right: 8px; color: #fff; font-weight: 700; text-shadow: 0 0 3px rgba(0,0,0,.5); }
+.sw-remodel .chip { background: repeating-linear-gradient(45deg, #c9b8a4 0 8px, #bda98f 8px 16px); }
+.sw-paint .chip { background: linear-gradient(120deg, #e8e1d6 0 50%, #a8613f 50% 100%); }
+.sw-floor .chip { background: #d9d2c8; background-image: linear-gradient(#fbf9f6 2px, transparent 2px), linear-gradient(90deg, #fbf9f6 2px, transparent 2px); background-size: 20px 20px; }
+.sw-handy .chip { background: repeating-linear-gradient(90deg, #4a3a30 0 3px, #5d4a3e 3px 14px); }
+.sw-maint .chip { background: radial-gradient(circle at 30% 40%, #dccfae 0 6px, transparent 7px), radial-gradient(circle at 70% 60%, #dccfae 0 6px, transparent 7px), #8c8175; }
+.rooms { display: flex; flex-wrap: wrap; gap: .5rem; }
+.pill { min-height: 44px; padding: .4rem 1rem; border-radius: 999px; border: 1px solid #a99c8d; background: transparent; font: inherit; font-size: .95rem; cursor: pointer; color: var(--espresso); transition: background-color .15s, color .15s; }
+.pill[aria-pressed="true"] { background: var(--walnut); color: #fff; border-color: var(--walnut); }
+input[type="text"], select, textarea { width: 100%; min-height: 48px; border: 0; border-bottom: 1px solid var(--espresso); background: transparent; padding: .55rem .2rem; font: inherit; color: var(--espresso); border-radius: 0; }
+textarea { min-height: 90px; resize: vertical; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+.file-btn { position: relative; display: inline-flex; align-items: center; min-height: 48px; padding: .5rem 1.2rem; border: 1px dashed var(--walnut); cursor: pointer; font-size: .95rem; }
+.file-btn input { position: absolute; inset: 0; opacity: 0; cursor: pointer; width: 100%; }
+.thumbs { display: flex; gap: .5rem; flex-wrap: wrap; margin-top: .7rem; }
+.thumbs img { width: 76px; height: 76px; object-fit: cover; border: 1px solid #bfb4a6; padding: 3px; background: #fff; }
+.status { display: block; margin-top: .4rem; font-size: .9rem; color: var(--muted); }
+
+.brief { background: var(--linen); color: var(--espresso); padding: 2rem 2rem 2.2rem; position: relative; border-top: 2px dashed #b3a796; }
+.brief::before, .brief::after { content: ""; position: absolute; top: -11px; width: 22px; height: 22px; border-radius: 50%; background: var(--linen-2); border: 1px solid #cfc5b8; }
+.brief::before { left: -12px; } .brief::after { right: -12px; }
+.brief-inner { border: 1px solid #cfc5b8; background: #fffdfa; padding: 1.5rem 1.6rem; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .4rem 2.4rem; align-items: start; }
+.brief h3 { font-family: var(--didone); font-weight: 400; font-size: 1.9rem; margin: 0 0 .2rem; grid-column: 1; }
+.brief .sub { font-family: var(--geo); font-weight: 300; letter-spacing: .18em; text-transform: uppercase; font-size: .74rem; color: var(--clay-deep); margin: 0 0 .6rem; grid-column: 1; }
+.brief dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: .45rem .9rem; font-size: .96rem; grid-column: 1; align-content: start; }
+.brief dt { font-family: var(--geo); font-weight: 300; letter-spacing: .14em; text-transform: uppercase; font-size: .76rem; color: var(--muted); padding-top: .2rem; }
+.brief dd { margin: 0; overflow-wrap: anywhere; }
+.brief .photos { display: flex; gap: .4rem; flex-wrap: wrap; }
+.brief .photos img { width: 58px; height: 58px; object-fit: cover; border: 1px solid #bfb4a6; padding: 2px; background: #fff; }
+.brief .msg { white-space: pre-wrap; font-family: var(--sans); font-size: .92rem; line-height: 1.55; color: var(--walnut); background: var(--linen); border: 1px solid #e0d8cc; padding: .9rem 1rem; margin: 0 0 .9rem; grid-column: 2; grid-row: 1 / span 3; }
+.brief .btn { border-color: var(--espresso); color: var(--espresso); grid-column: 2; justify-self: start; }
+.brief .btn:hover { background: var(--linen-2); }
+.brief .copy-note { grid-column: 2; font-size: .9rem; color: var(--clay-deep); }
+@media (max-width: 860px) {
+  .brief-inner { grid-template-columns: 1fr; }
+  .brief .msg, .brief .btn, .brief .copy-note { grid-column: 1; grid-row: auto; }
+}
+
+footer { background: var(--espresso); color: #cdbfb2; padding: 2.4rem 0; text-align: center; }
+footer .fw { font-family: var(--didone); font-size: 2.2rem; color: #f1ebe3; line-height: 1; }
+footer p { margin: .5rem 0 0; font-size: .9rem; }
+
+@media (max-width: 980px) {
+  .cover-grid { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: 2.2rem; }
+  .cover-copy { grid-column: 1 / -1; }
+  .cover-side { justify-content: flex-start; }
+  .plate { max-width: 520px; }
+  .services-head, .area-grid { grid-template-columns: 1fr; }
+  .sheet { grid-template-columns: 1fr; }
+  .svc { grid-template-columns: 60px 1fr; }
+  .svc p { grid-column: 2; }
+  .svc .go { grid-column: 2; justify-self: start; }
+  .approach-grid { grid-template-columns: 1fr; gap: 1rem; }
+}
+@media (max-width: 640px) {
+  .mast-top { justify-content: center; text-align: center; flex-wrap: wrap; }
+  .mast-nav { gap: 0 1.1rem; }
+  .swatches { grid-template-columns: repeat(3, 1fr); }
+  .two { grid-template-columns: 1fr; }
+  .sheet-form { padding: 1.4rem 1.1rem 1.6rem; }
+  .brief { padding: 1.4rem 1rem; }
+  .cover { padding-top: 1.8rem; }
+  .cover-grid { grid-template-columns: 1fr; }
+  .cover-side { border-left: 0; border-top: 1px solid #cfc5b8; padding: 1.2rem 0 0; }
+  .tape.tl { left: -8px; }
+  .tape.br { right: -8px; }
+}
+</style>
 </head>
 <body>
-  <div class="notice-bar">
-    Unofficial concept website built for Albizu Remodeling &amp; Handyman Services (Hutto, TX). Preview mode only; no data is sent.
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept">Unofficial concept website for Albizu Remodeling &amp; Handyman Services, Hutto, TX. Preview mode only, nothing is sent.</div>
+
+<header class="mast">
+  <div class="wrap">
+    <div class="mast-top"><span>Hutto, Texas</span><span>Independent contractors</span><span>Open daily 8 AM - 8 PM</span></div>
+    <a class="wordmark" href="#top">Albizu<small>Remodeling &amp; Handyman Services</small></a>
+    <nav class="mast-nav" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#approach">Our Approach</a>
+      <a href="#planner">Estimate Planner</a>
+      <a href="#area">Service Area</a>
+    </nav>
   </div>
+</header>
 
-  <header class="studio-nav">
-    <div class="wrap studio-nav-inner">
-      <a class="studio-brand" href="#top">
-        <strong>Albizu Remodeling &amp; Handyman</strong>
-        <span>Hutto, TX | Independent Contractors</span>
-      </a>
-      <nav class="nav-menu" aria-label="Primary navigation">
-        <a href="#services">Services</a>
-        <a href="#story">Our Approach</a>
-        <a class="nav-primary" href="#estimate">Photo Estimate</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="top">
-    <section class="hero">
-      <div class="wrap hero-split">
-        <div>
-          <div class="meta-pills">
-            <span class="pill accent">Nextdoor 2025 Winner</span>
-            <span class="pill">Open Daily 8 AM - 8 PM</span>
-          </div>
-          <h1>Neat Interior Remodeling &amp; Handyman Work Across Hutto</h1>
-          <p class="hero-text">
-            Independent contractors offering direct owner-to-customer service for minor and major jobs. Focused on neat work, punctuality, and fair prices by dealing directly with the team doing the work.
-          </p>
-          <div class="hero-ctas">
-            <a class="btn btn-dark" href="#estimate">Build a Free Photo Estimate</a>
-            <a class="btn btn-light" href="#services">Explore 5 Core Services</a>
-          </div>
-          <div class="hours-strip">
-            <div>
-              <strong>Published Hours</strong>
-              Monday - Sunday, 8:00 AM - 8:00 PM
-            </div>
-            <div>
-              <strong>Direct Contact</strong>
-              Nextdoor DM or vazquezthaliacanaldenegocio@gmail.com
-            </div>
-          </div>
-        </div>
-
-        <figure class="photo-column" style="margin:0;">
-          <div class="photo-frame">
-            <img
-              src="./assets/project-photo.jpeg"
-              alt="Freshly installed tile floor and wood flooring transition strip with painter's tape by Albizu Remodeling and Handyman Services"
-              width="1200"
-              height="1600"
-              fetchpriority="high"
-            >
-          </div>
-          <figcaption class="photo-caption">
-            <span>Real Flooring &amp; Tile Finish Photo</span>
-            <span>Public Nextdoor Post (Aug 20, 2026)</span>
-          </figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <div class="area-ribbon" aria-label="Service areas">
-      <div class="wrap area-ribbon-inner">
-        <strong>Based in Hutto, TX and serving surrounding Central Texas communities:</strong>
-        <div class="city-list">
-          <span class="city-tag">Hutto</span>
-          <span class="city-tag">Round Rock</span>
-          <span class="city-tag">Pflugerville</span>
-          <span class="city-tag">Georgetown</span>
-          <span class="city-tag">Austin</span>
-        </div>
+<main id="main">
+<section class="cover" id="top">
+  <div class="wrap cover-grid">
+    <div class="cover-copy">
+      <p class="cover-kicker">Remodeling and handyman work in Hutto</p>
+      <h1>Neat work, <em>on time</em>, done directly with us.</h1>
+      <p class="cover-lead">Albizu Remodeling &amp; Handyman Services is a team of independent contractors in Hutto handling home remodeling, painting, flooring, handyman tasks and general maintenance, for minor and major jobs.</p>
+      <div class="cta-row">
+        <a class="btn btn-solid" href="#planner">Plan a Photo Estimate</a>
+        <a class="btn btn-line" href="#services">View Services</a>
       </div>
     </div>
-
-    <section class="disciplines" id="services">
-      <div class="wrap">
-        <p class="section-kicker">Verified Capabilities</p>
-        <h2>Minor Fixes &amp; Major Home Updates</h2>
-        <div class="discipline-grid">
-          <article class="discipline-card">
-            <h3>Home Remodeling</h3>
-            <p>Minor and major residential remodeling handled directly with independent contractors.</p>
-          </article>
-          <article class="discipline-card">
-            <h3>Flooring</h3>
-            <p>Tile, wood-look plank installs, and clean room-to-room transition work.</p>
-          </article>
-          <article class="discipline-card">
-            <h3>Painting</h3>
-            <p>Neat interior and exterior painting with clean lines and tidy job sites.</p>
-          </article>
-          <article class="discipline-card">
-            <h3>Handyman Tasks</h3>
-            <p>Practical household repairs, hardware, trim, and punch-list completion.</p>
-          </article>
-          <article class="discipline-card">
-            <h3>Home Maintenance</h3>
-            <p>General upkeep that keeps rooms, finishes, and fixtures in solid shape.</p>
-          </article>
-        </div>
+    <figure class="plate">
+      <div class="plate-frame">
+        <span class="tape tl" aria-hidden="true"></span>
+        <img src="./assets/project-photo.jpeg" alt="Newly laid light gray tile floor meeting a wood-look floor at a transition strip held with painter's tape, from an Albizu project post" width="1200" height="1600" fetchpriority="high">
+        <span class="tape br" aria-hidden="true"></span>
       </div>
-    </section>
+      <figcaption><span>Tile and floor transition</span><span>Albizu project photo</span></figcaption>
+    </figure>
+    <aside class="cover-side">
+      <p class="side-label">At a glance</p>
+      <ul class="trust-line">
+        <li>Nextdoor 2025 Winner</li>
+        <li>Direct owner-to-customer service</li>
+        <li>Focused on neat work and punctuality</li>
+        <li>Open daily, 8 AM - 8 PM</li>
+      </ul>
+      <p class="side-cities">Hutto, Austin, Georgetown, Round Rock, Pflugerville</p>
+    </aside>
+  </div>
+</section>
 
-    <section class="statement-band" id="story">
-      <div class="wrap">
-        <div class="statement-box">
-          <p class="section-kicker">From Their Public Nextdoor Story</p>
-          <blockquote>
-            "For a FREE estimate, message us on Nextdoor with photos and details! Albizu Remodeling &amp; Handyman Services. Independent contractors offering premium home remodeling, handyman tasks, painting, flooring, and maintenance for minor/major jobs."
-          </blockquote>
-          <div class="statement-meta">
-            Albizu Remodeling &amp; Handyman Services | Public Nextdoor Profile (Hutto, TX)
-          </div>
-        </div>
+<section class="approach" id="approach">
+  <div class="wrap approach-grid">
+    <div class="side">From their Nextdoor story</div>
+    <div>
+      <blockquote>"We guarantee excellent work and fair prices <em>by dealing directly with us.</em> Focused on neat work and punctuality."</blockquote>
+      <cite>Albizu Remodeling &amp; Handyman Services, public Nextdoor profile</cite>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="services-head">
+      <div>
+        <p class="sec-kicker">Services</p>
+        <h2>From a punch list to a full remodel</h2>
       </div>
-    </section>
+      <p>Services as listed in the Albizu Nextdoor story. Tap any service to start an estimate plan with it selected.</p>
+    </div>
+    <div class="index">
+      <article class="svc"><span class="n sw-remodel" aria-hidden="true"></span><h3>Home Remodeling</h3><p>Minor and major remodeling jobs, handled directly with the contractors doing the work.</p><a class="go" href="#planner" data-pick="Remodeling">Plan this</a></article>
+      <article class="svc"><span class="n sw-paint" aria-hidden="true"></span><h3>Painting</h3><p>Interior and exterior painting with attention to neat work and tidy job sites.</p><a class="go" href="#planner" data-pick="Painting">Plan this</a></article>
+      <article class="svc"><span class="n sw-floor" aria-hidden="true"></span><h3>Flooring</h3><p>Floor installs and clean transitions between rooms, like the tile and wood-look floor in the project photo.</p><a class="go" href="#planner" data-pick="Flooring">Plan this</a></article>
+      <article class="svc"><span class="n sw-handy" aria-hidden="true"></span><h3>Handyman Tasks</h3><p>Everyday household repairs, hardware, trim and punch-list items.</p><a class="go" href="#planner" data-pick="Handyman">Plan this</a></article>
+      <article class="svc"><span class="n sw-maint" aria-hidden="true"></span><h3>Home Maintenance</h3><p>General upkeep that keeps finishes, rooms and fixtures in good shape.</p><a class="go" href="#planner" data-pick="Maintenance">Plan this</a></article>
+    </div>
+  </div>
+</section>
 
-    <section class="intake-section" id="estimate">
-      <div class="wrap">
-        <p class="section-kicker">Signature Estimate Intake</p>
-        <h2>Photo Project Estimate Intake</h2>
-        <p>Built around Albizu's direct request for photos and project details. Organize your room scope, city, and photo notes in one spot.</p>
-
-        <div class="intake-grid">
-          <form class="intake-form" id="albForm" novalidate>
-            <div class="preview-callout">
-              <strong>Preview mode only:</strong> This unofficial concept intake prepares a local estimate summary in your browser. Nothing is sent anywhere.
+<section class="planner" id="planner">
+  <div class="wrap">
+    <div class="planner-head">
+      <p class="sec-kicker">Photo estimate planner</p>
+      <h2>Message us with photos and details</h2>
+      <p>Albizu asks homeowners to send photos and details for a free estimate. This planner gathers the service, the rooms, your city and your photos into one neat estimate brief.</p>
+    </div>
+    <div class="sheet">
+      <div class="sheet-form">
+        <div class="sheet-title"><h3>Project details</h3><span>Estimate planner</span></div>
+        <p class="preview-note"><strong>Preview mode:</strong> this unofficial concept builds your brief in your browser only. Nothing is sent, uploaded or stored.</p>
+        <form id="alForm" novalidate>
+          <fieldset class="block">
+            <legend>Services, pick any</legend>
+            <div class="swatches" id="alSvc">
+              <button type="button" class="swatch sw-remodel" data-val="Remodeling" aria-pressed="true"><span class="chip" aria-hidden="true"></span>Remodeling</button>
+              <button type="button" class="swatch sw-paint" data-val="Painting" aria-pressed="false"><span class="chip" aria-hidden="true"></span>Painting</button>
+              <button type="button" class="swatch sw-floor" data-val="Flooring" aria-pressed="false"><span class="chip" aria-hidden="true"></span>Flooring</button>
+              <button type="button" class="swatch sw-handy" data-val="Handyman" aria-pressed="false"><span class="chip" aria-hidden="true"></span>Handyman</button>
+              <button type="button" class="swatch sw-maint" data-val="Maintenance" aria-pressed="false"><span class="chip" aria-hidden="true"></span>Maintenance</button>
             </div>
-
-            <div class="group">
-              <span class="group-label">1. Service Category</span>
-              <div class="cat-row" id="albCats">
-                <button type="button" class="cat-btn" data-cat="Remodeling" aria-pressed="true">Remodeling</button>
-                <button type="button" class="cat-btn" data-cat="Flooring" aria-pressed="false">Flooring</button>
-                <button type="button" class="cat-btn" data-cat="Painting" aria-pressed="false">Painting</button>
-                <button type="button" class="cat-btn" data-cat="Handyman" aria-pressed="false">Handyman</button>
-                <button type="button" class="cat-btn" data-cat="Maintenance" aria-pressed="false">Maintenance</button>
-              </div>
+          </fieldset>
+          <fieldset class="block">
+            <legend>Rooms or areas, pick any</legend>
+            <div class="rooms" id="alRooms">
+              <button type="button" class="pill" data-val="Kitchen" aria-pressed="false">Kitchen</button>
+              <button type="button" class="pill" data-val="Bathroom" aria-pressed="true">Bathroom</button>
+              <button type="button" class="pill" data-val="Living area" aria-pressed="false">Living area</button>
+              <button type="button" class="pill" data-val="Bedroom" aria-pressed="false">Bedroom</button>
+              <button type="button" class="pill" data-val="Exterior" aria-pressed="false">Exterior</button>
+              <button type="button" class="pill" data-val="Whole home" aria-pressed="false">Whole home</button>
             </div>
-
-            <div class="group">
-              <label class="group-label" for="albCity">2. City</label>
-              <select class="ctrl" id="albCity">
-                <option value="Hutto, TX">Hutto, TX</option>
-                <option value="Round Rock, TX">Round Rock, TX</option>
-                <option value="Pflugerville, TX">Pflugerville, TX</option>
-                <option value="Georgetown, TX">Georgetown, TX</option>
-                <option value="Austin, TX">Austin, TX</option>
-                <option value="Surrounding Central TX area">Surrounding Central TX area</option>
+          </fieldset>
+          <div class="block two">
+            <div>
+              <label class="lbl" for="alCity">City</label>
+              <select id="alCity">
+                <option>Hutto, TX</option>
+                <option>Round Rock, TX</option>
+                <option>Pflugerville, TX</option>
+                <option>Georgetown, TX</option>
+                <option>Austin, TX</option>
+                <option>Surrounding area</option>
               </select>
             </div>
-
-            <div class="group">
-              <label class="group-label" for="albScope">3. Room &amp; Project Scope</label>
-              <textarea class="ctrl-area" id="albScope" placeholder="Example: Primary bathroom tile transition and hallway painting, minor remodel."></textarea>
+            <div>
+              <label class="lbl" for="alSize">Job size</label>
+              <select id="alSize">
+                <option>Minor job</option>
+                <option>Major job</option>
+                <option>Not sure yet</option>
+              </select>
             </div>
-
-            <div class="group">
-              <label class="group-label" for="albPhoto">4. Project Photo (Local Browser Preview Only)</label>
-              <div class="upload-zone">
-                <input id="albPhoto" type="file" accept="image/*">
-                <div class="upload-note" id="albPhotoNote">No photo selected yet (optional in preview mode).</div>
-              </div>
-            </div>
-
-            <button type="submit" class="btn btn-dark" style="width:100%;">Update Estimate Preview</button>
-          </form>
-
-          <aside class="brief-preview" aria-live="polite">
-            <h3>Live Estimate Brief</h3>
-            <p>Formatted for Nextdoor message or direct email (preview mode only).</p>
-            <div class="brief-output" id="albOutput"></div>
-            <button type="button" class="btn btn-light" id="albCopy" style="width:100%;background:#ffffff;border-color:#ffffff;">Copy Estimate Brief</button>
-            <div class="status-line" id="albStatus"></div>
-          </aside>
+          </div>
+          <div class="block">
+            <label class="lbl" for="alScope">Describe the project</label>
+            <textarea id="alScope" placeholder="Example: Replace the bathroom floor tile and repaint the hallway."></textarea>
+          </div>
+          <div class="block">
+            <span class="lbl" id="alPhotoLbl">Photos of the space</span>
+            <label class="file-btn">Add photos<input type="file" id="alPhoto" accept="image/*" multiple aria-labelledby="alPhotoLbl"></label>
+            <div class="thumbs" id="alThumbs"></div>
+            <span class="status" id="alStatus">No photos added yet. Optional in preview mode.</span>
+          </div>
+        </form>
+      </div>
+      <aside class="brief" aria-live="polite">
+        <div class="brief-inner">
+          <h3>Estimate Brief</h3>
+          <p class="sub">Live preview for Albizu</p>
+          <dl>
+            <dt>Services</dt><dd id="bSvc"></dd>
+            <dt>Rooms</dt><dd id="bRooms"></dd>
+            <dt>City</dt><dd id="bCity"></dd>
+            <dt>Size</dt><dd id="bSize"></dd>
+            <dt>Details</dt><dd id="bScope"></dd>
+            <dt>Photos</dt><dd><div class="photos" id="bPhotos"></div><span id="bPhotoText"></span></dd>
+          </dl>
+          <pre class="msg" id="alMsg"></pre>
+          <button type="button" class="btn" id="alCopy">Copy Estimate Brief</button>
+          <span class="copy-note" id="alCopyNote"></span>
         </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap footer-grid">
-      <div>
-        <strong>Albizu Remodeling &amp; Handyman Services</strong> | Hutto, TX | Mon-Sun 8:00 AM - 8:00 PM
-      </div>
-      <div>
-        Email: <a href="mailto:vazquezthaliacanaldenegocio@gmail.com">vazquezthaliacanaldenegocio@gmail.com</a> |
-        <a href="https://nextdoor.com/pages/albizu-remodeling-handyman-services/" target="_blank" rel="noopener noreferrer">Nextdoor Profile</a>
-      </div>
-      <div style="width:100%;font-size:0.8rem;">
-        Unofficial concept site built in preview mode. No personal data is collected or transmitted.
-      </div>
+      </aside>
     </div>
-  </footer>
+  </div>
+</section>
 
-  <script>
-    (function () {
-      var catBtns = Array.prototype.slice.call(document.querySelectorAll('#albCats .cat-btn'));
-      var cityEl = document.getElementById('albCity');
-      var scopeEl = document.getElementById('albScope');
-      var photoEl = document.getElementById('albPhoto');
-      var photoNote = document.getElementById('albPhotoNote');
-      var outputEl = document.getElementById('albOutput');
-      var statusEl = document.getElementById('albStatus');
-      var form = document.getElementById('albForm');
-      var copyBtn = document.getElementById('albCopy');
-      var photoLabel = 'Ready to attach in Nextdoor DM or email';
+<section class="area" id="area">
+  <div class="wrap area-grid">
+    <div>
+      <p class="sec-kicker">Service area</p>
+      <h2>Based in Hutto, working nearby</h2>
+      <ul class="cities">
+        <li class="home">Hutto</li><li>Austin</li><li>Georgetown</li><li>Round Rock</li><li>Pflugerville</li>
+      </ul>
+      <p style="color:var(--muted)">Plus surrounding areas, as listed on the Albizu Nextdoor profile.</p>
+    </div>
+    <div class="hours-card">
+      <h3>Hours and contact</h3>
+      <p><strong>Monday to Sunday:</strong> 8:00 AM - 8:00 PM</p>
+      <p><strong>Email:</strong> <a href="mailto:vazquezthaliacanaldenegocio@gmail.com">vazquezthaliacanaldenegocio@gmail.com</a></p>
+      <p><strong>Nextdoor:</strong> <a href="https://nextdoor.com/pages/albizu-remodeling-handyman-services/" target="_blank" rel="noopener noreferrer">Albizu on Nextdoor</a></p>
+    </div>
+  </div>
+</section>
+</main>
 
-      function getCats() {
-        var picked = catBtns
-          .filter(function (b) { return b.getAttribute('aria-pressed') === 'true'; })
-          .map(function (b) { return b.getAttribute('data-cat'); });
-        return picked.length ? picked.join(', ') : 'General remodeling or handyman estimate';
-      }
+<footer>
+  <div class="wrap">
+    <div class="fw">Albizu</div>
+    <p>Remodeling &amp; Handyman Services | Hutto, TX</p>
+    <p>Unofficial concept site in preview mode. No data is sent or stored.</p>
+  </div>
+</footer>
 
-      function render() {
-        outputEl.textContent = [
-          'Hello Albizu Remodeling & Handyman Services,',
-          'I would like to request a free estimate:',
-          '',
-          'Service Category: ' + getCats(),
-          'City: ' + cityEl.value,
-          'Room / Scope: ' + (scopeEl.value.trim() || 'Will share room details and dimensions.'),
-          'Photo Attachment: ' + photoLabel,
-          '',
-          '[Preview Mode Only - Not Sent]'
-        ].join('\n');
-      }
+<script>
+(function () {
+  var svc = document.getElementById('alSvc');
+  var rooms = document.getElementById('alRooms');
+  var city = document.getElementById('alCity');
+  var size = document.getElementById('alSize');
+  var scope = document.getElementById('alScope');
+  var photo = document.getElementById('alPhoto');
+  var thumbs = document.getElementById('alThumbs');
+  var bPhotos = document.getElementById('bPhotos');
+  var status = document.getElementById('alStatus');
+  var photoCount = 0;
+  var urls = [];
 
-      catBtns.forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          var next = btn.getAttribute('aria-pressed') !== 'true';
-          btn.setAttribute('aria-pressed', String(next));
-          render();
-        });
-      });
+  function toggle(e) {
+    var b = e.target.closest('button[aria-pressed]');
+    if (!b) return;
+    b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
+    render();
+  }
+  svc.addEventListener('click', toggle);
+  rooms.addEventListener('click', toggle);
+  [city, size, scope].forEach(function (el) { el.addEventListener('input', render); el.addEventListener('change', render); });
+  document.getElementById('alForm').addEventListener('submit', function (e) { e.preventDefault(); render(); });
 
-      cityEl.addEventListener('change', render);
-      scopeEl.addEventListener('input', render);
-
-      photoEl.addEventListener('change', function () {
-        if (photoEl.files && photoEl.files[0]) {
-          photoLabel = photoEl.files[0].name + ' (local preview only)';
-          photoNote.textContent = 'Selected locally: ' + photoEl.files[0].name;
-        } else {
-          photoLabel = 'Ready to attach in Nextdoor DM or email';
-          photoNote.textContent = 'No photo selected yet (optional in preview mode).';
-        }
-        render();
-      });
-
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        render();
-        statusEl.textContent = 'Preview updated locally. No data was sent.';
-      });
-
-      copyBtn.addEventListener('click', function () {
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(outputEl.textContent).then(function () {
-            statusEl.textContent = 'Estimate brief copied to clipboard.';
-          }, function () {
-            statusEl.textContent = 'Estimate brief ready above.';
-          });
-        } else {
-          statusEl.textContent = 'Estimate brief ready above.';
-        }
-      });
-
+  document.querySelectorAll('a[data-pick]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      var v = a.getAttribute('data-pick');
+      svc.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-val') === v ? 'true' : 'false'); });
       render();
-    })();
-  </script>
+    });
+  });
+
+  photo.addEventListener('change', function () {
+    thumbs.innerHTML = ''; bPhotos.innerHTML = '';
+    var files = Array.prototype.slice.call(photo.files || []).filter(function (f) { return /^image\//.test(f.type); });
+    photoCount = files.length;
+    files.slice(0, 6).forEach(function (f) {
+      var rd = new FileReader();
+      rd.onload = function () {
+        [thumbs, bPhotos].forEach(function (box) {
+          var img = document.createElement('img');
+          img.src = rd.result; img.alt = 'Local preview of ' + f.name;
+          img.width = 76; img.height = 76;
+          box.appendChild(img);
+        });
+      };
+      rd.readAsDataURL(f);
+    });
+    status.textContent = photoCount ? photoCount + (photoCount === 1 ? ' photo' : ' photos') + ' added (stays on this device).' : 'No photos added yet. Optional in preview mode.';
+    render();
+  });
+
+  function list(box) {
+    return Array.prototype.map.call(box.querySelectorAll('[aria-pressed="true"]'), function (b) { return b.getAttribute('data-val'); });
+  }
+  function render() {
+    var s = list(svc), r = list(rooms);
+    var sT = s.length ? s.join(', ') : 'None picked yet';
+    var rT = r.length ? r.join(', ') : 'Not picked yet';
+    var sc = scope.value.trim() || 'None added yet';
+    var ph = photoCount ? photoCount + (photoCount === 1 ? ' photo' : ' photos') + ' attached' : 'Will send photos';
+    document.getElementById('bSvc').textContent = sT;
+    document.getElementById('bRooms').textContent = rT;
+    document.getElementById('bCity').textContent = city.value;
+    document.getElementById('bSize').textContent = size.value;
+    document.getElementById('bScope').textContent = sc;
+    document.getElementById('bPhotoText').textContent = photoCount ? '' : 'Will send photos';
+    document.getElementById('alMsg').textContent = [
+      'Hello Albizu, I would like a free estimate.',
+      'Services: ' + sT,
+      'Rooms: ' + rT,
+      'City: ' + city.value,
+      'Job size: ' + size.value,
+      'Details: ' + sc,
+      'Photos: ' + ph
+    ].join('\n');
+  }
+  render();
+
+  document.getElementById('alCopy').addEventListener('click', function () {
+    var note = document.getElementById('alCopyNote');
+    var text = document.getElementById('alMsg').textContent;
+    function ok() { note.textContent = 'Copied. Preview mode, nothing was sent.'; }
+    function fallback() {
+      var t = document.createElement('textarea'); t.value = text; document.body.appendChild(t); t.select();
+      try { document.execCommand('copy'); ok(); } catch (e) { note.textContent = 'Select the brief text to copy it.'; }
+      document.body.removeChild(t);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) { navigator.clipboard.writeText(text).then(ok, fallback); } else { fallback(); }
+  });
+})();
+</script>
 </body>
 </html>
