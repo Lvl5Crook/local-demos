@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b2d42'/%3E%3C/svg%3E">
+  <title>Lost Pines Land and Brush Services LLC | Elgin, TX</title>
+  <meta name="description" content="Unofficial concept site for Lost Pines Land and Brush Services LLC in Elgin, TX. Owner-operated brush clearing, fence-line clearing, debris removal, and yard cleanup.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Lost Pines Land and Brush Services LLC",
+    "email": "lostpineslb@outlook.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "17204 Farmhouse Lane",
+      "addressLocality": "Elgin",
+      "addressRegion": "TX",
+      "postalCode": "78621",
+      "addressCountry": "US"
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Elgin, TX" },
+      { "@type": "AdministrativeArea", "name": "Central Texas" }
+    ]
+  }
+  </script>
+  <style>
+    @font-face { font-family: 'Oswald'; src: url('./assets/fonts/oswald-600.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Oswald'; src: url('./assets/fonts/oswald-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Work Sans'; src: url('./assets/fonts/work-sans-400-normal-latin.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Work Sans'; src: url('./assets/fonts/work-sans-500-normal-latin.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Work Sans'; src: url('./assets/fonts/work-sans-600-normal-latin.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Work Sans'; src: url('./assets/fonts/work-sans-700-normal-latin.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'IBM Plex Mono'; src: url('./assets/fonts/plex-mono-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'IBM Plex Mono'; src: url('./assets/fonts/plex-mono-500.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+
+    :root {
+      --bg-dark: #101512;
+      --bg-pine: #192b20;
+      --bg-parchment: #f4efe6;
+      --bg-card: #fbf8f3;
+      --ink-dark: #151a16;
+      --ink-muted: #4c564e;
+      --ink-light: #f4efe6;
+      --ink-light-muted: #c2c9bf;
+      --ochre: #d88f28;
+      --ochre-hover: #c07a19;
+      --line-dark: rgba(244, 239, 230, 0.14);
+      --line-light: #d7cfc1;
+      --font-display: 'Oswald', system-ui, sans-serif;
+      --font-body: 'Work Sans', system-ui, sans-serif;
+      --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      background: var(--bg-parchment);
+      color: var(--ink-dark);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--ochre);
+      outline-offset: 2px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+
+    .container {
+      width: min(1140px, 100% - 2rem);
+      margin-inline: auto;
+    }
+
+    .concept-bar {
+      background: #1b221d;
+      color: #dfd8cb;
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      padding: 0.55rem 1rem;
+      text-align: center;
+      border-bottom: 1px solid var(--line-dark);
+    }
+
+    header.site-header {
+      background: var(--bg-dark);
+      border-bottom: 1px solid var(--line-dark);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.75rem 0;
+      flex-wrap: wrap;
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: var(--ink-light);
+      min-height: 44px;
+    }
+
+    .brand-title {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      line-height: 1.1;
+    }
+
+    .brand-sub {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--ochre);
+      letter-spacing: 0.06em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: var(--ink-light-muted);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.92rem;
+      padding: 0.6rem 0.85rem;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      border-radius: 4px;
+      transition: color 0.18s ease, background-color 0.18s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--ink-light);
+      background: rgba(255, 255, 255, 0.07);
+    }
+
+    .nav-links a.nav-cta {
+      background: var(--ochre);
+      color: #111512;
+      font-weight: 700;
+    }
+
+    .nav-links a.nav-cta:hover {
+      background: var(--ochre-hover);
+      color: #111512;
+    }
+
+    /* HERO */
+    .hero {
+      background: radial-gradient(circle at 80% 25%, #1d3525 0%, var(--bg-dark) 62%);
+      color: var(--ink-light);
+      padding: 3rem 0 3.75rem;
+      border-bottom: 4px solid var(--ochre);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .field-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 0.35rem 0.7rem;
+      border-radius: 3px;
+      background: rgba(216, 143, 40, 0.16);
+      color: #f3c173;
+      border: 1px solid rgba(216, 143, 40, 0.4);
+    }
+
+    .field-badge.pine {
+      background: rgba(255, 255, 255, 0.07);
+      color: var(--ink-light);
+      border-color: var(--line-dark);
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.35rem, 5vw, 3.85rem);
+      line-height: 1.03;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+      margin: 0 0 1.1rem;
+      color: var(--ink-light);
+    }
+
+    .hero-lead {
+      font-size: 1.08rem;
+      color: var(--ink-light-muted);
+      max-width: 56ch;
+      margin: 0 0 1.75rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+    }
+
+    .btn-primary, .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0.75rem 1.35rem;
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 0.98rem;
+      text-decoration: none;
+      border-radius: 4px;
+      border: 2px solid transparent;
+      cursor: pointer;
+      transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+    }
+
+    .btn-primary {
+      background: var(--ochre);
+      color: #111512;
+    }
+
+    .btn-primary:hover {
+      background: var(--ochre-hover);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--ink-light);
+      border-color: rgba(244, 239, 230, 0.35);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--ochre);
+      color: #f3c173;
+    }
+
+    .emblem-frame {
+      background: #060706;
+      border: 1px solid rgba(216, 143, 40, 0.4);
+      border-radius: 10px;
+      padding: 1rem;
+      box-shadow: 0 22px 48px rgba(0, 0, 0, 0.45);
+    }
+
+    .emblem-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+    }
+
+    .emblem-caption {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--ink-light-muted);
+      margin: 0.75rem 0 0;
+      display: flex;
+      justify-content: space-between;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    /* OWNER STORY BAND */
+    .story-section {
+      padding: 3.75rem 0;
+      border-bottom: 1px solid var(--line-light);
+    }
+
+    .story-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--bg-pine);
+      margin: 0 0 0.6rem;
+      font-weight: 500;
+    }
+
+    h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
+      line-height: 1.08;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      margin: 0 0 1rem;
+      color: var(--ink-dark);
+    }
+
+    .quote-card {
+      background: var(--bg-card);
+      border: 1px solid var(--line-light);
+      border-left: 5px solid var(--bg-pine);
+      border-radius: 6px;
+      padding: 1.6rem 1.75rem;
+    }
+
+    .quote-card blockquote {
+      margin: 0 0 1rem;
+      font-size: 1.05rem;
+      color: var(--ink-dark);
+      line-height: 1.68;
+    }
+
+    .quote-meta {
+      font-family: var(--font-mono);
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+    }
+
+    /* FIELD LEDGER SERVICES */
+    .services-section {
+      padding: 3.75rem 0;
+      background: #ece5d8;
+      border-bottom: 1px solid var(--line-light);
+    }
+
+    .ledger-list {
+      margin: 1.75rem 0 0;
+      padding: 0;
+      list-style: none;
+      border-top: 2px solid var(--ink-dark);
+    }
+
+    .ledger-item {
+      display: grid;
+      grid-template-columns: 240px 1fr auto;
+      gap: 1.25rem;
+      align-items: center;
+      padding: 1.15rem 0;
+      border-bottom: 1px solid var(--line-light);
+    }
+
+    .ledger-name {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      color: var(--ink-dark);
+    }
+
+    .ledger-desc {
+      margin: 0;
+      color: var(--ink-muted);
+      max-width: 60ch;
+      font-size: 0.96rem;
+    }
+
+    .ledger-tag {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      padding: 0.3rem 0.6rem;
+      background: var(--bg-card);
+      border: 1px solid var(--line-light);
+      border-radius: 3px;
+      color: var(--bg-pine);
+      white-space: nowrap;
+    }
+
+    /* INTERACTIVE SIGNATURE FEATURE */
+    .estimator-section {
+      padding: 4rem 0;
+      background: var(--bg-parchment);
+      border-bottom: 1px solid var(--line-light);
+    }
+
+    .estimator-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 2rem;
+      align-items: start;
+      margin-top: 1.75rem;
+    }
+
+    .form-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--line-light);
+      border-radius: 8px;
+      padding: 1.65rem;
+    }
+
+    .preview-notice {
+      background: #fff6e5;
+      border: 1px solid #e0b469;
+      color: #5c3d0d;
+      padding: 0.75rem 1rem;
+      border-radius: 5px;
+      font-size: 0.88rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .field-group {
+      margin-bottom: 1.25rem;
+    }
+
+    .field-label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.92rem;
+      margin-bottom: 0.55rem;
+      color: var(--ink-dark);
+    }
+
+    .chip-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+    }
+
+    .chip-btn {
+      min-height: 44px;
+      padding: 0.55rem 0.95rem;
+      background: var(--bg-parchment);
+      border: 1px solid #bfb5a3;
+      border-radius: 4px;
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--ink-dark);
+      cursor: pointer;
+      transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+    }
+
+    .chip-btn[aria-pressed="true"] {
+      background: var(--bg-pine);
+      border-color: var(--bg-pine);
+      color: var(--ink-light);
+    }
+
+    .input-control, .textarea-control {
+      width: 100%;
+      min-height: 44px;
+      padding: 0.65rem 0.85rem;
+      border: 1px solid #bfb5a3;
+      border-radius: 4px;
+      font-family: var(--font-body);
+      font-size: 0.96rem;
+      background: #ffffff;
+      color: var(--ink-dark);
+    }
+
+    .textarea-control {
+      min-height: 88px;
+      resize: vertical;
+    }
+
+    .photo-box {
+      border: 2px dashed #bfb5a3;
+      border-radius: 6px;
+      padding: 1rem;
+      background: #f8f4ec;
+    }
+
+    .photo-box input[type="file"] {
+      width: 100%;
+      min-height: 44px;
+      font-size: 0.9rem;
+    }
+
+    .photo-status {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--bg-pine);
+      margin-top: 0.5rem;
+    }
+
+    .preview-card {
+      background: var(--bg-dark);
+      color: var(--ink-light);
+      border-radius: 8px;
+      padding: 1.65rem;
+      border: 1px solid rgba(216, 143, 40, 0.35);
+      position: sticky;
+      top: 5.5rem;
+    }
+
+    .preview-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin: 0 0 0.4rem;
+      color: #f3c173;
+    }
+
+    .preview-sub {
+      font-size: 0.86rem;
+      color: var(--ink-light-muted);
+      margin: 0 0 1rem;
+    }
+
+    .message-box {
+      background: #17211b;
+      border: 1px solid var(--line-dark);
+      border-radius: 6px;
+      padding: 1.1rem;
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      line-height: 1.6;
+      white-space: pre-wrap;
+      color: #eef2ec;
+      margin-bottom: 1rem;
+    }
+
+    .preview-feedback {
+      min-height: 1.5rem;
+      font-size: 0.86rem;
+      color: #f3c173;
+      font-weight: 600;
+      margin-top: 0.6rem;
+    }
+
+    /* HOURS & AREA */
+    .info-section {
+      padding: 3.75rem 0;
+      background: #16221a;
+      color: var(--ink-light);
+    }
+
+    .info-section h2 {
+      color: var(--ink-light);
+    }
+
+    .info-section .eyebrow {
+      color: #f3c173;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      margin-top: 1.5rem;
+    }
+
+    .info-box {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--line-dark);
+      border-radius: 8px;
+      padding: 1.5rem;
+    }
+
+    .hours-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+
+    .hours-table td {
+      padding: 0.55rem 0;
+      border-bottom: 1px solid var(--line-dark);
+    }
+
+    .hours-table td:last-child {
+      text-align: right;
+      font-family: var(--font-mono);
+      font-size: 0.84rem;
+    }
+
+    .hours-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .contact-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 0.9rem;
+    }
+
+    .contact-list a {
+      color: #f3c173;
+      font-weight: 600;
+      word-break: break-word;
+    }
+
+    footer {
+      background: var(--bg-dark);
+      color: var(--ink-light-muted);
+      padding: 2rem 0;
+      font-size: 0.86rem;
+      border-top: 1px solid var(--line-dark);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid, .story-grid, .estimator-grid, .info-grid {
+        grid-template-columns: 1fr;
+      }
+      .ledger-item {
+        grid-template-columns: 1fr;
+        gap: 0.45rem;
+      }
+      .ledger-tag {
+        justify-self: start;
+      }
+      .preview-card {
+        position: static;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="concept-bar">
+    Unofficial concept website built for Lost Pines Land and Brush Services LLC. Interactive tools run in preview mode only.
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="#top">
+        <div>
+          <span class="brand-title">Lost Pines Land &amp; Brush</span>
+          <span class="brand-sub">ELGIN, TX | OWNER-OPERATED</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#hours">Hours &amp; Area</a>
+        <a class="nav-cta" href="#photo-estimate">Photo Estimate</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge-row">
+            <span class="field-badge">Nextdoor 2026 Winner</span>
+            <span class="field-badge pine">Elgin, TX &amp; Central Texas</span>
+          </div>
+          <h1>Brush Clearing &amp; Yard Cleanup Built for Elgin Properties</h1>
+          <p class="hero-lead">
+            Solo-operated by Jamal. You deal directly with the owner from quote to final cleanup for overgrown yards, fence lines, brush, junk removal, and small-to-medium tree clearing.
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#photo-estimate">Build a Photo Estimate</a>
+            <a class="btn-secondary" href="#services">See All 7 Services</a>
+          </div>
+        </div>
+        <div class="emblem-frame">
+          <img
+            src="./assets/lost-pines-emblem.jpeg"
+            alt="Lost Pines Land and Brush Services LLC emblem featuring pine trees, Texas silhouette, tracked skid-steer mulcher, and mower"
+            width="1920"
+            height="1280"
+            fetchpriority="high"
+          >
+          <p class="emblem-caption">
+            <span>Official Nextdoor Business Emblem</span>
+            <span>Elgin, TX 78621</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-section" id="owner">
+      <div class="container story-grid">
+        <div>
+          <p class="eyebrow">Direct With The Owner</p>
+          <h2>One Operator From Quote To Cleanup</h2>
+          <p>
+            No call centers or handoffs between sales reps and crews. Send a photo of the yard, fence line, or debris pile and Jamal reviews the scope directly with you.
+          </p>
+        </div>
+        <div class="quote-card">
+          <blockquote>
+            "Hey neighbors, I'm Jamal, owner of Lost Pines Land and Brush Services LLC here in Elgin. I help local homeowners and property owners with overgrown yard cleanup, brush clearing, fence-line clearing, junk/debris removal, small-to-medium tree removal, and lawn maintenance. If you've got a yard that's gotten ahead of you, brush taking over a fence line, or junk/debris you need gone, text me a photo and I'll take a look"
+          </blockquote>
+          <div class="quote-meta">Jamal, Owner | Public Nextdoor Post (Dec 13, 2026)</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services-section" id="services">
+      <div class="container">
+        <p class="eyebrow">Field Capabilities</p>
+        <h2>What Lost Pines Clears &amp; Maintains</h2>
+        <ul class="ledger-list">
+          <li class="ledger-item">
+            <span class="ledger-name">Overgrown Yard Cleanup</span>
+            <p class="ledger-desc">Reclaim residential yards and rural lots that have grown past routine mowing.</p>
+            <span class="ledger-tag">Cleanup</span>
+          </li>
+          <li class="ledger-item">
+            <span class="ledger-name">Brush Clearing</span>
+            <p class="ledger-desc">Cut back dense undergrowth, saplings, and heavy brush across Elgin and Central Texas properties.</p>
+            <span class="ledger-tag">Land Clearing</span>
+          </li>
+          <li class="ledger-item">
+            <span class="ledger-name">Fence-Line Clearing</span>
+            <p class="ledger-desc">Open up overgrown fence rows so you can inspect, repair, or replace boundary fencing cleanly.</p>
+            <span class="ledger-tag">Perimeter</span>
+          </li>
+          <li class="ledger-item">
+            <span class="ledger-name">Junk &amp; Debris Removal</span>
+            <p class="ledger-desc">Haul out fallen limbs, yard piles, and unwanted property debris.</p>
+            <span class="ledger-tag">Haul-Off</span>
+          </li>
+          <li class="ledger-item">
+            <span class="ledger-name">Small-to-Medium Tree Removal</span>
+            <p class="ledger-desc">Remove small and medium problem trees crowding yards, drives, or fence lines.</p>
+            <span class="ledger-tag">Trees</span>
+          </li>
+          <li class="ledger-item">
+            <span class="ledger-name">Property Maintenance</span>
+            <p class="ledger-desc">Ongoing upkeep for residential acreage and rural Central Texas lots.</p>
+            <span class="ledger-tag">Upkeep</span>
+          </li>
+          <li class="ledger-item">
+            <span class="ledger-name">Lawn Maintenance</span>
+            <p class="ledger-desc">Keep cleared yards neat and manageable after initial brush and cleanup work.</p>
+            <span class="ledger-tag">Lawn</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="estimator-section" id="photo-estimate">
+      <div class="container">
+        <p class="eyebrow">Signature Estimate Tool</p>
+        <h2>Photo-Ready Brush &amp; Debris Estimate Card</h2>
+        <p>
+          Built around Jamal's real request to send a photo for a fast look. Pick your job type, rough area size, and gate access below to build a ready-to-send estimate summary.
+        </p>
+
+        <div class="estimator-grid">
+          <form class="form-panel" id="lpForm" novalidate>
+            <div class="preview-notice">
+              <strong>Preview mode only:</strong> This unofficial concept form builds a live preview of your estimate message locally in your browser. Nothing is sent or submitted anywhere.
+            </div>
+
+            <div class="field-group">
+              <span class="field-label">1. Select Job Type(s)</span>
+              <div class="chip-grid" id="jobTypeChips">
+                <button type="button" class="chip-btn" data-val="Brush clearing" aria-pressed="true">Brush clearing</button>
+                <button type="button" class="chip-btn" data-val="Fence-line clearing" aria-pressed="false">Fence-line clearing</button>
+                <button type="button" class="chip-btn" data-val="Overgrown yard cleanup" aria-pressed="false">Overgrown yard cleanup</button>
+                <button type="button" class="chip-btn" data-val="Junk/debris removal" aria-pressed="false">Junk/debris removal</button>
+                <button type="button" class="chip-btn" data-val="Small-to-medium tree removal" aria-pressed="false">Small-to-medium tree</button>
+                <button type="button" class="chip-btn" data-val="Property &amp; lawn maintenance" aria-pressed="false">Property / lawn</button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="lpArea">2. Approximate Lot or Area Size</label>
+              <select class="input-control" id="lpArea">
+                <option value="Standard residential yard (under 1/4 acre)">Standard residential yard (under 1/4 acre)</option>
+                <option value="Large yard or fence row (1/4 to 1 acre)">Large yard or fence row (1/4 to 1 acre)</option>
+                <option value="Small acreage (1 to 3 acres)">Small acreage (1 to 3 acres)</option>
+                <option value="Larger tract / unsure (photo will show scope)">Larger tract / unsure (photo will show scope)</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="lpAccess">3. Gate Width &amp; Property Access Notes</label>
+              <input class="input-control" id="lpAccess" type="text" placeholder="Example: 10 ft double gate on left side, gravel driveway in Elgin">
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="lpPhoto">4. Attach a Yard or Brush Photo (Local Preview Only)</label>
+              <div class="photo-box">
+                <input id="lpPhoto" type="file" accept="image/*">
+                <div class="photo-status" id="lpPhotoStatus">No photo attached yet (optional in preview mode).</div>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="lpNotes">5. Extra Details</label>
+              <textarea class="textarea-control" id="lpNotes" placeholder="Tell Jamal where the brush or debris sits and your best day for a walkthrough."></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary" style="width:100%;">Update Live Preview Card</button>
+          </form>
+
+          <aside class="preview-card" aria-live="polite">
+            <h3>Live Estimate Preview</h3>
+            <p class="preview-sub">Formatted message summary ready for Nextdoor DM or email (preview mode only).</p>
+            <div class="message-box" id="lpPreviewText"></div>
+            <button type="button" class="btn-secondary" id="lpCopyBtn" style="width:100%;">Copy Preview Text</button>
+            <div class="preview-feedback" id="lpFeedback"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-section" id="hours">
+      <div class="container">
+        <p class="eyebrow">Elgin, TX Base</p>
+        <h2>Published Hours &amp; Direct Contact</h2>
+        <div class="info-grid">
+          <div class="info-box">
+            <h3 style="margin-top:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:0.03em;">Published Schedule</h3>
+            <table class="hours-table">
+              <tr><td>Monday</td><td>7:00 AM - 6:00 PM</td></tr>
+              <tr><td>Tuesday</td><td>Message to confirm</td></tr>
+              <tr><td>Wednesday</td><td>7:00 AM - 6:00 PM</td></tr>
+              <tr><td>Thursday</td><td>7:00 AM - 6:00 PM</td></tr>
+              <tr><td>Friday</td><td>7:00 AM - 6:00 PM</td></tr>
+              <tr><td>Saturday</td><td>7:00 AM - 6:00 PM</td></tr>
+              <tr><td>Sunday</td><td>7:00 AM - 6:00 PM</td></tr>
+            </table>
+          </div>
+          <div class="info-box">
+            <h3 style="margin-top:0;font-family:var(--font-display);text-transform:uppercase;letter-spacing:0.03em;">Service Area &amp; Channels</h3>
+            <ul class="contact-list">
+              <li><strong>Service Area:</strong> Elgin, TX and surrounding Central Texas communities</li>
+              <li><strong>Listed Address:</strong> 17204 Farmhouse Lane, Elgin, TX 78621</li>
+              <li><strong>Public Email:</strong> <a href="mailto:lostpineslb@outlook.com">lostpineslb@outlook.com</a></li>
+              <li><strong>Nextdoor Page:</strong> <a href="https://nextdoor.com/pages/lost-pines-land-and-brush-services-llc-elgin-tx/" target="_blank" rel="noopener noreferrer">Lost Pines Land and Brush Services LLC on Nextdoor</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong>Lost Pines Land and Brush Services LLC</strong> | Elgin, TX
+      </div>
+      <div>
+        Unofficial concept site built for preview purposes only. All forms run in preview mode with zero external submission.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var chips = Array.prototype.slice.call(document.querySelectorAll('#jobTypeChips .chip-btn'));
+      var areaEl = document.getElementById('lpArea');
+      var accessEl = document.getElementById('lpAccess');
+      var photoEl = document.getElementById('lpPhoto');
+      var photoStatus = document.getElementById('lpPhotoStatus');
+      var notesEl = document.getElementById('lpNotes');
+      var previewText = document.getElementById('lpPreviewText');
+      var feedback = document.getElementById('lpFeedback');
+      var form = document.getElementById('lpForm');
+      var copyBtn = document.getElementById('lpCopyBtn');
+      var photoName = 'None attached yet';
+
+      function getSelectedJobs() {
+        var vals = chips
+          .filter(function (c) { return c.getAttribute('aria-pressed') === 'true'; })
+          .map(function (c) { return c.getAttribute('data-val'); });
+        return vals.length ? vals.join(', ') : 'General brush or yard estimate';
+      }
+
+      function renderPreview() {
+        var lines = [
+          'Hi Jamal, I would like a quote from Lost Pines Land and Brush Services LLC:',
+          '',
+          'Job Type: ' + getSelectedJobs(),
+          'Area Size: ' + areaEl.value,
+          'Gate / Access: ' + (accessEl.value.trim() || 'Not specified yet'),
+          'Photo Ready: ' + photoName,
+          'Notes: ' + (notesEl.value.trim() || 'Happy to share more details or walk the property.'),
+          '',
+          '[Preview Mode Only - Not Sent]'
+        ];
+        previewText.textContent = lines.join('\n');
+      }
+
+      chips.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var next = btn.getAttribute('aria-pressed') !== 'true';
+          btn.setAttribute('aria-pressed', String(next));
+          renderPreview();
+        });
+      });
+
+      [areaEl, accessEl, notesEl].forEach(function (el) {
+        el.addEventListener('input', renderPreview);
+        el.addEventListener('change', renderPreview);
+      });
+
+      photoEl.addEventListener('change', function () {
+        if (photoEl.files && photoEl.files[0]) {
+          photoName = photoEl.files[0].name + ' (local preview only)';
+          photoStatus.textContent = 'Attached locally: ' + photoEl.files[0].name;
+        } else {
+          photoName = 'None attached yet';
+          photoStatus.textContent = 'No photo attached yet (optional in preview mode).';
+        }
+        renderPreview();
+      });
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        renderPreview();
+        feedback.textContent = 'Preview updated locally. No data was sent.';
+      });
+
+      copyBtn.addEventListener('click', function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(previewText.textContent).then(function () {
+            feedback.textContent = 'Preview text copied to clipboard.';
+          }, function () {
+            feedback.textContent = 'Preview ready above (select to copy).';
+          });
+        } else {
+          feedback.textContent = 'Preview ready above (select to copy).';
+        }
+      });
+
+      renderPreview();
+    })();
+  </script>
+</body>
+</html>
