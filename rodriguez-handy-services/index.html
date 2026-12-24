@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b2d42'/%3E%3C/svg%3E">
+  <title>Rodriguez Handy Services | Elgin, TX Handyman &amp; Lawn Care</title>
+  <meta name="description" content="Unofficial concept site for Rodriguez Handy Services in Elgin, TX. Father-and-son handyman repairs, drywall, carpentry, lighting, pressure washing, and lawn care.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Rodriguez Handy Services",
+    "email": "rodriguez7518@gmail.com",
+    "areaServed": [
+      { "@type": "City", "name": "Elgin, TX" },
+      { "@type": "AdministrativeArea", "name": "Bastrop County, TX" }
+    ]
+  }
+  </script>
+  <style>
+    @font-face { font-family: 'Libre Baskerville'; src: url('./assets/fonts/librebaskerville-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Libre Baskerville'; src: url('./assets/fonts/librebaskerville-400i.woff2') format('woff2'); font-weight: 400; font-style: italic; font-display: swap; }
+    @font-face { font-family: 'Libre Baskerville'; src: url('./assets/fonts/librebaskerville-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Plus Jakarta Sans'; src: url('./assets/fonts/plus-jakarta-sans-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Plus Jakarta Sans'; src: url('./assets/fonts/plus-jakarta-sans-500.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Plus Jakarta Sans'; src: url('./assets/fonts/plus-jakarta-sans-600.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Plus Jakarta Sans'; src: url('./assets/fonts/plus-jakarta-sans-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+
+    :root {
+      --linen: #faf6ef;
+      --paper: #ffffff;
+      --paper-warm: #f2ebe0;
+      --navy: #1b2d42;
+      --navy-soft: #2c435e;
+      --terracotta: #b84a27;
+      --terracotta-dark: #973b1d;
+      --lawn: #2c6643;
+      --ink: #1e242b;
+      --muted: #54606d;
+      --border: #dfd6c8;
+      --font-serif: 'Libre Baskerville', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background: var(--linen);
+      color: var(--ink);
+      line-height: 1.62;
+      overflow-x: hidden;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--terracotta);
+      outline-offset: 2px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+
+    .container {
+      width: min(1120px, 100% - 2rem);
+      margin-inline: auto;
+    }
+
+    .demo-strip {
+      background: var(--navy);
+      color: #e6edf5;
+      font-size: 0.8rem;
+      text-align: center;
+      padding: 0.55rem 1rem;
+    }
+
+    header.topbar {
+      background: var(--linen);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.85rem 0;
+      flex-wrap: wrap;
+    }
+
+    .wordmark {
+      text-decoration: none;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      min-height: 44px;
+    }
+
+    .monogram {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      background: var(--navy);
+      color: var(--linen);
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 1.1rem;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .wordmark-text strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.05rem;
+      line-height: 1.2;
+    }
+
+    .wordmark-text span {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .nav-row {
+      display: flex;
+      gap: 0.4rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .nav-row a {
+      text-decoration: none;
+      color: var(--navy);
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 0.6rem 0.85rem;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      border-radius: 6px;
+      transition: background-color 0.16s ease, color 0.16s ease;
+    }
+
+    .nav-row a:hover {
+      background: var(--paper-warm);
+    }
+
+    .nav-row a.cta-link {
+      background: var(--terracotta);
+      color: #ffffff;
+    }
+
+    .nav-row a.cta-link:hover {
+      background: var(--terracotta-dark);
+    }
+
+    /* EDITORIAL HERO */
+    .hero {
+      padding: 3.25rem 0 3.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.18fr 0.82fr;
+      gap: 2.25rem;
+      align-items: start;
+    }
+
+    .kicker {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--terracotta);
+      margin-bottom: 0.85rem;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.05rem, 4.2vw, 3.25rem);
+      line-height: 1.18;
+      color: var(--navy);
+      margin: 0 0 1.1rem;
+    }
+
+    .hero-copy {
+      font-size: 1.06rem;
+      color: var(--muted);
+      max-width: 56ch;
+      margin: 0 0 1.65rem;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0.75rem 1.35rem;
+      border-radius: 7px;
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: 0.96rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .btn-terra {
+      background: var(--terracotta);
+      color: #ffffff;
+    }
+
+    .btn-terra:hover {
+      background: var(--terracotta-dark);
+    }
+
+    .btn-outline {
+      background: var(--paper);
+      color: var(--navy);
+      border-color: var(--navy);
+    }
+
+    .btn-outline:hover {
+      background: var(--navy);
+      color: #ffffff;
+    }
+
+    .workbench-card {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-top: 5px solid var(--navy);
+      border-radius: 10px;
+      padding: 1.6rem;
+      box-shadow: 0 14px 30px rgba(27, 45, 66, 0.06);
+    }
+
+    .workbench-card h2 {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      margin: 0 0 0.85rem;
+      color: var(--navy);
+    }
+
+    .fact-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1.15rem;
+      display: grid;
+      gap: 0.7rem;
+      font-size: 0.94rem;
+    }
+
+    .fact-list li {
+      padding-bottom: 0.65rem;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .fact-list li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .mini-quote {
+      background: var(--paper-warm);
+      border-radius: 7px;
+      padding: 0.95rem 1.05rem;
+      font-size: 0.88rem;
+      color: var(--ink);
+    }
+
+    .mini-quote cite {
+      display: block;
+      margin-top: 0.45rem;
+      font-style: normal;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    /* DUAL TRACK SERVICES */
+    .tracks-section {
+      padding: 3.75rem 0;
+      background: var(--paper);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      max-width: 62ch;
+      margin-bottom: 2rem;
+    }
+
+    .section-head h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.65rem, 3vw, 2.3rem);
+      color: var(--navy);
+      margin: 0 0 0.6rem;
+    }
+
+    .tracks-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.75rem;
+    }
+
+    .track-card {
+      border-radius: 10px;
+      padding: 1.75rem;
+      border: 1px solid var(--border);
+      background: var(--linen);
+    }
+
+    .track-card.indoor {
+      border-top: 5px solid var(--terracotta);
+    }
+
+    .track-card.outdoor {
+      border-top: 5px solid var(--lawn);
+    }
+
+    .track-pill {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.85rem;
+    }
+
+    .indoor .track-pill { background: rgba(184, 74, 39, 0.12); color: var(--terracotta-dark); }
+    .outdoor .track-pill { background: rgba(44, 102, 67, 0.12); color: var(--lawn); }
+
+    .track-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.35rem;
+      margin: 0 0 0.75rem;
+      color: var(--navy);
+    }
+
+    .service-bullets {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    .service-bullets li {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 0.85rem 1rem;
+    }
+
+    .service-bullets strong {
+      display: block;
+      color: var(--navy);
+      margin-bottom: 0.15rem;
+    }
+
+    .service-bullets span {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* REVIEWS SECTION */
+    .reviews-section {
+      padding: 3.75rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.4rem;
+    }
+
+    .review-card {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.1rem;
+    }
+
+    .review-card blockquote {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 0.94rem;
+      line-height: 1.72;
+      color: var(--ink);
+    }
+
+    .review-author {
+      font-size: 0.84rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 0.8rem;
+    }
+
+    .review-author strong {
+      color: var(--navy);
+      display: block;
+    }
+
+    /* INTERACTIVE TWO-TRACK PICKER */
+    .picker-section {
+      padding: 4rem 0;
+      background: var(--paper-warm);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .picker-layout {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 1.85rem;
+      align-items: start;
+    }
+
+    .picker-form {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.65rem;
+    }
+
+    .preview-banner {
+      background: #eef4fa;
+      border: 1px solid #b6cde3;
+      color: var(--navy);
+      padding: 0.75rem 1rem;
+      border-radius: 6px;
+      font-size: 0.88rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .track-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.65rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .tab-btn {
+      min-height: 48px;
+      padding: 0.65rem 0.9rem;
+      border-radius: 7px;
+      border: 2px solid var(--border);
+      background: var(--linen);
+      color: var(--navy);
+      font-family: var(--font-sans);
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+    }
+
+    .tab-btn[aria-selected="true"].indoor-tab {
+      background: var(--terracotta);
+      border-color: var(--terracotta);
+      color: #ffffff;
+    }
+
+    .tab-btn[aria-selected="true"].outdoor-tab {
+      background: var(--lawn);
+      border-color: var(--lawn);
+      color: #ffffff;
+    }
+
+    .form-block {
+      margin-bottom: 1.15rem;
+    }
+
+    .form-block label, .block-label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--navy);
+      margin-bottom: 0.45rem;
+    }
+
+    .task-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .task-chip {
+      min-height: 44px;
+      padding: 0.5rem 0.85rem;
+      border-radius: 6px;
+      border: 1px solid #c9beae;
+      background: var(--linen);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+    }
+
+    .task-chip[aria-pressed="true"] {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #ffffff;
+    }
+
+    .field-input, .field-textarea {
+      width: 100%;
+      min-height: 44px;
+      padding: 0.65rem 0.85rem;
+      border-radius: 6px;
+      border: 1px solid #c9beae;
+      font-family: var(--font-sans);
+      font-size: 0.95rem;
+      background: #ffffff;
+      color: var(--ink);
+    }
+
+    .field-textarea {
+      min-height: 84px;
+      resize: vertical;
+    }
+
+    .summary-panel {
+      background: var(--navy);
+      color: #f4f7fa;
+      border-radius: 10px;
+      padding: 1.65rem;
+      position: sticky;
+      top: 5.5rem;
+    }
+
+    .summary-panel h3 {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      margin: 0 0 0.4rem;
+    }
+
+    .summary-sub {
+      font-size: 0.86rem;
+      color: #c7d5e4;
+      margin: 0 0 1rem;
+    }
+
+    .summary-pre {
+      background: #122030;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 7px;
+      padding: 1rem;
+      font-size: 0.86rem;
+      line-height: 1.6;
+      white-space: pre-wrap;
+      margin-bottom: 1rem;
+      color: #eef4fa;
+    }
+
+    .copy-note {
+      min-height: 1.4rem;
+      font-size: 0.84rem;
+      color: #f2b79f;
+      font-weight: 600;
+      margin-top: 0.55rem;
+    }
+
+    /* CONTACT */
+    .contact-section {
+      padding: 3.5rem 0;
+      background: var(--paper);
+    }
+
+    .contact-box {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 2rem;
+      background: var(--linen);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.85rem;
+      align-items: center;
+    }
+
+    .contact-links {
+      display: grid;
+      gap: 0.75rem;
+    }
+
+    .contact-links a {
+      color: var(--terracotta-dark);
+      font-weight: 700;
+      word-break: break-word;
+    }
+
+    footer {
+      background: var(--navy);
+      color: #d0dce8;
+      padding: 2rem 0;
+      font-size: 0.85rem;
+    }
+
+    .footer-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 900px) {
+      .hero-grid, .tracks-grid, .reviews-grid, .picker-layout, .contact-box {
+        grid-template-columns: 1fr;
+      }
+      .summary-panel {
+        position: static;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="demo-strip">
+    Unofficial concept website built for Rodriguez Handy Services (Elgin, TX). Forms run in preview mode only and nothing is sent.
+  </div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="wordmark" href="#top">
+        <span class="monogram" aria-hidden="true">RH</span>
+        <span class="wordmark-text">
+          <strong>Rodriguez Handy Services</strong>
+          <span>Father &amp; Son Team | Elgin, TX</span>
+        </span>
+      </a>
+      <nav class="nav-row" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#reviews">Elgin Reviews</a>
+        <a class="cta-link" href="#request-picker">Project Picker</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="kicker">Family-Owned in Elgin, TX</span>
+          <h1>Indoor Repairs &amp; Outdoor Yard Care From One Local Team</h1>
+          <p class="hero-copy">
+            Led by Juan Rodriguez, Rodriguez Handy Services is a local father-and-son team serving Elgin and surrounding areas with responsive handyman fixes, carpentry, drywall, lighting, and dependable lawn care.
+          </p>
+          <div class="btn-row">
+            <a class="btn btn-terra" href="#request-picker">Start a Home or Yard Request</a>
+            <a class="btn btn-outline" href="#reviews">Read Elgin Neighbor Reviews</a>
+          </div>
+        </div>
+
+        <aside class="workbench-card">
+          <h2>Why Elgin Neighbors Call Back</h2>
+          <ul class="fact-list">
+            <li><strong>Family-Owned &amp; Operated:</strong> Father-and-son crew based right in Elgin, TX.</li>
+            <li><strong>Active Locally:</strong> Serving Elgin homeowners for both quick indoor repairs and yard work.</li>
+            <li><strong>Direct Reach:</strong> Message on Nextdoor or email <strong>rodriguez7518@gmail.com</strong>.</li>
+          </ul>
+          <div class="mini-quote">
+            "It's my second time using his service. He is very professional and responsive. Quality work with great value."
+            <cite>A. O., Elgin, TX (Dec 19, 2026 on Nextdoor)</cite>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="tracks-section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Two Tracks, One Crew</span>
+          <h2>Indoor Handyman &amp; Outdoor Lawn Services</h2>
+          <p>Everything listed below comes directly from Rodriguez Handy Services' public Nextdoor profile and neighbor recommendations.</p>
+        </div>
+
+        <div class="tracks-grid">
+          <div class="track-card indoor">
+            <span class="track-pill">Track 1: Indoor Handyman</span>
+            <h3>Home Repairs &amp; Installs</h3>
+            <ul class="service-bullets">
+              <li>
+                <strong>General Handyman Repairs</strong>
+                <span>Everyday household fixes, including kitchen garbage disposal repair praised by Elgin neighbors.</span>
+              </li>
+              <li>
+                <strong>Drywall Repair</strong>
+                <span>Patching holes, seams, and wall damage cleanly so rooms look finished again.</span>
+              </li>
+              <li>
+                <strong>Carpentry</strong>
+                <span>Practical wood repairs, trim work, and home carpentry projects.</span>
+              </li>
+              <li>
+                <strong>Lighting Installation</strong>
+                <span>Swap out dated fixtures and install new interior or exterior lighting.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="track-card outdoor">
+            <span class="track-pill">Track 2: Outdoor Lawn &amp; Yard</span>
+            <h3>Lawn Care &amp; Exterior Upkeep</h3>
+            <ul class="service-bullets">
+              <li>
+                <strong>Lawn Care &amp; Mowing</strong>
+                <span>Dependable grass cutting and routine yard care for Elgin homeowners.</span>
+              </li>
+              <li>
+                <strong>Mulch, Gardening &amp; Landscaping</strong>
+                <span>Refresh flower beds, spread mulch, and tidy up outdoor spaces.</span>
+              </li>
+              <li>
+                <strong>Pressure Washing</strong>
+                <span>Clear grime and buildup from driveways, walkways, patios, and exterior surfaces.</span>
+              </li>
+              <li>
+                <strong>Fence Repairs</strong>
+                <span>Fix leaning sections, loose pickets, and worn backyard fencing.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Verified Public Nextdoor Reviews</span>
+          <h2>What Elgin Neighbors Say</h2>
+          <p>Exact public recommendations posted by Elgin neighbors on Nextdoor in December 2026.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <blockquote>
+              "It's my second time using his service. He is very professional and responsive. Quality work with great value. Would recommend his service and use him again."
+            </blockquote>
+            <div class="review-author">
+              <strong>A. O.</strong>
+              Elgin, TX | Dec 19, 2026 (Nextdoor)
+            </div>
+          </article>
+
+          <article class="review-card">
+            <blockquote>
+              "I would like to thank Rodriguez Handy Services for stopping by today. I can hardly live without my disposal. They were professional and kind. Something about a local handyman person that makes you feel better about your community. They've also done nice work with my lawn. Thank you for being here and answering the call. We appreciate you."
+            </blockquote>
+            <div class="review-author">
+              <strong>M. D.</strong>
+              Elgin, TX | Dec 10, 2026 (Nextdoor)
+            </div>
+          </article>
+
+          <article class="review-card">
+            <blockquote>
+              "Very professional and helpful with tasks. Satisfaction is importance with the job done. Highly recommend this service for all of your needs"
+            </blockquote>
+            <div class="review-author">
+              <strong>A. W.</strong>
+              Elgin, TX | Dec 4, 2026 (Nextdoor)
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="picker-section" id="request-picker">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Signature Interactive Tool</span>
+          <h2>Home &amp; Yard Request Picker</h2>
+          <p>Switch between Indoor Handyman and Outdoor Lawn &amp; Yard to organize your to-do list in one clear message.</p>
+        </div>
+
+        <div class="picker-layout">
+          <form class="picker-form" id="rhForm" novalidate>
+            <div class="preview-banner">
+              <strong>Preview mode only:</strong> This unofficial concept tool generates a local message preview only. No data is sent anywhere.
+            </div>
+
+            <div class="form-block">
+              <span class="block-label">1. Choose Project Track</span>
+              <div class="track-tabs" role="tablist" aria-label="Project tracks">
+                <button type="button" class="tab-btn indoor-tab" id="tabIndoor" role="tab" aria-selected="true">Indoor Handyman</button>
+                <button type="button" class="tab-btn outdoor-tab" id="tabOutdoor" role="tab" aria-selected="false">Outdoor Lawn &amp; Yard</button>
+              </div>
+            </div>
+
+            <div class="form-block">
+              <span class="block-label">2. Pick What You Need Done</span>
+              <div class="task-grid" id="rhTaskGrid"></div>
+            </div>
+
+            <div class="form-block">
+              <label for="rhSize">3. Approximate Job Size</label>
+              <select class="field-input" id="rhSize">
+                <option value="Quick single fix (1 to 2 hours)">Quick single fix (1 to 2 hours)</option>
+                <option value="Half-day punch list (several tasks)">Half-day punch list (several tasks)</option>
+                <option value="Full-day project or ongoing yard care">Full-day project or ongoing yard care</option>
+                <option value="Not sure yet, need an estimate">Not sure yet, need an estimate</option>
+              </select>
+            </div>
+
+            <div class="form-block">
+              <label for="rhTiming">4. Preferred Timing</label>
+              <select class="field-input" id="rhTiming">
+                <option value="As soon as available">As soon as available</option>
+                <option value="This week">This week</option>
+                <option value="Next week">Next week</option>
+                <option value="Flexible / weekend works best">Flexible / weekend works best</option>
+              </select>
+            </div>
+
+            <div class="form-block">
+              <label for="rhNotes">5. Project Details (Room, Yard Area, or Parts)</label>
+              <textarea class="field-textarea" id="rhNotes" placeholder="Example: Kitchen disposal humming, plus front yard mowing and mulch in Elgin."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-terra" style="width:100%;">Refresh Request Preview</button>
+          </form>
+
+          <aside class="summary-panel" aria-live="polite">
+            <h3>Live Request Summary</h3>
+            <p class="summary-sub">Ready to paste into a Nextdoor message or email to Juan Rodriguez (preview mode only).</p>
+            <div class="summary-pre" id="rhSummary"></div>
+            <button type="button" class="btn btn-outline" id="rhCopy" style="width:100%;background:#ffffff;">Copy Summary Text</button>
+            <div class="copy-note" id="rhCopyNote"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <span class="kicker">Local Contact</span>
+            <h2 style="font-family:var(--font-serif);color:var(--navy);margin:0 0 0.6rem;">Serving Elgin &amp; Surrounding Areas</h2>
+            <p style="margin:0;color:var(--muted);">Hours are scheduled by direct message or email with Juan Rodriguez.</p>
+          </div>
+          <div class="contact-links">
+            <div><strong>Email:</strong> <a href="mailto:rodriguez7518@gmail.com">rodriguez7518@gmail.com</a></div>
+            <div><strong>Nextdoor:</strong> <a href="https://nextdoor.com/pages/juan-rodriguez-elgin-tx/" target="_blank" rel="noopener noreferrer">Rodriguez Handy Services on Nextdoor</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <div><strong>Rodriguez Handy Services</strong> | Elgin, TX</div>
+      <div>Unofficial concept site in preview mode. Zero data is transmitted.</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var tracks = {
+        indoor: [
+          'General handyman repairs',
+          'Garbage disposal repair',
+          'Drywall repair',
+          'Carpentry',
+          'Lighting installation'
+        ],
+        outdoor: [
+          'Lawn care / mowing',
+          'Mulch & gardening',
+          'Landscaping',
+          'Pressure washing',
+          'Fence repairs'
+        ]
+      };
+
+      var activeTrack = 'indoor';
+      var selected = {
+        indoor: { 'General handyman repairs': true },
+        outdoor: { 'Lawn care / mowing': true }
+      };
+
+      var tabIndoor = document.getElementById('tabIndoor');
+      var tabOutdoor = document.getElementById('tabOutdoor');
+      var taskGrid = document.getElementById('rhTaskGrid');
+      var sizeEl = document.getElementById('rhSize');
+      var timingEl = document.getElementById('rhTiming');
+      var notesEl = document.getElementById('rhNotes');
+      var summaryEl = document.getElementById('rhSummary');
+      var copyBtn = document.getElementById('rhCopy');
+      var copyNote = document.getElementById('rhCopyNote');
+      var form = document.getElementById('rhForm');
+
+      function renderTasks() {
+        taskGrid.innerHTML = '';
+        tracks[activeTrack].forEach(function (label) {
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'task-chip';
+          btn.textContent = label;
+          btn.setAttribute('aria-pressed', selected[activeTrack][label] ? 'true' : 'false');
+          btn.addEventListener('click', function () {
+            selected[activeTrack][label] = !selected[activeTrack][label];
+            btn.setAttribute('aria-pressed', selected[activeTrack][label] ? 'true' : 'false');
+            renderSummary();
+          });
+          taskGrid.appendChild(btn);
+        });
+      }
+
+      function renderSummary() {
+        var trackLabel = activeTrack === 'indoor' ? 'Indoor Handyman' : 'Outdoor Lawn & Yard';
+        var picked = Object.keys(selected[activeTrack]).filter(function (k) { return selected[activeTrack][k]; });
+        var lines = [
+          'Hi Juan, I would like an estimate from Rodriguez Handy Services:',
+          '',
+          'Track: ' + trackLabel,
+          'Tasks: ' + (picked.length ? picked.join(', ') : 'General inquiry'),
+          'Job Size: ' + sizeEl.value,
+          'Preferred Timing: ' + timingEl.value,
+          'Details: ' + (notesEl.value.trim() || 'Located in the Elgin area.'),
+          '',
+          '[Preview Mode Only - Not Sent]'
+        ];
+        summaryEl.textContent = lines.join('\n');
+      }
+
+      tabIndoor.addEventListener('click', function () {
+        activeTrack = 'indoor';
+        tabIndoor.setAttribute('aria-selected', 'true');
+        tabOutdoor.setAttribute('aria-selected', 'false');
+        renderTasks();
+        renderSummary();
+      });
+
+      tabOutdoor.addEventListener('click', function () {
+        activeTrack = 'outdoor';
+        tabIndoor.setAttribute('aria-selected', 'false');
+        tabOutdoor.setAttribute('aria-selected', 'true');
+        renderTasks();
+        renderSummary();
+      });
+
+      [sizeEl, timingEl, notesEl].forEach(function (el) {
+        el.addEventListener('input', renderSummary);
+        el.addEventListener('change', renderSummary);
+      });
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        renderSummary();
+        copyNote.textContent = 'Preview updated locally. Nothing was sent.';
+      });
+
+      copyBtn.addEventListener('click', function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(summaryEl.textContent).then(function () {
+            copyNote.textContent = 'Summary copied to clipboard.';
+          }, function () {
+            copyNote.textContent = 'Summary ready above.';
+          });
+        } else {
+          copyNote.textContent = 'Summary ready above.';
+        }
+      });
+
+      renderTasks();
+      renderSummary();
+    })();
+  </script>
+</body>
+</html>
