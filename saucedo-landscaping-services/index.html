@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b2d42'/%3E%3C/svg%3E">
+  <title>Saucedo Landscaping Services LLC | Bastrop Stone &amp; Hardscape</title>
+  <meta name="description" content="Unofficial concept site for Saucedo Landscaping Services LLC in Bastrop, TX. Cut limestone walkways, brick pavers, weathering steel oak borders, and yard remodels.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Saucedo Landscaping Services LLC",
+    "email": "saucedostonejobs512@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "La Condesa Loop",
+      "addressLocality": "Bastrop",
+      "addressRegion": "TX",
+      "addressCountry": "US"
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Bastrop, TX" },
+      { "@type": "City", "name": "Austin, TX" }
+    ]
+  }
+  </script>
+  <style>
+    @font-face { font-family: 'Montserrat'; src: url('./assets/fonts/montserrat-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Montserrat'; src: url('./assets/fonts/montserrat-500.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Montserrat'; src: url('./assets/fonts/montserrat-600.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Montserrat'; src: url('./assets/fonts/montserrat-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Karla'; src: url('./assets/fonts/karla-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Karla'; src: url('./assets/fonts/karla-400i.woff2') format('woff2'); font-weight: 400; font-style: italic; font-display: swap; }
+    @font-face { font-family: 'Karla'; src: url('./assets/fonts/karla-600.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Karla'; src: url('./assets/fonts/karla-800.woff2') format('woff2'); font-weight: 800; font-style: normal; font-display: swap; }
+
+    :root {
+      --limestone: #f6f1e7;
+      --limestone-deep: #eae1d1;
+      --card: #fffdf9;
+      --cedar: #7a3c12;
+      --cedar-dark: #5f2d0c;
+      --turf: #1e5c1c;
+      --turf-dark: #154514;
+      --ink: #22201d;
+      --muted: #58524a;
+      --rule: #d6cab7;
+      --font-display: 'Montserrat', system-ui, sans-serif;
+      --font-body: 'Karla', system-ui, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      background: var(--limestone);
+      color: var(--ink);
+      line-height: 1.62;
+      overflow-x: hidden;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--turf);
+      outline-offset: 2px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+
+    .wrap {
+      width: min(1140px, 100% - 2rem);
+      margin-inline: auto;
+    }
+
+    .unofficial-top {
+      background: var(--cedar-dark);
+      color: #f6ebdf;
+      text-align: center;
+      font-size: 0.8rem;
+      padding: 0.55rem 1rem;
+    }
+
+    /* EDITORIAL CENTERED MASTHEAD */
+    header.masthead {
+      background: var(--card);
+      border-bottom: 2px solid var(--cedar);
+    }
+
+    .masthead-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.9rem 0;
+      flex-wrap: wrap;
+    }
+
+    .brand-mark {
+      text-decoration: none;
+      color: var(--ink);
+      min-height: 44px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .brand-mark strong {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--turf-dark);
+    }
+
+    .brand-mark span {
+      font-size: 0.82rem;
+      color: var(--cedar);
+      font-weight: 600;
+    }
+
+    .mast-nav {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+    }
+
+    .mast-nav a {
+      text-decoration: none;
+      color: var(--ink);
+      font-family: var(--font-display);
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 0.6rem 0.9rem;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      border-radius: 6px;
+      transition: background-color 0.16s ease, color 0.16s ease;
+    }
+
+    .mast-nav a:hover {
+      background: var(--limestone);
+    }
+
+    .mast-nav a.mast-cta {
+      background: var(--turf);
+      color: #ffffff;
+    }
+
+    .mast-nav a.mast-cta:hover {
+      background: var(--turf-dark);
+    }
+
+    /* SHOWCASE HERO */
+    .hero {
+      padding: 2.75rem 0 3.5rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .hero-top {
+      max-width: 74ch;
+      margin-bottom: 2rem;
+    }
+
+    .fav-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: rgba(30, 92, 28, 0.11);
+      color: var(--turf-dark);
+      border: 1px solid rgba(30, 92, 28, 0.3);
+      font-family: var(--font-display);
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.35rem 0.8rem;
+      border-radius: 999px;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4.3vw, 3.2rem);
+      line-height: 1.12;
+      color: var(--ink);
+      margin: 0 0 1rem;
+    }
+
+    .hero-lead {
+      font-size: 1.08rem;
+      color: var(--muted);
+      margin: 0 0 1.5rem;
+    }
+
+    .hero-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0.75rem 1.35rem;
+      border-radius: 6px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 0.9rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .btn-turf {
+      background: var(--turf);
+      color: #ffffff;
+    }
+
+    .btn-turf:hover {
+      background: var(--turf-dark);
+    }
+
+    .btn-cedar {
+      background: var(--card);
+      color: var(--cedar-dark);
+      border-color: var(--cedar);
+    }
+
+    .btn-cedar:hover {
+      background: var(--cedar);
+      color: #ffffff;
+    }
+
+    .banner-showcase {
+      background: var(--card);
+      border: 1px solid var(--rule);
+      border-radius: 12px;
+      padding: 1rem;
+      box-shadow: 0 18px 36px rgba(68, 43, 18, 0.08);
+    }
+
+    .banner-showcase img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    .banner-caption {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      font-size: 0.84rem;
+      color: var(--muted);
+      padding-top: 0.8rem;
+    }
+
+    /* STONE & YARD PILLARS */
+    .craft-section {
+      padding: 3.75rem 0;
+      background: var(--card);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .kicker {
+      font-family: var(--font-display);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--cedar);
+      margin: 0 0 0.5rem;
+    }
+
+    h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.6rem, 3vw, 2.25rem);
+      margin: 0 0 0.75rem;
+      color: var(--ink);
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.35rem;
+      margin-top: 1.75rem;
+    }
+
+    .pillar-card {
+      background: var(--limestone);
+      border: 1px solid var(--rule);
+      border-radius: 10px;
+      padding: 1.5rem;
+    }
+
+    .pillar-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      margin: 0 0 0.5rem;
+      color: var(--turf-dark);
+    }
+
+    .pillar-card p {
+      margin: 0 0 0.85rem;
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .material-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .material-tag {
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 0.25rem 0.65rem;
+      background: var(--card);
+      border: 1px solid var(--rule);
+      border-radius: 999px;
+      color: var(--cedar-dark);
+    }
+
+    /* INTERACTIVE HARDSCAPE ESTIMATOR */
+    .estimator-section {
+      padding: 4rem 0;
+      background: var(--limestone-deep);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .est-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 1.85rem;
+      align-items: start;
+      margin-top: 1.75rem;
+    }
+
+    .est-form {
+      background: var(--card);
+      border: 1px solid var(--rule);
+      border-radius: 10px;
+      padding: 1.65rem;
+    }
+
+    .preview-strip {
+      background: #eef6ed;
+      border: 1px solid #b4d4b2;
+      color: var(--turf-dark);
+      padding: 0.75rem 1rem;
+      border-radius: 6px;
+      font-size: 0.88rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .fld {
+      margin-bottom: 1.2rem;
+    }
+
+    .fld-label {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 0.88rem;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      color: var(--ink);
+    }
+
+    .mat-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .mat-btn {
+      min-height: 44px;
+      padding: 0.55rem 0.9rem;
+      border-radius: 6px;
+      border: 1.5px solid #c7b9a2;
+      background: var(--limestone);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+    }
+
+    .mat-btn[aria-pressed="true"] {
+      background: var(--turf);
+      border-color: var(--turf);
+      color: #ffffff;
+    }
+
+    .inp, .txa {
+      width: 100%;
+      min-height: 44px;
+      padding: 0.65rem 0.85rem;
+      border: 1.5px solid #c7b9a2;
+      border-radius: 6px;
+      background: #ffffff;
+      font-family: var(--font-body);
+      font-size: 0.96rem;
+      color: var(--ink);
+    }
+
+    .txa {
+      min-height: 84px;
+      resize: vertical;
+    }
+
+    .inspo-box {
+      border: 1.5px dashed #b49f83;
+      border-radius: 6px;
+      background: var(--limestone);
+      padding: 0.9rem;
+    }
+
+    .inspo-box input[type="file"] {
+      width: 100%;
+      min-height: 44px;
+      font-size: 0.9rem;
+    }
+
+    .inspo-status {
+      font-size: 0.84rem;
+      color: var(--cedar-dark);
+      margin-top: 0.45rem;
+    }
+
+    .est-preview {
+      background: #231a13;
+      color: #f7f1e8;
+      border-radius: 10px;
+      padding: 1.65rem;
+      border-top: 5px solid var(--turf);
+      position: sticky;
+      top: 1.5rem;
+    }
+
+    .est-preview h3 {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      margin: 0 0 0.35rem;
+      color: #cde8c4;
+    }
+
+    .est-preview p {
+      font-size: 0.86rem;
+      color: #d6c8b8;
+      margin: 0 0 1rem;
+    }
+
+    .est-pre {
+      background: #17110c;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 6px;
+      padding: 1rem;
+      font-size: 0.88rem;
+      line-height: 1.62;
+      white-space: pre-wrap;
+      margin-bottom: 1rem;
+      color: #f9f5ef;
+    }
+
+    .est-note {
+      min-height: 1.4rem;
+      font-size: 0.84rem;
+      color: #cde8c4;
+      font-weight: 700;
+      margin-top: 0.55rem;
+    }
+
+    /* HOURS & CONTACT */
+    .details-section {
+      padding: 3.5rem 0;
+      background: var(--card);
+    }
+
+    .details-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      margin-top: 1.5rem;
+    }
+
+    .detail-box {
+      background: var(--limestone);
+      border: 1px solid var(--rule);
+      border-radius: 10px;
+      padding: 1.5rem;
+    }
+
+    .hours-list {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.94rem;
+    }
+
+    .hours-list td {
+      padding: 0.5rem 0;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .hours-list td:last-child {
+      text-align: right;
+      font-weight: 700;
+    }
+
+    .hours-list tr:last-child td {
+      border-bottom: none;
+    }
+
+    .detail-box a {
+      color: var(--turf-dark);
+      font-weight: 700;
+      word-break: break-word;
+    }
+
+    footer {
+      background: var(--cedar-dark);
+      color: #f0e4d6;
+      padding: 2rem 0;
+      font-size: 0.86rem;
+    }
+
+    .foot-flex {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 860px) {
+      .pillars-grid, .est-grid, .details-grid {
+        grid-template-columns: 1fr;
+      }
+      .est-preview {
+        position: static;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="unofficial-top">
+    Unofficial concept website built for Saucedo Landscaping Services LLC (Bastrop, TX). Forms run in preview mode only.
+  </div>
+
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand-mark" href="#top">
+        <strong>Saucedo Landscaping Services LLC</strong>
+        <span>Abraham Saucedo | Bastrop &amp; Austin Area</span>
+      </a>
+      <nav class="mast-nav" aria-label="Main navigation">
+        <a href="#craft">Stone &amp; Yard Craft</a>
+        <a href="#hours">Hours &amp; Area</a>
+        <a class="mast-cta" href="#estimator">Project Estimator</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero-top">
+          <span class="fav-badge">Nextdoor Neighborhood Favorite 2024</span>
+          <h1>Limestone Walkways, Steel Oak Borders &amp; Front Yard Remodels</h1>
+          <p class="hero-lead">
+            Led by Abraham Saucedo in Bastrop, TX. Serving Bastrop and the Austin area with custom hardscape, cut limestone and brick paver walkways, weathering steel flower bed borders, and complete front yard remodels.
+          </p>
+          <div class="hero-btns">
+            <a class="btn btn-turf" href="#estimator">Plan Your Stone or Yard Project</a>
+            <a class="btn btn-cedar" href="#craft">View Hardscape Services</a>
+          </div>
+        </div>
+
+        <figure class="banner-showcase" style="margin:0;">
+          <img
+            src="./assets/saucedo-banner.jpeg"
+            alt="Saucedo Landscaping Services LLC banner card showing company logo and curved limestone walkway installation"
+            width="1290"
+            height="743"
+            fetchpriority="high"
+          >
+          <figcaption class="banner-caption">
+            <span>Official Saucedo Landscaping Services LLC Nextdoor Business Graphic &amp; Walkway Work</span>
+            <span>Bastrop &amp; Austin Area</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="craft-section" id="craft">
+      <div class="wrap">
+        <p class="kicker">Verified Specialties</p>
+        <h2>Stonework, Borders &amp; Outdoor Remodels</h2>
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <h3>Walkways &amp; Stone Paths</h3>
+            <p>Custom front and side walkways built to fit Central Texas yards and elevation changes.</p>
+            <div class="material-tags">
+              <span class="material-tag">Cut Limestone</span>
+              <span class="material-tag">Brick Pavers</span>
+              <span class="material-tag">Poured Concrete</span>
+            </div>
+          </article>
+
+          <article class="pillar-card">
+            <h3>Flower Bed &amp; Oak Tree Borders</h3>
+            <p>Clean, durable edging that frames beds and mature oak trees without shifting.</p>
+            <div class="material-tags">
+              <span class="material-tag">Weathering Steel Borders</span>
+              <span class="material-tag">Oak Tree Rings</span>
+            </div>
+          </article>
+
+          <article class="pillar-card">
+            <h3>Hardscape &amp; Stonework</h3>
+            <p>Natural Texas stonework and hardscape accents tailored to each home's exterior.</p>
+            <div class="material-tags">
+              <span class="material-tag">Natural Stone</span>
+              <span class="material-tag">Custom Hardscape</span>
+            </div>
+          </article>
+
+          <article class="pillar-card">
+            <h3>Landscaping &amp; Front Yard Remodels</h3>
+            <p>Full front-yard refreshes combining stone paths, clean borders, and bed work.</p>
+            <div class="material-tags">
+              <span class="material-tag">Front Yard Remodels</span>
+              <span class="material-tag">Bed Refresh</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="estimator-section" id="estimator">
+      <div class="wrap">
+        <p class="kicker">Signature Hardscape Tool</p>
+        <h2>Hardscape &amp; Stone Project Estimator</h2>
+        <p>Pick your stone or border material, enter rough square or linear footage, and attach an inspiration photo to build a clear project brief for Abraham.</p>
+
+        <div class="est-grid">
+          <form class="est-form" id="scForm" novalidate>
+            <div class="preview-strip">
+              <strong>Preview mode only:</strong> This unofficial concept builds a local project brief in your browser. Nothing is sent anywhere.
+            </div>
+
+            <div class="fld">
+              <span class="fld-label">1. Material / Project Type</span>
+              <div class="mat-chips" id="scMats">
+                <button type="button" class="mat-btn" data-mat="Cut limestone walkway" aria-pressed="true">Cut limestone walkway</button>
+                <button type="button" class="mat-btn" data-mat="Brick pavers" aria-pressed="false">Brick pavers</button>
+                <button type="button" class="mat-btn" data-mat="Poured concrete walkway" aria-pressed="false">Poured concrete walkway</button>
+                <button type="button" class="mat-btn" data-mat="Weathering steel bed border" aria-pressed="false">Weathering steel border</button>
+                <button type="button" class="mat-btn" data-mat="Full front yard remodel" aria-pressed="false">Full front yard remodel</button>
+              </div>
+            </div>
+
+            <div class="fld">
+              <label class="fld-label" for="scMeasure">2. Rough Square or Linear Footage</label>
+              <input class="inp" id="scMeasure" type="text" placeholder="Example: About 45 linear feet of walkway or 2 oak tree borders">
+            </div>
+
+            <div class="fld">
+              <label class="fld-label" for="scArea">3. Property Location</label>
+              <select class="inp" id="scArea">
+                <option value="Bastrop, TX">Bastrop, TX</option>
+                <option value="Austin area, TX">Austin area, TX</option>
+                <option value="Surrounding Bastrop / Travis County">Surrounding Bastrop / Travis County</option>
+              </select>
+            </div>
+
+            <div class="fld">
+              <label class="fld-label" for="scPhoto">4. Inspiration or Yard Photo (Local Preview Only)</label>
+              <div class="inspo-box">
+                <input id="scPhoto" type="file" accept="image/*">
+                <div class="inspo-status" id="scPhotoStatus">No inspiration photo attached yet (optional in preview mode).</div>
+              </div>
+            </div>
+
+            <div class="fld">
+              <label class="fld-label" for="scNotes">5. Layout or Style Notes</label>
+              <textarea class="txa" id="scNotes" placeholder="Example: Curved front path from driveway to porch with steel edging around front oak tree."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-turf" style="width:100%;">Update Project Brief Preview</button>
+          </form>
+
+          <aside class="est-preview" aria-live="polite">
+            <h3>Live Stone Project Brief</h3>
+            <p>Formatted for Nextdoor message or email to Abraham Saucedo (preview mode only).</p>
+            <div class="est-pre" id="scOut"></div>
+            <button type="button" class="btn btn-cedar" id="scCopy" style="width:100%;">Copy Project Brief</button>
+            <div class="est-note" id="scNote"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="details-section" id="hours">
+      <div class="wrap">
+        <p class="kicker">Bastrop &amp; Austin Area</p>
+        <h2>Published Hours &amp; Direct Contact</h2>
+        <div class="details-grid">
+          <div class="detail-box">
+            <h3 style="margin-top:0;font-family:var(--font-display);">Published Hours</h3>
+            <table class="hours-list">
+              <tr><td>Monday</td><td>9:00 AM - 5:30 PM</td></tr>
+              <tr><td>Tuesday</td><td>Message to confirm</td></tr>
+              <tr><td>Wednesday</td><td>9:00 AM - 5:30 PM</td></tr>
+              <tr><td>Thursday</td><td>9:00 AM - 5:30 PM</td></tr>
+              <tr><td>Friday</td><td>9:00 AM - 5:30 PM</td></tr>
+              <tr><td>Saturday</td><td>9:00 AM - 5:30 PM</td></tr>
+              <tr><td>Sunday</td><td>Message to confirm</td></tr>
+            </table>
+          </div>
+          <div class="detail-box">
+            <h3 style="margin-top:0;font-family:var(--font-display);">Contact &amp; Location</h3>
+            <p><strong>Owner:</strong> Abraham Saucedo</p>
+            <p><strong>Listed Street:</strong> La Condesa Loop, Bastrop, TX</p>
+            <p><strong>Service Area:</strong> Bastrop, TX and Austin area</p>
+            <p><strong>Email:</strong> <a href="mailto:saucedostonejobs512@gmail.com">saucedostonejobs512@gmail.com</a></p>
+            <p><strong>Nextdoor:</strong> <a href="https://nextdoor.com/pages/landscaping-austin-tx-4/" target="_blank" rel="noopener noreferrer">Saucedo Landscaping Services LLC on Nextdoor</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot-flex">
+      <div><strong>Saucedo Landscaping Services LLC</strong> | Bastrop, TX</div>
+      <div>Unofficial concept site running in preview mode. Zero data is sent.</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var matBtns = Array.prototype.slice.call(document.querySelectorAll('#scMats .mat-btn'));
+      var measureEl = document.getElementById('scMeasure');
+      var areaEl = document.getElementById('scArea');
+      var photoEl = document.getElementById('scPhoto');
+      var photoStatus = document.getElementById('scPhotoStatus');
+      var notesEl = document.getElementById('scNotes');
+      var outEl = document.getElementById('scOut');
+      var noteEl = document.getElementById('scNote');
+      var form = document.getElementById('scForm');
+      var copyBtn = document.getElementById('scCopy');
+      var photoName = 'None attached yet';
+
+      function getMaterials() {
+        var picked = matBtns
+          .filter(function (b) { return b.getAttribute('aria-pressed') === 'true'; })
+          .map(function (b) { return b.getAttribute('data-mat'); });
+        return picked.length ? picked.join(', ') : 'General stonework or landscaping estimate';
+      }
+
+      function render() {
+        outEl.textContent = [
+          'Hi Abraham, I would like a quote from Saucedo Landscaping Services LLC:',
+          '',
+          'Material / Project: ' + getMaterials(),
+          'Rough Footage: ' + (measureEl.value.trim() || 'Not measured yet'),
+          'Location: ' + areaEl.value,
+          'Inspiration Photo: ' + photoName,
+          'Notes: ' + (notesEl.value.trim() || 'Happy to share yard photos or walk the space.'),
+          '',
+          '[Preview Mode Only - Not Sent]'
+        ].join('\n');
+      }
+
+      matBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var next = btn.getAttribute('aria-pressed') !== 'true';
+          btn.setAttribute('aria-pressed', String(next));
+          render();
+        });
+      });
+
+      [measureEl, areaEl, notesEl].forEach(function (el) {
+        el.addEventListener('input', render);
+        el.addEventListener('change', render);
+      });
+
+      photoEl.addEventListener('change', function () {
+        if (photoEl.files && photoEl.files[0]) {
+          photoName = photoEl.files[0].name + ' (local preview only)';
+          photoStatus.textContent = 'Selected locally: ' + photoEl.files[0].name;
+        } else {
+          photoName = 'None attached yet';
+          photoStatus.textContent = 'No inspiration photo attached yet (optional in preview mode).';
+        }
+        render();
+      });
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        render();
+        noteEl.textContent = 'Project brief updated locally. Nothing was sent.';
+      });
+
+      copyBtn.addEventListener('click', function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(outEl.textContent).then(function () {
+            noteEl.textContent = 'Project brief copied to clipboard.';
+          }, function () {
+            noteEl.textContent = 'Project brief ready above.';
+          });
+        } else {
+          noteEl.textContent = 'Project brief ready above.';
+        }
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
