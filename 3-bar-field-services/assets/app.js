@@ -1,71 +1,44 @@
-(function () {
-  var form = document.getElementById('scopeForm');
-  var status = document.getElementById('scopeStatus');
-  var list = document.getElementById('scopeList');
-  if (!form || !status || !list) return;
-
-  function picked(name) {
-    return form.querySelector('input[name="' + name + '"]:checked');
-  }
-
-  function row(label, value) {
-    var d = document.createElement('div');
-    var dt = document.createElement('dt');
-    var dd = document.createElement('dd');
-    dt.textContent = label;
-    dd.textContent = value;
-    d.appendChild(dt);
-    d.appendChild(dd);
-    return d;
-  }
-
-  function render() {
-    var work = picked('work');
-    var time = picked('time');
-    var size = (document.getElementById('size').value || '').trim();
-    var place = (document.getElementById('place').value || '').trim();
-    list.innerHTML = '';
-    status.className = 'sheet-status';
-
-    if (!work && !time && !size && !place) {
-      status.textContent = 'Choose a type of work to start.';
-      return;
-    }
-
-    if (work && work.hasAttribute('data-excluded')) {
-      status.className = 'sheet-status bad';
-      status.textContent = '3 Bar Field Services is currently not able to do chainlink or wooden fences. Pick one of the ranch fence, structure, entrance, or land improvement options instead.';
-      list.appendChild(row('Requested', work.value));
-      list.appendChild(row('Fit', 'Not available right now'));
-      return;
-    }
-
-    if (work) {
-      status.className = 'sheet-status good';
-      status.textContent = 'Good fit. ' + work.value + ' is work 3 Bar Field Services does.';
+(function(){
+  var form = document.getElementById('scope-form');
+  if(!form) return;
+  var status = document.getElementById('sheet-status');
+  var flag = document.getElementById('sheet-flag');
+  var oWork = document.getElementById('s-work');
+  var oSize = document.getElementById('s-size');
+  var oTime = document.getElementById('s-time');
+  function checked(n){ return Array.prototype.slice.call(form.querySelectorAll('input[name="'+n+'"]:checked')); }
+  function radio(n){ var el = form.querySelector('input[name="'+n+'"]:checked'); return el ? el.value : ''; }
+  function update(){
+    var all = checked('work');
+    var ok = all.filter(function(i){ return !i.dataset.excluded; }).map(function(i){ return i.value; });
+    var no = all.filter(function(i){ return i.dataset.excluded; }).map(function(i){ return i.value; });
+    var size = radio('size'), time = radio('time');
+    oWork.textContent = ok.length ? ok.join(', ') : 'None picked yet';
+    oSize.textContent = size || 'Not picked yet';
+    oTime.textContent = time || 'Not picked yet';
+    if (!all.length) {
+      status.textContent = 'Choose a type of work to start.'; status.dataset.state = 'empty';
+    } else if (no.length && !ok.length) {
+      status.textContent = 'Not a fit right now.'; status.dataset.state = 'flag';
+    } else if (no.length) {
+      status.textContent = 'Partly a fit. Some picks are not offered.'; status.dataset.state = 'flag';
+    } else if (ok.length && size && time) {
+      status.textContent = 'Looks like a fit for 3 Bar.'; status.dataset.state = 'ok';
     } else {
-      status.textContent = 'Choose a type of work to check the fit.';
+      status.textContent = 'Good start. Add size and timeline.'; status.dataset.state = 'empty';
     }
-    list.appendChild(row('Work', work ? work.value : 'Not chosen yet'));
-    list.appendChild(row('Length or size', size || 'Not added yet'));
-    list.appendChild(row('Location', place || 'Not added yet'));
-    list.appendChild(row('Timeline', time ? time.value : 'Not chosen yet'));
+    if (no.length) {
+      flag.hidden = false;
+      flag.textContent = no.join(' and ') + ': 3 Bar Field Services is currently not able to do chainlink or wooden fences. Those picks are left off the scope sheet.';
+    } else {
+      flag.hidden = true; flag.textContent = '';
+    }
   }
-
-  form.addEventListener('input', render);
-  form.addEventListener('change', render);
-  form.addEventListener('submit', function (e) {
+  form.addEventListener('change', update);
+  form.addEventListener('submit', function(e){
     e.preventDefault();
-    render();
-    document.getElementById('scopeOut').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    update();
+    if (window.matchMedia('(max-width: 919px)').matches) document.getElementById('sheet').scrollIntoView({behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'start'});
   });
-
-  var bar = document.querySelector('.mobile-bar');
-  var hero = document.querySelector('.hero');
-  if (bar && hero && 'IntersectionObserver' in window) {
-    bar.classList.add('bar-hidden');
-    new IntersectionObserver(function (entries) {
-      bar.classList.toggle('bar-hidden', entries[0].isIntersecting);
-    }, { threshold: 0.05 }).observe(hero);
-  }
+  update();
 })();
