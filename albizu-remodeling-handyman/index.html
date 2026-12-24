@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b2d42'/%3E%3C/svg%3E">
+  <title>Albizu Remodeling &amp; Handyman Services | Hutto, TX</title>
+  <meta name="description" content="Unofficial concept site for Albizu Remodeling & Handyman Services in Hutto, TX. Direct-contractor home remodeling, flooring, painting, and handyman work.">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Albizu Remodeling & Handyman Services",
+    "email": "vazquezthaliacanaldenegocio@gmail.com",
+    "openingHours": "Mo-Su 08:00-20:00",
+    "areaServed": [
+      { "@type": "City", "name": "Hutto, TX" },
+      { "@type": "City", "name": "Round Rock, TX" },
+      { "@type": "City", "name": "Pflugerville, TX" },
+      { "@type": "City", "name": "Georgetown, TX" },
+      { "@type": "City", "name": "Austin, TX" }
+    ]
+  }
+  </script>
+  <style>
+    @font-face { font-family: 'Lora'; src: url('./assets/fonts/lora-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Lora'; src: url('./assets/fonts/lora-400-i.woff2') format('woff2'); font-weight: 400; font-style: italic; font-display: swap; }
+    @font-face { font-family: 'Lora'; src: url('./assets/fonts/lora-600.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Lora'; src: url('./assets/fonts/lora-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Public Sans'; src: url('./assets/fonts/public-sans-400.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Public Sans'; src: url('./assets/fonts/public-sans-500.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Public Sans'; src: url('./assets/fonts/public-sans-600.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; }
+    @font-face { font-family: 'Public Sans'; src: url('./assets/fonts/public-sans-700.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }
+
+    :root {
+      --gallery: #f7f5f2;
+      --stone: #ebe6de;
+      --white: #ffffff;
+      --espresso: #231f1d;
+      --espresso-soft: #3c3633;
+      --bronze: #996236;
+      --bronze-dark: #7d4d27;
+      --muted: #615953;
+      --rule: #d9d2c7;
+      --font-serif: 'Lora', Georgia, serif;
+      --font-sans: 'Public Sans', system-ui, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background: var(--gallery);
+      color: var(--espresso);
+      line-height: 1.62;
+      overflow-x: hidden;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--bronze);
+      outline-offset: 2px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+
+    .wrap {
+      width: min(1160px, 100% - 2rem);
+      margin-inline: auto;
+    }
+
+    .notice-bar {
+      background: var(--espresso);
+      color: #e6dfd6;
+      text-align: center;
+      font-size: 0.78rem;
+      padding: 0.55rem 1rem;
+      letter-spacing: 0.02em;
+    }
+
+    header.studio-nav {
+      background: rgba(247, 245, 242, 0.96);
+      border-bottom: 1px solid var(--rule);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .studio-nav-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding: 0.85rem 0;
+      flex-wrap: wrap;
+    }
+
+    .studio-brand {
+      text-decoration: none;
+      color: var(--espresso);
+      min-height: 44px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .studio-brand strong {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+
+    .studio-brand span {
+      font-size: 0.76rem;
+      color: var(--bronze-dark);
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      font-weight: 600;
+    }
+
+    .nav-menu {
+      display: flex;
+      gap: 0.45rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .nav-menu a {
+      text-decoration: none;
+      color: var(--espresso);
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 0.6rem 0.9rem;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      border-radius: 3px;
+      transition: background-color 0.16s ease, color 0.16s ease;
+    }
+
+    .nav-menu a:hover {
+      background: var(--stone);
+    }
+
+    .nav-menu a.nav-primary {
+      background: var(--espresso);
+      color: #ffffff;
+    }
+
+    .nav-menu a.nav-primary:hover {
+      background: var(--bronze-dark);
+    }
+
+    /* ARCHITECTURAL SPLIT HERO */
+    .hero {
+      padding: 3rem 0 3.75rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .hero-split {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 2.75rem;
+      align-items: center;
+    }
+
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .pill {
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 0.35rem 0.75rem;
+      border: 1px solid var(--rule);
+      background: var(--white);
+      color: var(--espresso);
+    }
+
+    .pill.accent {
+      background: var(--bronze);
+      border-color: var(--bronze);
+      color: #ffffff;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.15rem, 4.4vw, 3.45rem);
+      line-height: 1.12;
+      font-weight: 600;
+      margin: 0 0 1.1rem;
+      color: var(--espresso);
+    }
+
+    .hero-text {
+      font-size: 1.04rem;
+      color: var(--muted);
+      max-width: 54ch;
+      margin: 0 0 1.75rem;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-bottom: 1.85rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0.75rem 1.4rem;
+      font-family: var(--font-sans);
+      font-size: 0.94rem;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      border-radius: 3px;
+      border: 1.5px solid var(--espresso);
+      transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .btn-dark {
+      background: var(--espresso);
+      color: #ffffff;
+    }
+
+    .btn-dark:hover {
+      background: var(--bronze-dark);
+      border-color: var(--bronze-dark);
+    }
+
+    .btn-light {
+      background: transparent;
+      color: var(--espresso);
+    }
+
+    .btn-light:hover {
+      background: var(--stone);
+    }
+
+    .hours-strip {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--rule);
+      font-size: 0.9rem;
+    }
+
+    .hours-strip strong {
+      display: block;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--bronze-dark);
+      margin-bottom: 0.2rem;
+    }
+
+    .photo-column {
+      background: var(--white);
+      border: 1px solid var(--rule);
+      padding: 0.9rem;
+    }
+
+    .photo-frame {
+      overflow: hidden;
+      background: var(--stone);
+    }
+
+    .photo-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 520px;
+      object-fit: cover;
+    }
+
+    .photo-caption {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      font-size: 0.78rem;
+      color: var(--muted);
+      padding-top: 0.75rem;
+    }
+
+    /* SERVICE AREA RIBBON */
+    .area-ribbon {
+      background: var(--espresso);
+      color: #ebe6de;
+      padding: 1.25rem 0;
+    }
+
+    .area-ribbon-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+      font-size: 0.9rem;
+    }
+
+    .city-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    .city-tag {
+      padding: 0.25rem 0.65rem;
+      border: 1px solid rgba(235, 230, 222, 0.28);
+      font-size: 0.82rem;
+    }
+
+    /* DISCIPLINES LIST */
+    .disciplines {
+      padding: 4rem 0;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .section-kicker {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--bronze-dark);
+      margin: 0 0 0.55rem;
+    }
+
+    h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.7rem, 3vw, 2.35rem);
+      font-weight: 600;
+      margin: 0 0 0.75rem;
+      color: var(--espresso);
+    }
+
+    .discipline-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .discipline-card {
+      background: var(--white);
+      border: 1px solid var(--rule);
+      border-top: 3px solid var(--bronze);
+      padding: 1.35rem 1.2rem;
+    }
+
+    .discipline-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.12rem;
+      margin: 0 0 0.5rem;
+      color: var(--espresso);
+    }
+
+    .discipline-card p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* OWNER STATEMENT */
+    .statement-band {
+      padding: 3.5rem 0;
+      background: var(--stone);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .statement-box {
+      max-width: 78ch;
+      margin-inline: auto;
+      background: var(--white);
+      border: 1px solid var(--rule);
+      padding: 2rem;
+    }
+
+    .statement-box blockquote {
+      margin: 0 0 1rem;
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      line-height: 1.65;
+      color: var(--espresso);
+    }
+
+    .statement-meta {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    /* INTERACTIVE PHOTO PROJECT ESTIMATE INTAKE */
+    .intake-section {
+      padding: 4rem 0;
+      background: var(--gallery);
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .intake-grid {
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 2rem;
+      align-items: start;
+      margin-top: 1.75rem;
+    }
+
+    .intake-form {
+      background: var(--white);
+      border: 1px solid var(--rule);
+      padding: 1.75rem;
+    }
+
+    .preview-callout {
+      background: #f4ece3;
+      border-left: 4px solid var(--bronze);
+      padding: 0.8rem 1rem;
+      font-size: 0.88rem;
+      color: var(--espresso);
+      margin-bottom: 1.25rem;
+    }
+
+    .group {
+      margin-bottom: 1.2rem;
+    }
+
+    .group-label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.88rem;
+      margin-bottom: 0.5rem;
+      color: var(--espresso);
+    }
+
+    .cat-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .cat-btn {
+      min-height: 44px;
+      padding: 0.55rem 0.9rem;
+      border: 1px solid #c5bbb0;
+      background: var(--gallery);
+      color: var(--espresso);
+      font-family: var(--font-sans);
+      font-weight: 600;
+      font-size: 0.88rem;
+      cursor: pointer;
+      border-radius: 3px;
+      transition: background-color 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .cat-btn[aria-pressed="true"] {
+      background: var(--espresso);
+      border-color: var(--espresso);
+      color: #ffffff;
+    }
+
+    .ctrl, .ctrl-area {
+      width: 100%;
+      min-height: 44px;
+      padding: 0.65rem 0.85rem;
+      border: 1px solid #c5bbb0;
+      background: #ffffff;
+      font-family: var(--font-sans);
+      font-size: 0.95rem;
+      color: var(--espresso);
+      border-radius: 3px;
+    }
+
+    .ctrl-area {
+      min-height: 88px;
+      resize: vertical;
+    }
+
+    .upload-zone {
+      border: 1.5px dashed #b7aa9b;
+      background: var(--gallery);
+      padding: 0.95rem;
+    }
+
+    .upload-zone input[type="file"] {
+      width: 100%;
+      min-height: 44px;
+      font-size: 0.9rem;
+    }
+
+    .upload-note {
+      font-size: 0.82rem;
+      color: var(--bronze-dark);
+      margin-top: 0.45rem;
+    }
+
+    .brief-preview {
+      background: var(--espresso);
+      color: #f4efe8;
+      padding: 1.75rem;
+      position: sticky;
+      top: 5.5rem;
+    }
+
+    .brief-preview h3 {
+      font-family: var(--font-serif);
+      font-size: 1.3rem;
+      margin: 0 0 0.35rem;
+      color: #ffffff;
+    }
+
+    .brief-preview p {
+      font-size: 0.86rem;
+      color: #cfc6bc;
+      margin: 0 0 1rem;
+    }
+
+    .brief-output {
+      background: #171413;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 1rem;
+      font-size: 0.86rem;
+      line-height: 1.62;
+      white-space: pre-wrap;
+      margin-bottom: 1rem;
+      color: #f7f4ef;
+    }
+
+    .status-line {
+      min-height: 1.4rem;
+      font-size: 0.84rem;
+      color: #e6b892;
+      font-weight: 600;
+      margin-top: 0.6rem;
+    }
+
+    /* FOOTER */
+    footer {
+      background: var(--white);
+      border-top: 1px solid var(--rule);
+      padding: 2.25rem 0;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .footer-grid {
+      display: flex;
+      justify-content: space-between;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .footer-grid a {
+      color: var(--bronze-dark);
+      font-weight: 700;
+      word-break: break-word;
+    }
+
+    @media (max-width: 1020px) {
+      .discipline-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 860px) {
+      .hero-split, .intake-grid {
+        grid-template-columns: 1fr;
+      }
+      .discipline-grid {
+        grid-template-columns: 1fr;
+      }
+      .hours-strip {
+        grid-template-columns: 1fr;
+      }
+      .brief-preview {
+        position: static;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="notice-bar">
+    Unofficial concept website built for Albizu Remodeling &amp; Handyman Services (Hutto, TX). Preview mode only; no data is sent.
+  </div>
+
+  <header class="studio-nav">
+    <div class="wrap studio-nav-inner">
+      <a class="studio-brand" href="#top">
+        <strong>Albizu Remodeling &amp; Handyman</strong>
+        <span>Hutto, TX | Independent Contractors</span>
+      </a>
+      <nav class="nav-menu" aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#story">Our Approach</a>
+        <a class="nav-primary" href="#estimate">Photo Estimate</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-split">
+        <div>
+          <div class="meta-pills">
+            <span class="pill accent">Nextdoor 2025 Winner</span>
+            <span class="pill">Open Daily 8 AM - 8 PM</span>
+          </div>
+          <h1>Neat Interior Remodeling &amp; Handyman Work Across Hutto</h1>
+          <p class="hero-text">
+            Independent contractors offering direct owner-to-customer service for minor and major jobs. Focused on neat work, punctuality, and fair prices by dealing directly with the team doing the work.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-dark" href="#estimate">Build a Free Photo Estimate</a>
+            <a class="btn btn-light" href="#services">Explore 5 Core Services</a>
+          </div>
+          <div class="hours-strip">
+            <div>
+              <strong>Published Hours</strong>
+              Monday - Sunday, 8:00 AM - 8:00 PM
+            </div>
+            <div>
+              <strong>Direct Contact</strong>
+              Nextdoor DM or vazquezthaliacanaldenegocio@gmail.com
+            </div>
+          </div>
+        </div>
+
+        <figure class="photo-column" style="margin:0;">
+          <div class="photo-frame">
+            <img
+              src="./assets/project-photo.jpeg"
+              alt="Freshly installed tile floor and wood flooring transition strip with painter's tape by Albizu Remodeling and Handyman Services"
+              width="1200"
+              height="1600"
+              fetchpriority="high"
+            >
+          </div>
+          <figcaption class="photo-caption">
+            <span>Real Flooring &amp; Tile Finish Photo</span>
+            <span>Public Nextdoor Post (Aug 20, 2026)</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="area-ribbon" aria-label="Service areas">
+      <div class="wrap area-ribbon-inner">
+        <strong>Based in Hutto, TX and serving surrounding Central Texas communities:</strong>
+        <div class="city-list">
+          <span class="city-tag">Hutto</span>
+          <span class="city-tag">Round Rock</span>
+          <span class="city-tag">Pflugerville</span>
+          <span class="city-tag">Georgetown</span>
+          <span class="city-tag">Austin</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="disciplines" id="services">
+      <div class="wrap">
+        <p class="section-kicker">Verified Capabilities</p>
+        <h2>Minor Fixes &amp; Major Home Updates</h2>
+        <div class="discipline-grid">
+          <article class="discipline-card">
+            <h3>Home Remodeling</h3>
+            <p>Minor and major residential remodeling handled directly with independent contractors.</p>
+          </article>
+          <article class="discipline-card">
+            <h3>Flooring</h3>
+            <p>Tile, wood-look plank installs, and clean room-to-room transition work.</p>
+          </article>
+          <article class="discipline-card">
+            <h3>Painting</h3>
+            <p>Neat interior and exterior painting with clean lines and tidy job sites.</p>
+          </article>
+          <article class="discipline-card">
+            <h3>Handyman Tasks</h3>
+            <p>Practical household repairs, hardware, trim, and punch-list completion.</p>
+          </article>
+          <article class="discipline-card">
+            <h3>Home Maintenance</h3>
+            <p>General upkeep that keeps rooms, finishes, and fixtures in solid shape.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="statement-band" id="story">
+      <div class="wrap">
+        <div class="statement-box">
+          <p class="section-kicker">From Their Public Nextdoor Story</p>
+          <blockquote>
+            "For a FREE estimate, message us on Nextdoor with photos and details! Albizu Remodeling &amp; Handyman Services. Independent contractors offering premium home remodeling, handyman tasks, painting, flooring, and maintenance for minor/major jobs."
+          </blockquote>
+          <div class="statement-meta">
+            Albizu Remodeling &amp; Handyman Services | Public Nextdoor Profile (Hutto, TX)
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="intake-section" id="estimate">
+      <div class="wrap">
+        <p class="section-kicker">Signature Estimate Intake</p>
+        <h2>Photo Project Estimate Intake</h2>
+        <p>Built around Albizu's direct request for photos and project details. Organize your room scope, city, and photo notes in one spot.</p>
+
+        <div class="intake-grid">
+          <form class="intake-form" id="albForm" novalidate>
+            <div class="preview-callout">
+              <strong>Preview mode only:</strong> This unofficial concept intake prepares a local estimate summary in your browser. Nothing is sent anywhere.
+            </div>
+
+            <div class="group">
+              <span class="group-label">1. Service Category</span>
+              <div class="cat-row" id="albCats">
+                <button type="button" class="cat-btn" data-cat="Remodeling" aria-pressed="true">Remodeling</button>
+                <button type="button" class="cat-btn" data-cat="Flooring" aria-pressed="false">Flooring</button>
+                <button type="button" class="cat-btn" data-cat="Painting" aria-pressed="false">Painting</button>
+                <button type="button" class="cat-btn" data-cat="Handyman" aria-pressed="false">Handyman</button>
+                <button type="button" class="cat-btn" data-cat="Maintenance" aria-pressed="false">Maintenance</button>
+              </div>
+            </div>
+
+            <div class="group">
+              <label class="group-label" for="albCity">2. City</label>
+              <select class="ctrl" id="albCity">
+                <option value="Hutto, TX">Hutto, TX</option>
+                <option value="Round Rock, TX">Round Rock, TX</option>
+                <option value="Pflugerville, TX">Pflugerville, TX</option>
+                <option value="Georgetown, TX">Georgetown, TX</option>
+                <option value="Austin, TX">Austin, TX</option>
+                <option value="Surrounding Central TX area">Surrounding Central TX area</option>
+              </select>
+            </div>
+
+            <div class="group">
+              <label class="group-label" for="albScope">3. Room &amp; Project Scope</label>
+              <textarea class="ctrl-area" id="albScope" placeholder="Example: Primary bathroom tile transition and hallway painting, minor remodel."></textarea>
+            </div>
+
+            <div class="group">
+              <label class="group-label" for="albPhoto">4. Project Photo (Local Browser Preview Only)</label>
+              <div class="upload-zone">
+                <input id="albPhoto" type="file" accept="image/*">
+                <div class="upload-note" id="albPhotoNote">No photo selected yet (optional in preview mode).</div>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-dark" style="width:100%;">Update Estimate Preview</button>
+          </form>
+
+          <aside class="brief-preview" aria-live="polite">
+            <h3>Live Estimate Brief</h3>
+            <p>Formatted for Nextdoor message or direct email (preview mode only).</p>
+            <div class="brief-output" id="albOutput"></div>
+            <button type="button" class="btn btn-light" id="albCopy" style="width:100%;background:#ffffff;border-color:#ffffff;">Copy Estimate Brief</button>
+            <div class="status-line" id="albStatus"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-grid">
+      <div>
+        <strong>Albizu Remodeling &amp; Handyman Services</strong> | Hutto, TX | Mon-Sun 8:00 AM - 8:00 PM
+      </div>
+      <div>
+        Email: <a href="mailto:vazquezthaliacanaldenegocio@gmail.com">vazquezthaliacanaldenegocio@gmail.com</a> |
+        <a href="https://nextdoor.com/pages/albizu-remodeling-handyman-services/" target="_blank" rel="noopener noreferrer">Nextdoor Profile</a>
+      </div>
+      <div style="width:100%;font-size:0.8rem;">
+        Unofficial concept site built in preview mode. No personal data is collected or transmitted.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var catBtns = Array.prototype.slice.call(document.querySelectorAll('#albCats .cat-btn'));
+      var cityEl = document.getElementById('albCity');
+      var scopeEl = document.getElementById('albScope');
+      var photoEl = document.getElementById('albPhoto');
+      var photoNote = document.getElementById('albPhotoNote');
+      var outputEl = document.getElementById('albOutput');
+      var statusEl = document.getElementById('albStatus');
+      var form = document.getElementById('albForm');
+      var copyBtn = document.getElementById('albCopy');
+      var photoLabel = 'Ready to attach in Nextdoor DM or email';
+
+      function getCats() {
+        var picked = catBtns
+          .filter(function (b) { return b.getAttribute('aria-pressed') === 'true'; })
+          .map(function (b) { return b.getAttribute('data-cat'); });
+        return picked.length ? picked.join(', ') : 'General remodeling or handyman estimate';
+      }
+
+      function render() {
+        outputEl.textContent = [
+          'Hello Albizu Remodeling & Handyman Services,',
+          'I would like to request a free estimate:',
+          '',
+          'Service Category: ' + getCats(),
+          'City: ' + cityEl.value,
+          'Room / Scope: ' + (scopeEl.value.trim() || 'Will share room details and dimensions.'),
+          'Photo Attachment: ' + photoLabel,
+          '',
+          '[Preview Mode Only - Not Sent]'
+        ].join('\n');
+      }
+
+      catBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var next = btn.getAttribute('aria-pressed') !== 'true';
+          btn.setAttribute('aria-pressed', String(next));
+          render();
+        });
+      });
+
+      cityEl.addEventListener('change', render);
+      scopeEl.addEventListener('input', render);
+
+      photoEl.addEventListener('change', function () {
+        if (photoEl.files && photoEl.files[0]) {
+          photoLabel = photoEl.files[0].name + ' (local preview only)';
+          photoNote.textContent = 'Selected locally: ' + photoEl.files[0].name;
+        } else {
+          photoLabel = 'Ready to attach in Nextdoor DM or email';
+          photoNote.textContent = 'No photo selected yet (optional in preview mode).';
+        }
+        render();
+      });
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        render();
+        statusEl.textContent = 'Preview updated locally. No data was sent.';
+      });
+
+      copyBtn.addEventListener('click', function () {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(outputEl.textContent).then(function () {
+            statusEl.textContent = 'Estimate brief copied to clipboard.';
+          }, function () {
+            statusEl.textContent = 'Estimate brief ready above.';
+          });
+        } else {
+          statusEl.textContent = 'Estimate brief ready above.';
+        }
+      });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
