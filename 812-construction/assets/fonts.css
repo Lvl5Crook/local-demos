@@ -1,6 +1,5 @@
-@font-face { font-family: "Fraunces"; font-style: normal; font-weight: 600; font-display: swap; src: url("./fonts/fraunces-600-normal-latin.woff2") format("woff2"); }
-@font-face { font-family: "Fraunces"; font-style: normal; font-weight: 700; font-display: swap; src: url("./fonts/fraunces-700-normal-latin.woff2") format("woff2"); }
-@font-face { font-family: "Fraunces"; font-style: italic; font-weight: 600; font-display: swap; src: url("./fonts/fraunces-600-italic-latin.woff2") format("woff2"); }
-@font-face { font-family: "Source Sans 3"; font-style: normal; font-weight: 400; font-display: swap; src: url("./fonts/source-sans-3-400.woff2") format("woff2"); }
-@font-face { font-family: "Source Sans 3"; font-style: normal; font-weight: 600; font-display: swap; src: url("./fonts/source-sans-3-600.woff2") format("woff2"); }
-@font-face { font-family: "Source Sans 3"; font-style: normal; font-weight: 700; font-display: swap; src: url("./fonts/source-sans-3-700.woff2") format("woff2"); }
+@font-face{font-family:'Zilla Slab';src:url('./fonts/zillaslab-400.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Zilla Slab';src:url('./fonts/zillaslab-600.woff2') format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'Zilla Slab';src:url('./fonts/zillaslab-700.woff2') format('woff2');font-weight:700;font-display:swap}
+@font-face{font-family:'Zilla Slab';src:url('./fonts/zillaslab-700i.woff2') format('woff2');font-weight:700;font-style:italic;font-display:swap}
+@font-face{font-family:'Archivo';src:url('./fonts/archivo-var.woff2') format('woff2');font-weight:100 900;font-display:swap}
