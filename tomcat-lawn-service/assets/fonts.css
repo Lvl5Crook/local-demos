@@ -1,6 +1,4 @@
-@font-face { font-family: "Outfit"; font-style: normal; font-weight: 600; font-display: swap; src: url("./fonts/outfit-600.woff2") format("woff2"); }
-@font-face { font-family: "Outfit"; font-style: normal; font-weight: 700; font-display: swap; src: url("./fonts/outfit-700.woff2") format("woff2"); }
-@font-face { font-family: "Outfit"; font-style: normal; font-weight: 800; font-display: swap; src: url("./fonts/outfit-800.woff2") format("woff2"); }
-@font-face { font-family: "Karla"; font-style: normal; font-weight: 400; font-display: swap; src: url("./fonts/karla-400.woff2") format("woff2"); }
-@font-face { font-family: "Karla"; font-style: normal; font-weight: 600; font-display: swap; src: url("./fonts/karla-600.woff2") format("woff2"); }
-@font-face { font-family: "Karla"; font-style: normal; font-weight: 800; font-display: swap; src: url("./fonts/karla-800.woff2") format("woff2"); }
+@font-face{font-family:'Lilita One';src:url('./fonts/lilitaone-400.woff2') format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Nunito';src:url('./fonts/nunito-var.woff2') format('woff2');font-weight:200 1000;font-display:swap}
+@font-face{font-family:'Nunito';src:url('./fonts/nunito-var-i.woff2') format('woff2');font-weight:200 1000;font-style:italic;font-display:swap}
+@font-face{font-family:'Pacifico';src:url('./fonts/pacifico-400.woff2') format('woff2');font-weight:400;font-display:swap}

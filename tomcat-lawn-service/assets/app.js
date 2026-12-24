@@ -1,54 +1,27 @@
-(function () {
-  var form = document.getElementById('routeForm');
-  var body = document.getElementById('routePreview');
-  var list = document.getElementById('routeList');
-  if (!form || !body || !list) return;
-
-  function picked(name) {
-    var el = form.querySelector('input[name="' + name + '"]:checked');
-    return el ? el.value : '';
-  }
-
-  function row(label, value) {
-    var d = document.createElement('div');
-    var dt = document.createElement('dt');
-    var dd = document.createElement('dd');
-    dt.textContent = label;
-    dd.textContent = value;
-    d.appendChild(dt);
-    d.appendChild(dd);
-    return d;
-  }
-
-  function render() {
-    var svc = picked('svc');
-    var town = document.getElementById('town').value;
-    var yard = picked('yard');
-    list.innerHTML = '';
-    if (!svc && !town && !yard) {
-      body.textContent = 'Pick a service to start your lawn request.';
-      return;
+(function(){
+  var form = document.getElementById('route-form');
+  if(!form) return;
+  var svc = document.getElementById('h-svc');
+  var town = document.getElementById('h-town');
+  var yard = document.getElementById('h-yard');
+  var msg = document.getElementById('h-msg');
+  function pick(n){ var el = form.querySelector('input[name="'+n+'"]:checked'); return el ? el.value : ''; }
+  function update(){
+    var s = pick('svc'), t = form.town.value, y = pick('yard');
+    svc.textContent = s || 'Pick a service';
+    town.textContent = t || 'Pick a town';
+    yard.textContent = y ? y + ' yard' : 'Pick a yard size';
+    if (s && t && y) {
+      msg.textContent = 'Hi TC, I would like ' + s.toLowerCase() + ' for a ' + y.toLowerCase() + ' yard in ' + t + '. Can you let me know about your route?';
+    } else {
+      msg.textContent = 'Fill in the three picks and your note shows up here.';
     }
-    body.textContent = 'Hi TC, I would like to ask about ' + (svc ? svc.toLowerCase() : 'lawn care') + (town ? ' in ' + town : '') + '.';
-    list.appendChild(row('Service', svc || 'Not chosen yet'));
-    list.appendChild(row('Area', town || 'Not chosen yet'));
-    list.appendChild(row('Yard size', yard || 'Not chosen yet'));
   }
-
-  form.addEventListener('input', render);
-  form.addEventListener('change', render);
-  form.addEventListener('submit', function (e) {
+  form.addEventListener('change', update);
+  form.addEventListener('submit', function(e){
     e.preventDefault();
-    render();
-    document.querySelector('.note-card').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    update();
+    if (window.matchMedia('(max-width: 899px)').matches) document.getElementById('hanger').scrollIntoView({behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'center'});
   });
-
-  var bar = document.querySelector('.mobile-bar');
-  var hero = document.querySelector('.hero');
-  if (bar && hero && 'IntersectionObserver' in window) {
-    bar.classList.add('bar-hidden');
-    new IntersectionObserver(function (entries) {
-      bar.classList.toggle('bar-hidden', entries[0].isIntersecting);
-    }, { threshold: 0.05 }).observe(hero);
-  }
+  update();
 })();
