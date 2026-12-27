@@ -98,7 +98,7 @@
   /* pest check (client-side only) */
   var PLAN = {
     scorpions: { label:'scorpions', svc:'General pest visit for scorpions', scope:['Doors, windows and porches treated','Weep holes dusted and the foundation treated','Inside treatment where they’re getting in'], prep:['Shake out shoes and clothes left on the floor','Pull clutter away from the walls in the garage','Move rock or wood piles back from the foundation'], note:'Many customers keep scorpion service on a regular schedule. Ask about monthly, quarterly or yearly visits.' },
-    'fire-ants': { label:'fire ants', svc:'Yard treatment for fire ants', scope:['Mounds and yard areas treated','Granules or bait out from the house where needed'], prep:['Point out the mounds you’ve seen','Keep kids and pets off treated areas until dry'], note:'' },
+    'fire-ants': { label:'fire ants', svc:'Yard treatment for fire ants', scope:['Mounds and yard areas treated','Granules or bait out from the house where needed'], prep:['Point out the mounds you’ve seen','Ask the provider about label-specific access and reentry instructions for people and pets'], note:'' },
     termites: { label:'termites', svc:'Termite inspection & free estimate', scope:['Look for mud tubes and signs of termites or other wood-destroying insects','Free termite estimate','WDI reports available'], prep:['Note where you saw mud tubes or damaged wood','Clear access to the foundation and crawl space if you can'], note:'Termite estimates are free.' },
     spiders: { label:'spiders', svc:'General pest visit for spiders', scope:['Webs knocked down from the eaves','Spiders treated inside and out','Doors, windows and the foundation treated'], prep:['Point out the corners and eaves with webs','Let him know about garages or sheds'], note:'' },
     roaches: { label:'roaches', svc:'General pest visit for roaches', scope:['Inside the home and garage treated','Doors, windows and the outside perimeter treated'], prep:['Clear under the kitchen and bathroom sinks if you can','Wipe crumbs and put pet food away'], note:'' },
@@ -127,7 +127,7 @@
     if(pets) prep.push('Tell him about pets and kids so he can plan around them');
     var notes = [];
     if(p.note) notes.push(p.note);
-    if(organic) notes.push('Organic products are available on request. Mention it when you call.');
+    if(organic) notes.push('Ask the licensed provider about product options and label instructions.');
     if(pest === 'termites'){ /* estimate line already in note */ }
 
     $('#resTitle').textContent = p.svc;
@@ -141,7 +141,7 @@
       'Property: ' + PROP[prop] + '\n' +
       'Where: ' + WHERE[where] + '\n' +
       (pets ? 'Pets or kids at home: yes\n' : '') +
-      (organic ? 'Interested in organic products: yes\n' : '') +
+      (organic ? 'Questions about treatment products: yes\n' : '') +
       'Suggested: ' + p.svc;
     var txt = $('#resText'); if(txt) txt.href = 'sms:+17372331659?&body=' + encodeURIComponent(summary);
   }
